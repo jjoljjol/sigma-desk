@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "el-add-comm",
+    "stage": "elementary",
+    "topic": "operations",
+    "title": "덧셈의 교환법칙",
+    "titleEn": "Commutative Law of Addition",
+    "formula": "a + b = b + a",
+    "summary": "더하는 두 수의 순서를 바꾸어도 합은 변하지 않습니다. 계산을 편하게 만들기 위해 순서를 마음대로 바꿀 수 있는 근거가 됩니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "더하는 첫 번째 수"
+      },
+      {
+        "sym": "b",
+        "mean": "더하는 두 번째 수"
+      }
+    ],
+    "example": "$3.7 + 12.8 = 16.5$이고 $12.8 + 3.7 = 16.5$로 같습니다. $97 + 3$처럼 100이 되는 짝을 먼저 찾아 $3 + 97$로 바꾸면 암산이 쉬워집니다.",
+    "whenToUse": "여러 수를 더할 때 계산하기 좋은 순서로 바꾸고 싶을 때, 또는 답을 검산할 때 씁니다.",
+    "relatedIds": [
+      "el-assoc",
+      "el-mul-comm",
+      "el-distribute"
+    ],
+    "keywords": [
+      "교환법칙",
+      "commutative",
+      "덧셈",
+      "순서"
+    ]
+  },
+  {
+    "id": "el-mul-comm",
+    "stage": "elementary",
+    "topic": "operations",
+    "title": "곱셈의 교환법칙",
+    "titleEn": "Commutative Law of Multiplication",
+    "formula": "a \\times b = b \\times a",
+    "summary": "곱하는 두 수의 순서를 바꾸어도 곱은 같습니다. 곱셈구구를 절반만 외워도 되는 이유이기도 합니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "곱하는 첫 번째 수"
+      },
+      {
+        "sym": "b",
+        "mean": "곱하는 두 번째 수"
+      }
+    ],
+    "example": "$4 \\times 25 = 100$이고 $25 \\times 4 = 100$입니다. $18 \\times 5$를 $5 \\times 18$로 보면 $5 \\times 20 - 5 \\times 2 = 90$으로 계산할 수 있습니다.",
+    "whenToUse": "곱셈을 여러 방식으로 계산하거나, 넓이를 구할 때 가로와 세로의 순서를 바꿔 볼 때 씁니다.",
+    "relatedIds": [
+      "el-add-comm",
+      "el-distribute"
+    ],
+    "keywords": [
+      "교환법칙",
+      "commutative",
+      "곱셈",
+      "구구단"
+    ]
+  },
+  {
+    "id": "el-assoc",
+    "stage": "elementary",
+    "topic": "operations",
+    "title": "결합법칙",
+    "titleEn": "Associative Law",
+    "formula": "(a + b) + c = a + (b + c), \\qquad (a \\times b) \\times c = a \\times (b \\times c)",
+    "summary": "셋 이상을 더하거나 곱할 때 어느 두 수를 먼저 묶어 계산해도 결과가 같습니다. 덧셈과 곱셈에서는 괄호를 옮겨도 됩니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b,\\ c",
+        "mean": "계산에 참여하는 세 수"
+      }
+    ],
+    "example": "$37 + 58 + 63$에서 $(37 + 63) + 58 = 100 + 58 = 158$로 계산하면 빠릅니다. 곱셈도 $(2 \\times 5) \\times 17 = 10 \\times 17 = 170$처럼 10을 먼저 만들 수 있습니다.",
+    "whenToUse": "세 수 이상을 더하거나 곱할 때 10이나 100이 되는 묶음을 먼저 만들고 싶을 때 씁니다.",
+    "relatedIds": [
+      "el-add-comm",
+      "el-distribute"
+    ],
+    "keywords": [
+      "결합법칙",
+      "associative",
+      "묶음",
+      "괄호"
+    ]
+  },
+  {
+    "id": "el-distribute",
+    "stage": "elementary",
+    "topic": "operations",
+    "title": "분배법칙",
+    "titleEn": "Distributive Law",
+    "formula": "a \\times (b + c) = a \\times b + a \\times c",
+    "summary": "괄호 밖의 수를 괄호 안의 각 항에 똑같이 나누어 곱해도 결과가 같습니다. 뺄셈에서도 $a(b-c)=ab-ac$로 성립합니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "괄호 밖에서 곱하는 수"
+      },
+      {
+        "sym": "b,\\ c",
+        "mean": "괄호 안에서 더해지는 두 수"
+      }
+    ],
+    "example": "$12 \\times 105 = 12 \\times (100 + 5) = 1200 + 60 = 1260$입니다. 반대로 $7 \\times 34 + 3 \\times 34 = (7+3) \\times 34 = 340$처럼 묶어 낼 수도 있습니다.",
+    "whenToUse": "큰 수의 곱셈을 암산할 때, 또는 같은 수가 곱해진 항을 하나로 묶을 때 씁니다.",
+    "relatedIds": [
+      "el-assoc",
+      "el-place-value",
+      "mi-poly-mul"
+    ],
+    "keywords": [
+      "분배법칙",
+      "distributive",
+      "괄호",
+      "암산"
+    ]
+  },
+  {
+    "id": "el-place-value",
+    "stage": "elementary",
+    "topic": "operations",
+    "title": "자릿값과 십진법",
+    "titleEn": "Place Value in Base 10",
+    "formula": "3456 = 3 \\times 10^{3} + 4 \\times 10^{2} + 5 \\times 10 + 6 \\times 10^{0}",
+    "summary": "십진법에서는 자리가 하나 왼쪽으로 갈 때마다 값이 10배가 됩니다. 소수점 아래는 반대로 오른쪽으로 갈수록 $\\frac{1}{10}$배가 됩니다.",
+    "variables": [
+      {
+        "sym": "a_n",
+        "mean": "각 자리에 놓인 숫자"
+      },
+      {
+        "sym": "10^{n}",
+        "mean": "자리의 단위"
+      }
+    ],
+    "example": "$0.47 = 4 \\times 0.1 + 7 \\times 0.01$입니다. 그래서 $0.5$와 $0.47$을 비교할 때 소수 첫째 자리 $5 > 4$만 보아도 크기를 알 수 있습니다.",
+    "whenToUse": "자릿수가 많은 수를 읽고 쓸 때, 소수의 크기를 비교하거나 단위를 바꿀 때 씁니다.",
+    "relatedIds": [
+      "el-decimal-fraction",
+      "el-unit"
+    ],
+    "keywords": [
+      "자릿값",
+      "place value",
+      "십진법",
+      "소수"
+    ]
+  },
+  {
+    "id": "el-divisibility",
+    "stage": "elementary",
+    "topic": "divisibility",
+    "title": "배수 판정법",
+    "titleEn": "Divisibility Tests",
+    "formula": "3 \\mid n \\iff 3 \\mid (a_0 + a_1 + \\cdots + a_k)",
+    "summary": "어떤 수가 다른 수로 나누어떨어지는지 나눗셈 없이 확인하는 규칙입니다. 2·5의 배수는 끝자리로, 3·9의 배수는 각 자리 숫자의 합으로 판정합니다.",
+    "variables": [
+      {
+        "sym": "n",
+        "mean": "판정하려는 수"
+      },
+      {
+        "sym": "a_0,\\dots,a_k",
+        "mean": "n의 각 자리 숫자"
+      }
+    ],
+    "example": "$819$는 각 자리 숫자의 합이 $8+1+9=18$이고 18이 3의 배수이므로 3의 배수입니다. 끝자리가 0, 2, 4, 6, 8이면 2의 배수, 0 또는 5이면 5의 배수입니다.",
+    "whenToUse": "큰 수의 약수를 빨리 찾을 때, 분수를 약분할 때, 소인수분해를 시작할 때 씁니다.",
+    "relatedIds": [
+      "el-division-remainder",
+      "el-gcd",
+      "mi-prime-factorization"
+    ],
+    "keywords": [
+      "배수",
+      "약수",
+      "판정",
+      "divisibility",
+      "3의 배수"
+    ]
+  },
+  {
+    "id": "el-division-remainder",
+    "stage": "elementary",
+    "topic": "divisibility",
+    "title": "나머지가 있는 나눗셈",
+    "titleEn": "Division with Remainder",
+    "formula": "a = b \\times q + r \\qquad (0 \\le r < b)",
+    "summary": "나눗셈은 '나누는 수 × 몫 + 나머지 = 나뉘는 수'로 항상 되돌릴 수 있습니다. 나머지는 반드시 나누는 수보다 작아야 합니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "나뉘는 수"
+      },
+      {
+        "sym": "b",
+        "mean": "나누는 수(0이 아님)"
+      },
+      {
+        "sym": "q",
+        "mean": "몫"
+      },
+      {
+        "sym": "r",
+        "mean": "나머지"
+      }
+    ],
+    "example": "$37 = 5 \\times 7 + 2$이고 나머지 $2 < 5$이므로 맞습니다. 만약 나머지가 $7$로 나왔다면 몫을 하나 더 늘려야 합니다.",
+    "whenToUse": "나눗셈의 몫과 나머지를 검산할 때, 나머지가 나누는 수보다 작은지 확인할 때 씁니다.",
+    "relatedIds": [
+      "el-divisibility",
+      "el-gcd"
+    ],
+    "keywords": [
+      "나눗셈",
+      "몫",
+      "나머지",
+      "검산"
+    ]
+  },
+  {
+    "id": "el-gcd",
+    "stage": "elementary",
+    "topic": "divisibility",
+    "title": "최대공약수",
+    "titleEn": "Greatest Common Divisor",
+    "formula": "\\gcd(a,b) = \\text{공통인 약수 중 가장 큰 수}",
+    "summary": "두 수를 모두 나누어떨어지게 하는 수를 공약수라 하고, 그중 가장 큰 수를 최대공약수라 합니다. 두 수를 공약수로 나누는 일을 더 할 수 없을 때까지 반복하면 남는 것이 최대공약수입니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "약수를 비교할 두 수"
+      },
+      {
+        "sym": "\\gcd(a,b)",
+        "mean": "공약수 중 가장 큰 수"
+      }
+    ],
+    "example": "$12$의 약수는 $1,2,3,4,6,12$이고 $18$의 약수는 $1,2,3,6,9,18$입니다. 공통인 약수는 $1,2,3,6$이므로 $\\gcd(12,18)=6$입니다.",
+    "whenToUse": "두 수를 가능한 한 큰 같은 수로 나누어 묶을 때, 분수를 한 번에 약분할 때 씁니다.",
+    "relatedIds": [
+      "el-gcd-lcm",
+      "mi-gcd-lcm-prime",
+      "el-divisibility"
+    ],
+    "keywords": [
+      "최대공약수",
+      "GCD",
+      "공약수",
+      "약분"
+    ]
+  },
+  {
+    "id": "el-gcd-lcm",
+    "stage": "elementary",
+    "topic": "divisibility",
+    "title": "최대공약수와 최소공배수의 관계",
+    "titleEn": "GCD and LCM Product Rule",
+    "formula": "\\gcd(a,b) \\times \\operatorname{lcm}(a,b) = a \\times b",
+    "summary": "두 수의 최대공약수와 최소공배수를 곱하면 원래 두 수의 곱과 같습니다. 둘 중 하나를 알면 다른 하나를 바로 구할 수 있습니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "두 자연수"
+      },
+      {
+        "sym": "\\gcd",
+        "mean": "최대공약수"
+      },
+      {
+        "sym": "\\operatorname{lcm}",
+        "mean": "최소공배수"
+      }
+    ],
+    "example": "$\\gcd(12,18)=6$이고 $\\operatorname{lcm}(12,18)=36$입니다. $6 \\times 36 = 216$이고 $12 \\times 18 = 216$으로 같습니다.",
+    "whenToUse": "최대공약수를 구한 뒤 최소공배수를 계산할 때, 두 수의 관계를 검산할 때 씁니다.",
+    "relatedIds": [
+      "el-gcd",
+      "mi-gcd-lcm-prime"
+    ],
+    "keywords": [
+      "최소공배수",
+      "LCM",
+      "공배수",
+      "관계"
+    ]
+  },
+  {
+    "id": "el-fraction-add",
+    "stage": "elementary",
+    "topic": "fractions",
+    "title": "분수의 덧셈과 뺄셈",
+    "titleEn": "Adding and Subtracting Fractions",
+    "formula": "\\frac{a}{b} \\pm \\frac{c}{d} = \\frac{a \\times d \\pm b \\times c}{b \\times d}",
+    "summary": "분모가 다르면 분모의 곱이나 최소공배수로 통분해 분모를 같게 만든 뒤 분자끼리 더하거나 뺍니다. 분모는 더하지 않습니다.",
+    "variables": [
+      {
+        "sym": "a,\\ c",
+        "mean": "각 분수의 분자"
+      },
+      {
+        "sym": "b,\\ d",
+        "mean": "각 분수의 분모(0이 아님)"
+      }
+    ],
+    "example": "$\\frac{1}{3} + \\frac{1}{4} = \\frac{4}{12} + \\frac{3}{12} = \\frac{7}{12}$입니다. 여기서는 분모의 최소공배수 $12$로 통분했습니다.",
+    "whenToUse": "분모가 다른 분수를 더하거나 뺄 때, 약분과 통분을 함께 할 때 씁니다.",
+    "relatedIds": [
+      "el-fraction-mul",
+      "el-gcd"
+    ],
+    "keywords": [
+      "분수",
+      "통분",
+      "덧셈",
+      "뺄셈",
+      "fraction"
+    ]
+  },
+  {
+    "id": "el-fraction-mul",
+    "stage": "elementary",
+    "topic": "fractions",
+    "title": "분수의 곱셈",
+    "titleEn": "Multiplying Fractions",
+    "formula": "\\frac{a}{b} \\times \\frac{c}{d} = \\frac{a \\times c}{b \\times d}",
+    "summary": "분수끼리 곱할 때는 분자끼리, 분모끼리 곱합니다. 계산 전에 분자와 분모의 공약수를 먼저 약분하면 수가 작아져 편합니다.",
+    "variables": [
+      {
+        "sym": "a,\\ c",
+        "mean": "분자"
+      },
+      {
+        "sym": "b,\\ d",
+        "mean": "분모"
+      }
+    ],
+    "example": "$\\frac{2}{3} \\times \\frac{3}{5} = \\frac{6}{15} = \\frac{2}{5}$입니다. $3$을 먼저 약분하면 $\\frac{2}{1} \\times \\frac{1}{5} = \\frac{2}{5}$로 바로 나옵니다.",
+    "whenToUse": "전체의 $\\frac{2}{3}$처럼 일부의 일부를 구할 때, 넓이를 분수로 계산할 때 씁니다.",
+    "relatedIds": [
+      "el-fraction-add",
+      "el-fraction-div"
+    ],
+    "keywords": [
+      "분수",
+      "곱셈",
+      "약분",
+      "fraction"
+    ]
+  },
+  {
+    "id": "el-fraction-div",
+    "stage": "elementary",
+    "topic": "fractions",
+    "title": "분수의 나눗셈",
+    "titleEn": "Dividing Fractions",
+    "formula": "\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\times \\frac{d}{c} = \\frac{a \\times d}{b \\times c}",
+    "summary": "분수로 나누는 것은 그 분수의 역수를 곱하는 것과 같습니다. 분자와 분모를 뒤집어 곱하면 됩니다.",
+    "variables": [
+      {
+        "sym": "a,\\ c",
+        "mean": "분자"
+      },
+      {
+        "sym": "b,\\ d",
+        "mean": "분모(0이 아님)"
+      }
+    ],
+    "example": "$\\frac{3}{4} \\div \\frac{2}{5} = \\frac{3}{4} \\times \\frac{5}{2} = \\frac{15}{8} = 1\\frac{7}{8}$입니다.",
+    "whenToUse": "몇 번 들어가는지 구할 때($2\\frac{1}{2}$L를 $\\frac{1}{4}$L씩 나누기), 비율로 나눌 때 씁니다.",
+    "relatedIds": [
+      "el-fraction-mul",
+      "el-ratio"
+    ],
+    "keywords": [
+      "분수",
+      "나눗셈",
+      "역수",
+      "fraction"
+    ]
+  },
+  {
+    "id": "el-decimal-fraction",
+    "stage": "elementary",
+    "topic": "fractions",
+    "title": "소수와 분수의 변환",
+    "titleEn": "Converting Decimals and Fractions",
+    "formula": "0.75 = \\frac{75}{100} = \\frac{3}{4}, \\qquad \\frac{3}{8} = 3 \\div 8 = 0.375",
+    "summary": "소수는 분모가 10, 100, 1000인 분수로 바꿀 수 있고, 분수는 분자를 분모로 나누어 소수로 바꿀 수 있습니다. 나누어떨어지지 않으면 소수가 반복됩니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "분자"
+      },
+      {
+        "sym": "b",
+        "mean": "분모"
+      }
+    ],
+    "example": "$0.75 = \\frac{75}{100} = \\frac{3}{4}$이고 $\\frac{1}{3} = 0.333\\cdots = 0.\\\\overline{3}$처럼 끝없이 반복되는 소수도 있습니다.",
+    "whenToUse": "분수와 소수의 크기를 비교할 때, 계산하기 편한 형태로 통일할 때 씁니다.",
+    "relatedIds": [
+      "el-place-value",
+      "el-fraction-add"
+    ],
+    "keywords": [
+      "소수",
+      "분수",
+      "변환",
+      "순환소수",
+      "decimal"
+    ]
+  },
+  {
+    "id": "el-ratio",
+    "stage": "elementary",
+    "topic": "ratio",
+    "title": "비와 비율",
+    "titleEn": "Ratio and Rate",
+    "formula": "a : b \\quad\\Longrightarrow\\quad \\text{비율} = \\frac{a}{b}",
+    "summary": "두 양을 비교할 때 'a 대 b'로 쓰고 이를 비라고 합니다. b를 기준으로 a가 얼마인지를 나타낸 수가 비율입니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "비교하는 양(비교량)"
+      },
+      {
+        "sym": "b",
+        "mean": "기준이 되는 양(기준량)"
+      }
+    ],
+    "example": "사과 3개와 배 5개가 있으면 사과 대 배의 비는 $3:5$이고, 배에 대한 사과의 비율은 $\\frac{3}{5}=0.6$입니다.",
+    "whenToUse": "두 양의 크기를 비교할 때, 기준량에 대한 비교량을 수로 나타낼 때 씁니다.",
+    "relatedIds": [
+      "el-percent",
+      "el-proportion",
+      "el-fraction-div"
+    ],
+    "keywords": [
+      "비",
+      "비율",
+      "ratio",
+      "기준량"
+    ]
+  },
+  {
+    "id": "el-percent",
+    "stage": "elementary",
+    "topic": "ratio",
+    "title": "백분율",
+    "titleEn": "Percentage",
+    "formula": "p\\% = \\frac{p}{100}, \\qquad \\text{비율} \\times 100 = \\text{백분율}",
+    "summary": "비율을 100을 기준으로 나타낸 것이 백분율입니다. 비율 0.35는 35%가 되고, 백분율을 비율로 바꿀 때는 100으로 나눕니다.",
+    "variables": [
+      {
+        "sym": "p",
+        "mean": "백분율의 숫자 부분"
+      },
+      {
+        "sym": "\\text{비율}",
+        "mean": "기준량에 대한 비교량의 비"
+      }
+    ],
+    "example": "40명 중 12명이 참석했다면 비율은 $\\frac{12}{40}=0.3$이고 백분율은 $30\\%$입니다. 8,000원짜리 물건의 25% 할인액은 $8000 \\times 0.25 = 2000$원입니다.",
+    "whenToUse": "할인율·합격률·농도처럼 전체에 대한 일부를 100 기준으로 말할 때 씁니다.",
+    "relatedIds": [
+      "el-ratio",
+      "el-proportion-share"
+    ],
+    "keywords": [
+      "백분율",
+      "퍼센트",
+      "percent",
+      "할인"
+    ]
+  },
+  {
+    "id": "el-proportion",
+    "stage": "elementary",
+    "topic": "ratio",
+    "title": "비례식",
+    "titleEn": "Proportion",
+    "formula": "a : b = c : d \\quad\\Longleftrightarrow\\quad a \\times d = b \\times c",
+    "summary": "두 비가 같다는 식을 비례식이라 합니다. 비례식에서는 바깥쪽 두 수의 곱과 안쪽 두 수의 곱이 같아서, 모르는 한 값을 구할 수 있습니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "한쪽 비의 두 수"
+      },
+      {
+        "sym": "c,\\ d",
+        "mean": "다른 쪽 비의 두 수"
+      }
+    ],
+    "example": "$2:3 = x:12$에서 $3x = 2 \\times 12 = 24$이므로 $x = 8$입니다.",
+    "whenToUse": "같은 비율로 커지는 양을 계산할 때(지도 축척, 조리법, 배합비) 씁니다.",
+    "relatedIds": [
+      "el-ratio",
+      "el-percent"
+    ],
+    "keywords": [
+      "비례식",
+      "비례",
+      "proportion",
+      "외항",
+      "내항"
+    ]
+  },
+  {
+    "id": "el-proportion-share",
+    "stage": "elementary",
+    "topic": "ratio",
+    "title": "비례배분",
+    "titleEn": "Proportional Sharing",
+    "formula": "\\frac{a}{a+b} \\times \\text{전체}, \\qquad \\frac{b}{a+b} \\times \\text{전체}",
+    "summary": "전체를 주어진 비로 나눌 때는 비의 각 항이 전체 항의 합에서 차지하는 만큼을 곱합니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "나누는 비의 두 항"
+      },
+      {
+        "sym": "\\text{전체}",
+        "mean": "나누어야 할 양"
+      }
+    ],
+    "example": "4,000원을 $5:3$으로 나누면 $5+3=8$이므로 한쪽은 $4000 \\times \\frac{5}{8} = 2500$원, 다른 쪽은 $4000 \\times \\frac{3}{8} = 1500$원입니다.",
+    "whenToUse": "용돈·이익·재료를 정해진 비로 나눌 때 씁니다.",
+    "relatedIds": [
+      "el-ratio",
+      "el-percent"
+    ],
+    "keywords": [
+      "비례배분",
+      "분배",
+      "비",
+      "나누기"
+    ]
+  },
+  {
+    "id": "el-tri-angle",
+    "stage": "elementary",
+    "topic": "plane",
+    "title": "삼각형의 세 각의 합",
+    "titleEn": "Angle Sum of a Triangle",
+    "formula": "\\angle A + \\angle B + \\angle C = 180^{\\circ}",
+    "summary": "어떤 삼각형이든 세 내각을 모두 더하면 180도입니다. 두 각을 알면 나머지 한 각을 바로 구할 수 있습니다.",
+    "variables": [
+      {
+        "sym": "\\angle A,\\ \\angle B,\\ \\angle C",
+        "mean": "삼각형의 세 내각"
+      }
+    ],
+    "example": "두 각이 $50^{\\circ}$와 $60^{\\circ}$이면 나머지 각은 $180^{\\circ} - 50^{\\circ} - 60^{\\circ} = 70^{\\circ}$입니다.",
+    "whenToUse": "삼각형에서 모르는 각을 구할 때, 다각형의 내각을 구할 때 씁니다.",
+    "relatedIds": [
+      "el-polygon-sum",
+      "mi-circle-angle"
+    ],
+    "keywords": [
+      "삼각형",
+      "내각",
+      "180도",
+      "각도"
+    ]
+  },
+  {
+    "id": "el-tri-area",
+    "stage": "elementary",
+    "topic": "plane",
+    "title": "삼각형의 넓이",
+    "titleEn": "Area of a Triangle",
+    "formula": "S = \\frac{1}{2} \\times a \\times h",
+    "summary": "밑변과 높이를 곱한 값의 절반이 삼각형의 넓이입니다. 높이는 밑변에 수직인 길이입니다.",
+    "variables": [
+      {
+        "sym": "S",
+        "mean": "삼각형의 넓이"
+      },
+      {
+        "sym": "a",
+        "mean": "밑변의 길이"
+      },
+      {
+        "sym": "h",
+        "mean": "밑변에 대한 높이"
+      }
+    ],
+    "example": "밑변 $8\\\\,\\\\mathrm{cm}$, 높이 $5\\\\,\\\\mathrm{cm}$이면 $S = \\frac{1}{2} \\times 8 \\\\times 5 = 20\\\\,\\\\mathrm{cm}^{2}$입니다.",
+    "whenToUse": "땅의 넓이, 삼각형 모양 천의 면적처럼 삼각형 넓이를 구할 때 씁니다.",
+    "relatedIds": [
+      "el-quad-area",
+      "el-circle"
+    ],
+    "keywords": [
+      "삼각형",
+      "넓이",
+      "면적",
+      "triangle"
+    ]
+  },
+  {
+    "id": "el-quad-area",
+    "stage": "elementary",
+    "topic": "plane",
+    "title": "사각형의 넓이",
+    "titleEn": "Areas of Quadrilaterals",
+    "formula": "S = a \\times h, \\qquad S = \\frac{(a+b)h}{2}, \\qquad S = \\frac{d_1 d_2}{2}",
+    "summary": "직사각형과 평행사변형은 밑변 × 높이, 사다리꼴은 (윗변 + 아랫변) × 높이 ÷ 2, 마름모는 두 대각선의 곱 ÷ 2로 넓이를 구합니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "밑변과 윗변(또는 가로와 세로)"
+      },
+      {
+        "sym": "h",
+        "mean": "높이"
+      },
+      {
+        "sym": "d_1,\\ d_2",
+        "mean": "마름모의 두 대각선"
+      }
+    ],
+    "example": "윗변 $4\\\\,\\\\mathrm{cm}$, 아랫변 $8\\\\,\\\\mathrm{cm}$, 높이 $5\\\\,\\\\mathrm{cm}$인 사다리꼴의 넓이는 $\\frac{(4+8)\\\\times 5}{2} = 30\\\\,\\\\mathrm{cm}^{2}$입니다.",
+    "whenToUse": "방·마당·종이의 넓이를 구하거나, 필요한 양을 견적 낼 때 씁니다.",
+    "relatedIds": [
+      "el-tri-area",
+      "el-cuboid"
+    ],
+    "keywords": [
+      "사각형",
+      "넓이",
+      "평행사변형",
+      "사다리꼴",
+      "마름모"
+    ]
+  },
+  {
+    "id": "el-circle",
+    "stage": "elementary",
+    "topic": "plane",
+    "title": "원의 둘레와 넓이",
+    "titleEn": "Circumference and Area of a Circle",
+    "formula": "C = 2\\pi r = \\pi d, \\qquad S = \\pi r^{2}",
+    "summary": "원의 둘레는 지름 × 원주율, 넓이는 반지름 × 반지름 × 원주율입니다. 원주율 $\\pi$는 약 3.14(또는 $\\frac{22}{7}$)로 계산합니다.",
+    "variables": [
+      {
+        "sym": "r",
+        "mean": "반지름"
+      },
+      {
+        "sym": "d",
+        "mean": "지름 ($d=2r$)"
+      },
+      {
+        "sym": "\\pi",
+        "mean": "원주율, 약 3.14159"
+      }
+    ],
+    "example": "반지름 $5\\\\,\\\\mathrm{cm}$인 원의 둘레는 $2 \\\\times 3.14 \\\\times 5 = 31.4\\\\,\\\\mathrm{cm}$이고 넓이는 $3.14 \\\\times 5^{2} = 78.5\\\\,\\\\mathrm{cm}^{2}$입니다.",
+    "whenToUse": "원형 테이블·화단의 둘레(울타리 길이)나 넓이(페인트 양)를 구할 때 씁니다.",
+    "relatedIds": [
+      "el-tri-area",
+      "el-cylinder",
+      "el-cone-sphere"
+    ],
+    "keywords": [
+      "원",
+      "둘레",
+      "넓이",
+      "원주율",
+      "circle",
+      "pi"
+    ]
+  },
+  {
+    "id": "el-polygon-sum",
+    "stage": "elementary",
+    "topic": "plane",
+    "title": "다각형의 내각의 합",
+    "titleEn": "Interior Angle Sum of a Polygon",
+    "formula": "(n-2) \\times 180^{\\circ}",
+    "summary": "한 꼭짓점에서 대각선을 그어 삼각형 $(n-2)$개로 나눌 수 있으므로, $n$각형의 내각의 합은 삼각형의 각 합 180도에 그 개수를 곱한 값입니다.",
+    "variables": [
+      {
+        "sym": "n",
+        "mean": "다각형의 변(꼭짓점)의 개수"
+      }
+    ],
+    "example": "육각형은 $(6-2) \\\\times 180^{\\circ} = 720^{\\circ}$입니다. 정육각형이라면 한 각은 $720^{\\circ} \\\\div 6 = 120^{\\circ}$입니다.",
+    "whenToUse": "정다각형의 한 각을 구할 때, 다각형 타일이나 도형 문제에서 씁니다.",
+    "relatedIds": [
+      "el-tri-angle",
+      "mi-cyclic-quad"
+    ],
+    "keywords": [
+      "다각형",
+      "내각",
+      "정다각형",
+      "polygon"
+    ]
+  },
+  {
+    "id": "el-cuboid",
+    "stage": "elementary",
+    "topic": "solid",
+    "title": "직육면체의 부피와 겉넓이",
+    "titleEn": "Volume and Surface Area of a Cuboid",
+    "formula": "V = a \\times b \\times c, \\qquad S = 2(ab + bc + ca)",
+    "summary": "직육면체의 부피는 가로·세로·높이의 곱이고, 겉넓이는 서로 마주 보는 세 쌍의 면의 넓이를 더한 값입니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b,\\ c",
+        "mean": "가로, 세로, 높이"
+      },
+      {
+        "sym": "V",
+        "mean": "부피"
+      },
+      {
+        "sym": "S",
+        "mean": "겉넓이"
+      }
+    ],
+    "example": "가로 $3$, 세로 $4$, 높이 $5\\\\,\\\\mathrm{cm}$이면 부피는 $3 \\\\times 4 \\\\times 5 = 60\\\\,\\\\mathrm{cm}^{3}$, 겉넓이는 $2(12+20+15) = 94\\\\,\\\\mathrm{cm}^{2}$입니다.",
+    "whenToUse": "상자에 물건이 얼마나 들어가는지, 포장지가 얼마나 필요한지 구할 때 씁니다.",
+    "relatedIds": [
+      "el-cube",
+      "el-cylinder",
+      "el-unit"
+    ],
+    "keywords": [
+      "직육면체",
+      "부피",
+      "겉넓이",
+      "volume"
+    ]
+  },
+  {
+    "id": "el-cube",
+    "stage": "elementary",
+    "topic": "solid",
+    "title": "정육면체의 부피와 겉넓이",
+    "titleEn": "Volume and Surface Area of a Cube",
+    "formula": "V = a^{3}, \\qquad S = 6a^{2}",
+    "summary": "모든 모서리의 길이가 같은 직육면체입니다. 한 모서리를 세 번 곱하면 부피, 한 면의 넓이에 6을 곱하면 겉넓이입니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "한 모서리의 길이"
+      }
+    ],
+    "example": "한 모서리가 $4\\\\,\\\\mathrm{cm}$이면 부피는 $4^{3} = 64\\\\,\\\\mathrm{cm}^{3}$, 겉넓이는 $6 \\\\times 4^{2} = 96\\\\,\\\\mathrm{cm}^{2}$입니다.",
+    "whenToUse": "정육면체 주사위·블록의 부피나 포장 면적을 구할 때 씁니다.",
+    "relatedIds": [
+      "el-cuboid",
+      "el-cone-sphere"
+    ],
+    "keywords": [
+      "정육면체",
+      "부피",
+      "겉넓이",
+      "cube"
+    ]
+  },
+  {
+    "id": "el-cylinder",
+    "stage": "elementary",
+    "topic": "solid",
+    "title": "원기둥의 부피와 겉넓이",
+    "titleEn": "Volume and Surface Area of a Cylinder",
+    "formula": "V = \\pi r^{2} h, \\qquad S = 2\\pi r^{2} + 2\\pi r h",
+    "summary": "밑면인 원의 넓이에 높이를 곱하면 부피가 됩니다. 겉넓이는 위아래 두 원과, 펼치면 직사각형이 되는 옆면을 더한 값입니다.",
+    "variables": [
+      {
+        "sym": "r",
+        "mean": "밑면의 반지름"
+      },
+      {
+        "sym": "h",
+        "mean": "높이"
+      }
+    ],
+    "example": "반지름 $2\\\\,\\\\mathrm{cm}$, 높이 $10\\\\,\\\\mathrm{cm}$이면 부피는 $\\\\pi \\\\times 4 \\\\times 10 = 40\\\\pi \\\\approx 125.6\\\\,\\\\mathrm{cm}^{3}$, 겉넓이는 $8\\\\pi + 40\\\\pi = 48\\\\pi \\\\approx 150.7\\\\,\\\\mathrm{cm}^{2}$입니다.",
+    "whenToUse": "캔·물통의 용량이나 필요한 철판의 넓이를 구할 때 씁니다.",
+    "relatedIds": [
+      "el-circle",
+      "el-cone-sphere",
+      "el-cuboid"
+    ],
+    "keywords": [
+      "원기둥",
+      "부피",
+      "겉넓이",
+      "cylinder"
+    ]
+  },
+  {
+    "id": "el-cone-sphere",
+    "stage": "elementary",
+    "topic": "solid",
+    "title": "원뿔과 구의 부피",
+    "titleEn": "Volume of a Cone and a Sphere",
+    "formula": "V_{\\text{cone}} = \\frac{1}{3}\\pi r^{2} h, \\qquad V_{\\text{sphere}} = \\frac{4}{3}\\pi r^{3}, \\qquad S_{\\text{sphere}} = 4\\pi r^{2}",
+    "summary": "원뿔의 부피는 같은 밑면과 높이를 가진 원기둥의 $\\frac{1}{3}$입니다. 구의 부피는 반지름을 세 번 곱한 값의 $\\frac{4}{3}$배이고, 겉넓이는 큰 원 넓이의 4배입니다.",
+    "variables": [
+      {
+        "sym": "r",
+        "mean": "밑면 또는 구의 반지름"
+      },
+      {
+        "sym": "h",
+        "mean": "원뿔의 높이"
+      }
+    ],
+    "example": "반지름 $3\\\\,\\\\mathrm{cm}$인 구의 부피는 $\\\\frac{4}{3}\\\\pi \\\\times 27 = 36\\\\pi \\\\approx 113.1\\\\,\\\\mathrm{cm}^{3}$, 겉넓이는 $4\\\\pi \\\\times 9 = 36\\\\pi \\\\approx 113.1\\\\,\\\\mathrm{cm}^{2}$입니다.",
+    "whenToUse": "아이스크림 콘·공 모양 물체의 부피나 표면적을 구할 때 씁니다.",
+    "relatedIds": [
+      "el-cylinder",
+      "el-circle",
+      "hi-volume-revolution"
+    ],
+    "keywords": [
+      "원뿔",
+      "구",
+      "부피",
+      "겉넓이",
+      "cone",
+      "sphere"
+    ]
+  },
+  {
+    "id": "el-mean",
+    "stage": "elementary",
+    "topic": "data",
+    "title": "평균",
+    "titleEn": "Mean (Average)",
+    "formula": "\\text{평균} = \\frac{\\text{자료 값의 합}}{\\text{자료의 개수}}",
+    "summary": "여러 자료를 고르게 나누었을 때의 값을 평균이라 합니다. 자료 값들을 모두 더한 뒤 개수로 나누어 구합니다.",
+    "variables": [
+      {
+        "sym": "\\text{합}",
+        "mean": "모든 자료 값을 더한 값"
+      },
+      {
+        "sym": "\\text{개수}",
+        "mean": "자료의 수"
+      }
+    ],
+    "example": "$80, 90, 70, 95, 85$점의 평균은 $(80+90+70+95+85) \\\\div 5 = 420 \\\\div 5 = 84$점입니다.",
+    "whenToUse": "성적·기온·몸무게처럼 여러 값의 대표값을 구할 때 씁니다.",
+    "relatedIds": [
+      "el-mean-sum",
+      "mi-median-mode",
+      "mi-variance"
+    ],
+    "keywords": [
+      "평균",
+      "mean",
+      "average",
+      "대푯값"
+    ]
+  },
+  {
+    "id": "el-mean-sum",
+    "stage": "elementary",
+    "topic": "data",
+    "title": "평균·합·개수의 관계",
+    "titleEn": "Mean, Total and Count",
+    "formula": "\\text{합} = \\text{평균} \\times \\text{개수}, \\qquad \\text{개수} = \\frac{\\text{합}}{\\text{평균}}",
+    "summary": "평균에 개수를 곱하면 전체 합이 되고, 합을 평균으로 나누면 개수가 됩니다. 평균이 변했을 때 빠지거나 더해진 값을 구할 때 특히 유용합니다.",
+    "variables": [
+      {
+        "sym": "\\text{합}",
+        "mean": "자료 값의 총합"
+      },
+      {
+        "sym": "\\text{평균}",
+        "mean": "자료의 평균"
+      },
+      {
+        "sym": "\\text{개수}",
+        "mean": "자료의 수"
+      }
+    ],
+    "example": "5명의 평균이 12점이면 합은 $12 \\\\times 5 = 60$점입니다. 한 명이 더해져 6명의 평균이 13점이 되면 새 합은 $78$점이므로 더해진 사람의 점수는 $78 - 60 = 18$점입니다.",
+    "whenToUse": "평균이 주어졌을 때 전체 합이나 빠진 값을 역으로 구할 때 씁니다.",
+    "relatedIds": [
+      "el-mean",
+      "mi-median-mode"
+    ],
+    "keywords": [
+      "평균",
+      "합계",
+      "개수",
+      "역산"
+    ]
+  },
+  {
+    "id": "el-probability",
+    "stage": "elementary",
+    "topic": "data",
+    "title": "가능성과 확률",
+    "titleEn": "Chance and Probability",
+    "formula": "P = \\frac{\\text{사건이 일어나는 경우의 수}}{\\text{일어날 수 있는 모든 경우의 수}}",
+    "summary": "어떤 일이 일어날 가능성을 0과 1 사이의 수로 나타낸 것이 확률입니다. 모든 경우가 똑같이 일어난다고 볼 수 있을 때, 경우의 수를 세어 구합니다.",
+    "variables": [
+      {
+        "sym": "P",
+        "mean": "사건이 일어날 확률"
+      },
+      {
+        "sym": "\\text{경우의 수}",
+        "mean": "셀 수 있는 가짓수"
+      }
+    ],
+    "example": "주사위를 한 번 던져 짝수가 나올 확률은 짝수가 $2,4,6$의 3가지, 전체가 6가지이므로 $\\frac{3}{6} = \\frac{1}{2}$입니다.",
+    "whenToUse": "주머니에서 공을 꺼내거나 주사위·카드처럼 경우를 셀 수 있는 상황에서 씁니다.",
+    "relatedIds": [
+      "mi-probability",
+      "mi-counting"
+    ],
+    "keywords": [
+      "확률",
+      "가능성",
+      "경우의 수",
+      "probability"
+    ]
+  },
+  {
+    "id": "el-speed",
+    "stage": "elementary",
+    "topic": "data",
+    "title": "속력·거리·시간",
+    "titleEn": "Speed, Distance and Time",
+    "formula": "d = v \\times t, \\qquad v = \\frac{d}{t}, \\qquad t = \\frac{d}{v}",
+    "summary": "속력은 단위 시간 동안 간 거리입니다. 거리·속력·시간 중 두 가지를 알면 나머지 하나를 구할 수 있습니다.",
+    "variables": [
+      {
+        "sym": "d",
+        "mean": "거리"
+      },
+      {
+        "sym": "v",
+        "mean": "속력(단위 시간당 거리)"
+      },
+      {
+        "sym": "t",
+        "mean": "걸린 시간"
+      }
+    ],
+    "example": "시속 $60\\\\,\\\\mathrm{km}$로 3시간 가면 $60 \\\\times 3 = 180\\\\,\\\\mathrm{km}$입니다. $150\\\\,\\\\mathrm{km}$를 2시간 30분($2.5$시간)에 갔다면 속력은 $150 \\\\div 2.5 = 60\\\\,\\\\mathrm{km/h}$입니다.",
+    "whenToUse": "이동 시간을 예상하거나, 늦지 않게 출발 시각을 정할 때 씁니다.",
+    "relatedIds": [
+      "el-unit",
+      "el-ratio"
+    ],
+    "keywords": [
+      "속력",
+      "거리",
+      "시간",
+      "speed",
+      "시속"
+    ]
+  },
+  {
+    "id": "el-unit",
+    "stage": "elementary",
+    "topic": "data",
+    "title": "단위 환산",
+    "titleEn": "Unit Conversion",
+    "formula": "1\\,\\mathrm{m} = 100\\,\\mathrm{cm}, \\quad 1\\,\\mathrm{km} = 1000\\,\\mathrm{m}, \\quad 1\\,\\mathrm{L} = 1000\\,\\mathrm{mL}",
+    "summary": "같은 양을 다른 단위로 나타내는 것이 단위 환산입니다. 큰 단위에서 작은 단위로 갈 때는 곱하고, 작은 단위에서 큰 단위로 갈 때는 나눕니다.",
+    "variables": [
+      {
+        "sym": "\\mathrm{m}",
+        "mean": "미터(길이)"
+      },
+      {
+        "sym": "\\mathrm{L}",
+        "mean": "리터(들이)"
+      },
+      {
+        "sym": "\\mathrm{g}",
+        "mean": "그램(무게)"
+      }
+    ],
+    "example": "$2.4\\\\,\\\\mathrm{km} = 2400\\\\,\\\\mathrm{m}$이고 $3.5\\\\,\\\\mathrm{L} = 3500\\\\,\\\\mathrm{mL}$입니다. 무게도 $1\\\\,\\\\mathrm{kg} = 1000\\\\,\\\\mathrm{g}$입니다.",
+    "whenToUse": "단위가 다른 자료를 비교하거나 계산에 넣기 전에 같은 단위로 맞출 때 씁니다.",
+    "relatedIds": [
+      "el-unit-area",
+      "el-place-value"
+    ],
+    "keywords": [
+      "단위",
+      "환산",
+      "m",
+      "km",
+      "L",
+      "kg"
+    ]
+  },
+  {
+    "id": "el-unit-area",
+    "stage": "elementary",
+    "topic": "data",
+    "title": "넓이·부피 단위 환산",
+    "titleEn": "Area and Volume Unit Conversion",
+    "formula": "1\\,\\mathrm{m}^{2} = 10\\,000\\,\\mathrm{cm}^{2}, \\qquad 1\\,\\mathrm{m}^{3} = 1000\\,\\mathrm{L}",
+    "summary": "넓이는 길이 단위의 제곱, 부피는 세제곱이므로 100이 아니라 $100^{2}=10\\,000$, $100^{3}=1\\,000\\,000$배가 됩니다. 부피에서는 $1000\\,\\mathrm{cm}^{3} = 1\\,\\mathrm{L}$도 자주 씁니다.",
+    "variables": [
+      {
+        "sym": "\\mathrm{m}^{2}",
+        "mean": "제곱미터(넓이)"
+      },
+      {
+        "sym": "\\mathrm{m}^{3}",
+        "mean": "세제곱미터(부피)"
+      }
+    ],
+    "example": "$1\\\\,\\\\mathrm{m}^{2}$은 한 변이 $100\\\\,\\\\mathrm{cm}$인 정사각형이므로 $10\\\\,000\\\\,\\\\mathrm{cm}^{2}$입니다. $1\\\\,\\\\mathrm{m}^{3}$은 $1000\\\\,\\\\mathrm{L}$짜리 물통 하나와 같습니다.",
+    "whenToUse": "넓이나 부피를 다른 단위로 바꿔 견적을 낼 때 씁니다.",
+    "relatedIds": [
+      "el-unit",
+      "el-cuboid"
+    ],
+    "keywords": [
+      "넓이",
+      "부피",
+      "단위",
+      "제곱미터"
+    ]
+  }
+]

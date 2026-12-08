@@ -1,0 +1,934 @@
+[
+  {
+    "id": "mi-prime-factorization",
+    "stage": "middle",
+    "topic": "prime",
+    "title": "소인수분해",
+    "titleEn": "Prime Factorization",
+    "formula": "360 = 2^{3} \\times 3^{2} \\times 5",
+    "summary": "1보다 큰 모든 자연수는 소수들의 곱으로 유일하게 나타낼 수 있습니다. 작은 소수부터 차례로 나누어 보면 됩니다.",
+    "variables": [
+      {
+        "sym": "360",
+        "mean": "분해할 합성수"
+      },
+      {
+        "sym": "2,\\ 3,\\ 5",
+        "mean": "소인수"
+      }
+    ],
+    "example": "$84 = 2 \\\\times 42 = 2 \\\\times 2 \\\\times 21 = 2^{2} \\\\times 3 \\\\times 7$입니다. 어떤 순서로 나누어도 결과는 같습니다.",
+    "whenToUse": "약수나 최대공약수를 구할 때, 분모를 유리화할 때, 큰 수의 곱셈을 정리할 때 씁니다.",
+    "relatedIds": [
+      "el-divisibility",
+      "mi-divisor-count",
+      "mi-gcd-lcm-prime"
+    ],
+    "keywords": [
+      "소인수분해",
+      "소수",
+      "prime",
+      "factorization"
+    ]
+  },
+  {
+    "id": "mi-divisor-count",
+    "stage": "middle",
+    "topic": "prime",
+    "title": "약수의 개수",
+    "titleEn": "Number of Divisors",
+    "formula": "a = p^{e_1} q^{e_2} \\cdots \\;\\Longrightarrow\\; \\text{약수의 개수} = (e_1+1)(e_2+1)\\cdots",
+    "summary": "소인수분해했을 때 각 지수에 1을 더해 모두 곱하면 약수의 개수가 됩니다. 각 소수를 0개부터 지수 개까지 고르는 경우의 수이기 때문입니다.",
+    "variables": [
+      {
+        "sym": "p,\\ q",
+        "mean": "서로 다른 소인수"
+      },
+      {
+        "sym": "e_1,\\ e_2",
+        "mean": "각 소인수의 지수"
+      }
+    ],
+    "example": "$360 = 2^{3}\\\\cdot 3^{2}\\\\cdot 5$이므로 약수는 $(3+1)(2+1)(1+1) = 24$개입니다.",
+    "whenToUse": "약수의 개수를 하나하나 세지 않고 구할 때, 약수의 개수가 특정 수가 되는 자연수를 찾을 때 씁니다.",
+    "relatedIds": [
+      "mi-prime-factorization",
+      "el-gcd"
+    ],
+    "keywords": [
+      "약수",
+      "약수의 개수",
+      "지수",
+      "divisor"
+    ]
+  },
+  {
+    "id": "mi-gcd-lcm-prime",
+    "stage": "middle",
+    "topic": "prime",
+    "title": "소인수분해로 최대공약수·최소공배수 구하기",
+    "titleEn": "GCD and LCM by Prime Factorization",
+    "formula": "\\gcd = 2^{\\min(e,e')} 3^{\\min(f,f')}\\cdots, \\qquad \\operatorname{lcm} = 2^{\\max(e,e')} 3^{\\max(f,f')}\\cdots",
+    "summary": "공통 소인수는 지수가 작은 쪽을, 최소공배수는 지수가 큰 쪽을 골라 곱합니다. 지수가 0인 소인수(한쪽에만 있는 소인수)도 최소공배수에는 포함됩니다.",
+    "variables": [
+      {
+        "sym": "e,\\ e'",
+        "mean": "각 수에서 같은 소인수의 지수"
+      }
+    ],
+    "example": "$12 = 2^{2}\\\\cdot 3$, $18 = 2\\\\cdot 3^{2}$이므로 $\\\\gcd = 2^{1}\\\\cdot 3^{1} = 6$, $\\\\operatorname{lcm} = 2^{2}\\\\cdot 3^{2} = 36$입니다.",
+    "whenToUse": "분모가 다른 분수의 통분, 톱니바퀴가 다시 맞물리는 주기, 두 수의 공약수·공배수를 다룰 때 씁니다.",
+    "relatedIds": [
+      "el-gcd",
+      "el-gcd-lcm",
+      "mi-prime-factorization"
+    ],
+    "keywords": [
+      "최대공약수",
+      "최소공배수",
+      "GCD",
+      "LCM",
+      "소인수분해"
+    ]
+  },
+  {
+    "id": "mi-integer-rules",
+    "stage": "middle",
+    "topic": "prime",
+    "title": "정수와 유리수의 곱셈·나눗셈 부호",
+    "titleEn": "Sign Rules for Integers",
+    "formula": "(-a)\\times(-b) = ab, \\qquad (-a)\\times b = -ab, \\qquad \\frac{-a}{-b} = \\frac{a}{b}",
+    "summary": "부호가 같은 두 수의 곱과 몫은 양수, 부호가 다른 두 수의 곱과 몫은 음수입니다. 뺄셈은 빼는 수의 부호를 바꾸어 더하는 것으로 계산합니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "양수"
+      },
+      {
+        "sym": "-a",
+        "mean": "음수"
+      }
+    ],
+    "example": "$(-3) \\\\times (-4) = 12$, $(-3) \\\\times 4 = -12$입니다. $5 - (-2) = 5 + 2 = 7$처럼 뺄셈은 부호를 바꿔 덧셈으로 바꿉니다.",
+    "whenToUse": "음수가 섞인 계산에서 부호를 정할 때, 괄호를 풀 때 씁니다.",
+    "relatedIds": [
+      "mi-absolute",
+      "mi-linear-eq"
+    ],
+    "keywords": [
+      "정수",
+      "부호",
+      "음수",
+      "integer",
+      "곱셈"
+    ]
+  },
+  {
+    "id": "mi-absolute",
+    "stage": "middle",
+    "topic": "prime",
+    "title": "절댓값",
+    "titleEn": "Absolute Value",
+    "formula": "|a| = \\begin{cases} a & (a \\ge 0) \\\\ -a & (a < 0) \\end{cases}",
+    "summary": "절댓값은 수직선에서 0까지의 거리이므로 항상 0 이상입니다. 음수의 절댓값은 부호를 떼어 낸 값입니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "실수"
+      }
+    ],
+    "example": "$|-7| = 7$, $|3| = 3$, $|0| = 0$입니다. 두 수의 거리는 $|a-b|$로 구하므로 $2$와 $7$의 거리는 $|2-7| = 5$입니다.",
+    "whenToUse": "부호와 상관없이 크기만 비교할 때, 두 수 사이의 거리를 구할 때 씁니다.",
+    "relatedIds": [
+      "mi-integer-rules",
+      "el-place-value"
+    ],
+    "keywords": [
+      "절댓값",
+      "absolute",
+      "거리",
+      "음수"
+    ]
+  },
+  {
+    "id": "mi-exponent-law",
+    "stage": "middle",
+    "topic": "roots",
+    "title": "지수법칙",
+    "titleEn": "Laws of Exponents",
+    "formula": "a^{m}a^{n}=a^{m+n}, \\quad \\frac{a^{m}}{a^{n}}=a^{m-n}, \\quad (a^{m})^{n}=a^{mn}, \\quad (ab)^{n}=a^{n}b^{n}",
+    "summary": "같은 밑을 가진 거듭제곱끼리는 곱할 때 지수를 더하고 나눌 때 지수를 뺍니다. 거듭제곱을 다시 거듭제곱하면 지수를 곱합니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "밑 (0이 아닌 수)"
+      },
+      {
+        "sym": "m,\\ n",
+        "mean": "지수"
+      }
+    ],
+    "example": "$2^{3} \\\\times 2^{4} = 2^{7} = 128$, $(2^{3})^{2} = 2^{6} = 64$입니다. $\\\\frac{3^{5}}{3^{2}} = 3^{3} = 27$입니다.",
+    "whenToUse": "큰 수를 간단히 나타낼 때, 다항식의 곱셈을 정리할 때, 지수·로그 계산의 기초로 씁니다.",
+    "relatedIds": [
+      "hi-rational-exponent",
+      "hi-log-law"
+    ],
+    "keywords": [
+      "지수법칙",
+      "거듭제곱",
+      "exponent",
+      "power"
+    ]
+  },
+  {
+    "id": "mi-sqrt",
+    "stage": "middle",
+    "topic": "roots",
+    "title": "제곱근의 성질",
+    "titleEn": "Properties of Square Roots",
+    "formula": "\\sqrt{a^{2}} = |a|, \\qquad \\sqrt{a}\\sqrt{b} = \\sqrt{ab}, \\qquad \\left(\\sqrt{a}\\right)^{2} = a",
+    "summary": "제곱근은 제곱해서 그 수가 되는 값입니다. 제곱한 수의 제곱근은 절댓값이 되며, 곱셈은 근호 안에서 그대로 곱할 수 있습니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "0 이상의 수"
+      }
+    ],
+    "example": "$\\\\sqrt{9 \\\\times 4} = \\\\sqrt{36} = 6$이고 $\\\\sqrt{9}\\\\sqrt{4} = 3 \\\\times 2 = 6$입니다. $\\\\sqrt{(-5)^{2}} = 5$입니다.",
+    "whenToUse": "무리수를 간단히 정리할 때, 피타고라스 정리로 길이를 구할 때 씁니다.",
+    "relatedIds": [
+      "mi-rationalize",
+      "mi-pythagoras",
+      "mi-exponent-law"
+    ],
+    "keywords": [
+      "제곱근",
+      "루트",
+      "sqrt",
+      "무리수"
+    ]
+  },
+  {
+    "id": "mi-rationalize",
+    "stage": "middle",
+    "topic": "roots",
+    "title": "분모의 유리화",
+    "titleEn": "Rationalizing the Denominator",
+    "formula": "\\frac{1}{\\sqrt{a}} = \\frac{\\sqrt{a}}{a}, \\qquad \\frac{1}{\\sqrt{a}+\\sqrt{b}} = \\frac{\\sqrt{a}-\\sqrt{b}}{a-b}",
+    "summary": "분모에 근호가 있으면 계산과 크기 비교가 어렵기 때문에, 분모와 분자에 같은 값을 곱해 분모를 유리수로 만듭니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "0 이상의 수 ($a \\ne b$)"
+      }
+    ],
+    "example": "$\\\\frac{2}{\\\\sqrt{3}} = \\\\frac{2\\\\sqrt{3}}{3}$이고 $\\\\frac{1}{\\\\sqrt{5}-2} = \\\\frac{\\\\sqrt{5}+2}{5-4} = \\\\sqrt{5}+2$입니다.",
+    "whenToUse": "무리수가 분모에 있을 때 값을 간단히 하거나 근삿값을 구할 때 씁니다.",
+    "relatedIds": [
+      "mi-sqrt",
+      "mi-exponent-law"
+    ],
+    "keywords": [
+      "유리화",
+      "분모",
+      "근호",
+      "rationalize"
+    ]
+  },
+  {
+    "id": "mi-linear-eq",
+    "stage": "middle",
+    "topic": "equation",
+    "title": "일차방정식의 해",
+    "titleEn": "Solving a Linear Equation",
+    "formula": "ax + b = 0 \\;\\Longrightarrow\\; x = -\\frac{b}{a} \\quad (a \\ne 0)",
+    "summary": "미지수가 한 개이고 차수가 1인 방정식입니다. 이항해서 $x$가 있는 항과 상수항을 각각 한쪽에 모은 뒤 계수로 나눕니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "x의 계수 (0이 아님)"
+      },
+      {
+        "sym": "b",
+        "mean": "상수항"
+      }
+    ],
+    "example": "$3x + 5 = 20$에서 $3x = 15$이므로 $x = 5$입니다. $2(x-1) = x+4$는 괄호를 풀어 $x = 6$을 얻습니다.",
+    "whenToUse": "모르는 값 하나를 조건에서 거꾸로 계산할 때, 농도·거리·가격 문제를 식으로 세울 때 씁니다.",
+    "relatedIds": [
+      "mi-linear-ineq",
+      "mi-simultaneous",
+      "mi-integer-rules"
+    ],
+    "keywords": [
+      "일차방정식",
+      "방정식",
+      "이항",
+      "linear equation"
+    ]
+  },
+  {
+    "id": "mi-ineq-property",
+    "stage": "middle",
+    "topic": "equation",
+    "title": "부등식의 성질",
+    "titleEn": "Properties of Inequalities",
+    "formula": "a < b \\Rightarrow a+c < b+c, \\qquad a<b,\\ c>0 \\Rightarrow ac<bc, \\qquad a<b,\\ c<0 \\Rightarrow ac>bc",
+    "summary": "부등식의 양변에 같은 수를 더하거나 빼도 부등호 방향은 그대로입니다. 음수를 곱하거나 나누면 부등호 방향이 뒤집힙니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "비교하는 두 수"
+      },
+      {
+        "sym": "c",
+        "mean": "양변에 적용하는 수"
+      }
+    ],
+    "example": "$3 < 5$의 양변에 $-2$를 곱하면 $-6 > -10$이 되어 방향이 바뀝니다. $-2x > 8$은 양변을 $-2$로 나누어 $x < -4$입니다.",
+    "whenToUse": "부등식을 풀 때, 범위를 구할 때 부등호 방향을 판단할 때 씁니다.",
+    "relatedIds": [
+      "mi-linear-ineq",
+      "mi-absolute"
+    ],
+    "keywords": [
+      "부등식",
+      "부등호",
+      "음수",
+      "inequality"
+    ]
+  },
+  {
+    "id": "mi-linear-ineq",
+    "stage": "middle",
+    "topic": "equation",
+    "title": "일차부등식의 해",
+    "titleEn": "Solving a Linear Inequality",
+    "formula": "ax + b > 0 \\;\\Longrightarrow\\; x > -\\frac{b}{a}\\ (a>0), \\qquad x < -\\frac{b}{a}\\ (a<0)",
+    "summary": "일차방정식과 같은 방식으로 정리하지만, 계수로 나눌 때 그 부호에 따라 부등호 방향이 달라집니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "x의 계수"
+      },
+      {
+        "sym": "b",
+        "mean": "상수항"
+      }
+    ],
+    "example": "$2x - 6 \\\\le 0$이면 $2x \\\\le 6$, $x \\\\le 3$입니다. $-3x + 6 \\\\le 0$이면 $-3x \\\\le -6$에서 $x \\\\ge 2$입니다.",
+    "whenToUse": "조건을 만족하는 값의 범위를 구할 때, 예산·시간의 한계를 식으로 나타낼 때 씁니다.",
+    "relatedIds": [
+      "mi-ineq-property",
+      "mi-linear-eq"
+    ],
+    "keywords": [
+      "일차부등식",
+      "범위",
+      "부등호",
+      "inequality"
+    ]
+  },
+  {
+    "id": "mi-simultaneous",
+    "stage": "middle",
+    "topic": "equation",
+    "title": "연립일차방정식의 해",
+    "titleEn": "System of Two Linear Equations",
+    "formula": "\\begin{cases} ax+by=e \\\\ cx+dy=f \\end{cases} \\;\\Longrightarrow\\; x=\\frac{ed-bf}{ad-bc},\\quad y=\\frac{af-ce}{ad-bc}",
+    "summary": "두 일차방정식을 동시에 만족하는 $x, y$를 구합니다. 한 문자를 소거하거나 대입해 미지수를 하나로 줄입니다. $ad-bc=0$이면 해가 하나로 정해지지 않습니다.",
+    "variables": [
+      {
+        "sym": "a,b,c,d",
+        "mean": "각 식의 계수"
+      },
+      {
+        "sym": "e,\\ f",
+        "mean": "상수항"
+      },
+      {
+        "sym": "x,\\ y",
+        "mean": "구하려는 두 값"
+      }
+    ],
+    "example": "$2x+y=5$, $x-y=1$을 더하면 $3x=6$이므로 $x=2$, 이를 대입해 $y=1$입니다.",
+    "whenToUse": "두 조건을 동시에 만족하는 값을 구할 때(나이·거리·가격 문제, 두 직선의 교점) 씁니다.",
+    "relatedIds": [
+      "mi-linear-eq",
+      "mi-linear-func"
+    ],
+    "keywords": [
+      "연립방정식",
+      "소거",
+      "대입",
+      "simultaneous"
+    ]
+  },
+  {
+    "id": "mi-linear-func",
+    "stage": "middle",
+    "topic": "function",
+    "title": "일차함수와 기울기",
+    "titleEn": "Linear Function and Slope",
+    "formula": "y = ax + b, \\qquad a = \\frac{y_2 - y_1}{x_2 - x_1}",
+    "summary": "일차함수의 그래프는 직선이고, $a$는 기울기(가로로 1만큼 갈 때 세로로 변하는 양), $b$는 $y$절편입니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "기울기"
+      },
+      {
+        "sym": "b",
+        "mean": "y절편"
+      },
+      {
+        "sym": "(x_1,y_1),(x_2,y_2)",
+        "mean": "직선 위의 두 점"
+      }
+    ],
+    "example": "점 $(1,2)$와 $(3,8)$을 지나는 직선의 기울기는 $\\\\frac{8-2}{3-1} = 3$이고, 식은 $y = 3x - 1$입니다.",
+    "whenToUse": "두 양이 일정한 비율로 변할 때 관계식을 세울 때, 그래프의 증가·감소를 읽을 때 씁니다.",
+    "relatedIds": [
+      "mi-parallel-perp",
+      "mi-quad-vertex",
+      "mi-simultaneous"
+    ],
+    "keywords": [
+      "일차함수",
+      "기울기",
+      "직선",
+      "slope",
+      "y절편"
+    ]
+  },
+  {
+    "id": "mi-parallel-perp",
+    "stage": "middle",
+    "topic": "function",
+    "title": "두 직선의 평행·수직 조건",
+    "titleEn": "Parallel and Perpendicular Lines",
+    "formula": "l_1 \\parallel l_2 \\iff a_1 = a_2, \\qquad l_1 \\perp l_2 \\iff a_1 a_2 = -1",
+    "summary": "두 직선이 평행하면 기울기가 같고, 수직이면 기울기의 곱이 $-1$입니다. 수직인 경우 한 기울기는 다른 기울기의 음의 역수입니다.",
+    "variables": [
+      {
+        "sym": "a_1,\\ a_2",
+        "mean": "두 직선의 기울기"
+      }
+    ],
+    "example": "$y = 2x + 1$에 수직인 직선의 기울기는 $-\\\\frac{1}{2}$입니다. $y = -3x + 4$와 $y = -3x - 7$은 평행합니다.",
+    "whenToUse": "도형에서 수직·평행 조건을 식으로 확인할 때, 직각을 이루는 직선을 구할 때 씁니다.",
+    "relatedIds": [
+      "mi-linear-func",
+      "hi-line-eq",
+      "hi-point-line-dist"
+    ],
+    "keywords": [
+      "평행",
+      "수직",
+      "기울기",
+      "perpendicular"
+    ]
+  },
+  {
+    "id": "mi-quad-vertex",
+    "stage": "middle",
+    "topic": "function",
+    "title": "이차함수의 꼭짓점과 축",
+    "titleEn": "Vertex of a Parabola",
+    "formula": "y = a(x-p)^{2} + q \\;\\Rightarrow\\; \\text{꼭짓점 } (p,\\ q), \\qquad y = ax^{2}+bx+c \\;\\Rightarrow\\; \\left(-\\frac{b}{2a},\\ c-\\frac{b^{2}}{4a}\\right)",
+    "summary": "이차함수의 그래프는 포물선이고, 표준형 $y=a(x-p)^2+q$에서 꼭짓점이 바로 보입니다. 일반형은 완전제곱으로 고쳐 표준형으로 만듭니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "포물선의 폭과 방향 ($a>0$ 아래로 볼록)"
+      },
+      {
+        "sym": "(p,\\ q)",
+        "mean": "꼭짓점"
+      }
+    ],
+    "example": "$y = x^{2} - 4x + 1 = (x-2)^{2} - 3$이므로 꼭짓점은 $(2,-3)$이고 축은 $x=2$입니다.",
+    "whenToUse": "최댓값·최솟값을 구할 때, 그래프를 그릴 때 씁니다.",
+    "relatedIds": [
+      "mi-linear-func",
+      "hi-discriminant"
+    ],
+    "keywords": [
+      "이차함수",
+      "꼭짓점",
+      "포물선",
+      "parabola",
+      "축"
+    ]
+  },
+  {
+    "id": "mi-poly-mul",
+    "stage": "middle",
+    "topic": "function",
+    "title": "다항식의 곱셈",
+    "titleEn": "Multiplying Polynomials",
+    "formula": "(a+b)(c+d) = ac + ad + bc + bd",
+    "summary": "두 다항식을 곱할 때는 한쪽의 각 항을 다른 쪽의 모든 항에 빠짐없이 곱한 뒤 동류항을 정리합니다. 분배법칙을 두 번 적용한 것과 같습니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "한 다항식의 항"
+      },
+      {
+        "sym": "c,\\ d",
+        "mean": "다른 다항식의 항"
+      }
+    ],
+    "example": "$(x+3)(x-5) = x^{2} - 5x + 3x - 15 = x^{2} - 2x - 15$입니다.",
+    "whenToUse": "전개해서 식을 정리할 때, 곱셈공식을 이해할 때 씁니다.",
+    "relatedIds": [
+      "el-distribute",
+      "hi-square-formula",
+      "hi-cube-formula"
+    ],
+    "keywords": [
+      "다항식",
+      "전개",
+      "곱셈",
+      "분배법칙"
+    ]
+  },
+  {
+    "id": "mi-pythagoras",
+    "stage": "middle",
+    "topic": "geometry",
+    "title": "피타고라스 정리",
+    "titleEn": "Pythagorean Theorem",
+    "formula": "a^{2} + b^{2} = c^{2}",
+    "summary": "직각삼각형에서 두 직각변의 제곱의 합은 빗변의 제곱과 같습니다. 반대로 세 변이 이 관계를 만족하면 그 삼각형은 직각삼각형입니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "직각을 이루는 두 변"
+      },
+      {
+        "sym": "c",
+        "mean": "빗변(직각의 맞은편)"
+      }
+    ],
+    "example": "직각변 $3$과 $4$이면 빗변은 $\\\\sqrt{9+16} = 5$입니다. 빗변이 $13$, 한 직각변이 $5$이면 다른 변은 $\\\\sqrt{169-25} = 12$입니다.",
+    "whenToUse": "직각삼각형의 모르는 변을 구할 때, 두 점 사이의 거리를 구할 때 씁니다.",
+    "relatedIds": [
+      "mi-sqrt",
+      "mi-trig-ratio",
+      "hi-point-line-dist"
+    ],
+    "keywords": [
+      "피타고라스",
+      "직각삼각형",
+      "빗변",
+      "pythagoras"
+    ]
+  },
+  {
+    "id": "mi-similar",
+    "stage": "middle",
+    "topic": "geometry",
+    "title": "삼각형의 닮음과 닮음비",
+    "titleEn": "Similar Triangles",
+    "formula": "a : a' = b : b' = c : c' = k",
+    "summary": "모양이 같고 크기만 다른 두 삼각형을 닮음이라 합니다. 대응하는 세 변의 길이의 비가 일정하고, 세 각의 크기가 각각 같습니다. 닮음의 조건은 AA, SAS, SSS입니다.",
+    "variables": [
+      {
+        "sym": "k",
+        "mean": "닮음비"
+      },
+      {
+        "sym": "a,b,c",
+        "mean": "한 삼각형의 세 변"
+      }
+    ],
+    "example": "두 삼각형의 닮음비가 $2:3$이고 작은 삼각형의 한 변이 $6\\\\,\\\\mathrm{cm}$이면 대응하는 큰 삼각형의 변은 $9\\\\,\\\\mathrm{cm}$입니다.",
+    "whenToUse": "직접 잴 수 없는 높이·거리를 구할 때, 도형 안에서 길이의 비를 이용할 때 씁니다.",
+    "relatedIds": [
+      "mi-similar-area",
+      "mi-pythagoras"
+    ],
+    "keywords": [
+      "닮음",
+      "닮음비",
+      "similar",
+      "AA",
+      "SAS"
+    ]
+  },
+  {
+    "id": "mi-similar-area",
+    "stage": "middle",
+    "topic": "geometry",
+    "title": "닮음비와 넓이·부피의 비",
+    "titleEn": "Area and Volume Ratios from Similarity",
+    "formula": "\\text{(넓이의 비)} = k^{2}, \\qquad \\text{(부피의 비)} = k^{3}",
+    "summary": "닮음비가 $k$이면 넓이는 $k^{2}$배, 부피는 $k^{3}$배가 됩니다. 길이의 비와 넓이·부피의 비를 구별하는 것이 중요합니다.",
+    "variables": [
+      {
+        "sym": "k",
+        "mean": "닮음비"
+      }
+    ],
+    "example": "닮음비 $2:3$인 두 그릇은 넓이의 비가 $4:9$, 부피의 비가 $8:27$입니다. 큰 그릇의 부피가 $54\\\\,\\\\mathrm{L}$라면 작은 그릇은 $16\\\\,\\\\mathrm{L}$입니다.",
+    "whenToUse": "지도·모형·확대 사진에서 실제 넓이와 부피를 계산할 때 씁니다.",
+    "relatedIds": [
+      "mi-similar",
+      "el-cuboid"
+    ],
+    "keywords": [
+      "닮음",
+      "넓이비",
+      "부피비",
+      "similarity"
+    ]
+  },
+  {
+    "id": "mi-circle-angle",
+    "stage": "middle",
+    "topic": "geometry",
+    "title": "원주각과 중심각",
+    "titleEn": "Inscribed Angle Theorem",
+    "formula": "\\angle APB = \\frac{1}{2}\\,\\angle AOB",
+    "summary": "한 호에 대한 원주각은 그 호에 대한 중심각의 절반입니다. 같은 호에 대한 원주각은 어느 점에서 보아도 크기가 같습니다.",
+    "variables": [
+      {
+        "sym": "\\angle AOB",
+        "mean": "중심각"
+      },
+      {
+        "sym": "\\angle APB",
+        "mean": "원 위의 점 P에서 본 원주각"
+      }
+    ],
+    "example": "중심각이 $100^{\\\\circ}$이면 같은 호에 대한 원주각은 $50^{\\\\circ}$입니다. 지름에 대한 원주각은 항상 $90^{\\\\circ}$입니다.",
+    "whenToUse": "원 위의 각을 구할 때, 탈레스 정리처럼 직각을 찾아낼 때 씁니다.",
+    "relatedIds": [
+      "mi-cyclic-quad",
+      "el-tri-angle",
+      "mi-tangent"
+    ],
+    "keywords": [
+      "원주각",
+      "중심각",
+      "원",
+      "inscribed angle"
+    ]
+  },
+  {
+    "id": "mi-cyclic-quad",
+    "stage": "middle",
+    "topic": "geometry",
+    "title": "원에 내접하는 사각형",
+    "titleEn": "Cyclic Quadrilateral",
+    "formula": "\\angle A + \\angle C = 180^{\\circ}, \\qquad \\angle B + \\angle D = 180^{\\circ}",
+    "summary": "네 꼭짓점이 모두 한 원 위에 있는 사각형에서 마주 보는 두 각의 합은 180도입니다. 원주각의 성질에서 바로 나옵니다.",
+    "variables": [
+      {
+        "sym": "\\angle A,\\ \\angle C",
+        "mean": "마주 보는 한 쌍의 각"
+      }
+    ],
+    "example": "원에 내접하는 사각형에서 한 각이 $75^{\\\\circ}$이면 마주 보는 각은 $105^{\\\\circ}$입니다.",
+    "whenToUse": "원이 그려진 도형 문제에서 모르는 각을 구할 때 씁니다.",
+    "relatedIds": [
+      "mi-circle-angle",
+      "el-polygon-sum"
+    ],
+    "keywords": [
+      "내접",
+      "사각형",
+      "원",
+      "cyclic"
+    ]
+  },
+  {
+    "id": "mi-tangent",
+    "stage": "middle",
+    "topic": "geometry",
+    "title": "접선의 길이와 할선",
+    "titleEn": "Tangent and Secant Segments",
+    "formula": "PA = PB, \\qquad PA^{2} = PC \\cdot PD",
+    "summary": "원 밖의 한 점에서 그은 두 접선의 길이는 같습니다. 그 점을 지나는 할선이 원과 만나는 두 점까지의 거리의 곱은 접선 길이의 제곱과 같습니다.",
+    "variables": [
+      {
+        "sym": "PA,\\ PB",
+        "mean": "한 점 P에서 그은 두 접선의 길이"
+      },
+      {
+        "sym": "PC,\\ PD",
+        "mean": "할선이 원과 만나는 두 점까지의 거리"
+      }
+    ],
+    "example": "접선의 길이가 $6$이고 할선의 바깥부분이 $4$이면 $36 = 4 \\\\times PD$에서 $PD = 9$입니다.",
+    "whenToUse": "원 밖의 점에서 그은 선분의 길이를 구할 때 씁니다.",
+    "relatedIds": [
+      "mi-circle-angle",
+      "mi-similar"
+    ],
+    "keywords": [
+      "접선",
+      "할선",
+      "원",
+      "tangent"
+    ]
+  },
+  {
+    "id": "mi-trig-ratio",
+    "stage": "middle",
+    "topic": "trig",
+    "title": "삼각비",
+    "titleEn": "Trigonometric Ratios",
+    "formula": "\\sin A = \\frac{a}{c}, \\qquad \\cos A = \\frac{b}{c}, \\qquad \\tan A = \\frac{a}{b}",
+    "summary": "직각삼각형에서 한 예각에 대해 변의 길이의 비를 정한 값입니다. 각이 정해지면 삼각형의 크기와 상관없이 비는 일정합니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "각 A의 맞은편 변"
+      },
+      {
+        "sym": "b",
+        "mean": "각 A에 이웃한 변"
+      },
+      {
+        "sym": "c",
+        "mean": "빗변"
+      }
+    ],
+    "example": "세 변이 $3, 4, 5$인 직각삼각형에서 $\\\\sin A = \\\\frac{3}{5} = 0.6$, $\\\\cos A = \\\\frac{4}{5} = 0.8$, $\\\\tan A = \\\\frac{3}{4} = 0.75$입니다.",
+    "whenToUse": "거리나 높이를 직접 재지 못할 때, 각도로 길이를 구할 때 씁니다.",
+    "relatedIds": [
+      "mi-trig-identity",
+      "mi-special-angle",
+      "mi-pythagoras"
+    ],
+    "keywords": [
+      "삼각비",
+      "sin",
+      "cos",
+      "tan",
+      "직각삼각형"
+    ]
+  },
+  {
+    "id": "mi-trig-identity",
+    "stage": "middle",
+    "topic": "trig",
+    "title": "삼각비 사이의 관계",
+    "titleEn": "Trigonometric Identity",
+    "formula": "\\sin^{2}A + \\cos^{2}A = 1, \\qquad \\tan A = \\frac{\\sin A}{\\cos A}",
+    "summary": "피타고라스 정리를 변의 비로 다시 쓰면 $\\sin^2 + \\cos^2 = 1$이 됩니다. 탄젠트는 사인을 코사인으로 나눈 값입니다.",
+    "variables": [
+      {
+        "sym": "\\sin A,\\ \\cos A,\\ \\tan A",
+        "mean": "각 A의 삼각비"
+      }
+    ],
+    "example": "$\\\\sin A = 0.6$이면 $\\\\cos^{2}A = 1 - 0.36 = 0.64$에서 $\\\\cos A = 0.8$, $\\\\tan A = \\\\frac{0.6}{0.8} = 0.75$입니다.",
+    "whenToUse": "한 삼각비에서 나머지 두 값을 구할 때, 삼각식을 간단히 할 때 씁니다.",
+    "relatedIds": [
+      "mi-trig-ratio",
+      "hi-addition-formula"
+    ],
+    "keywords": [
+      "삼각비",
+      "항등식",
+      "sin2+cos2",
+      "identity"
+    ]
+  },
+  {
+    "id": "mi-special-angle",
+    "stage": "middle",
+    "topic": "trig",
+    "title": "특수각의 삼각비",
+    "titleEn": "Trigonometric Ratios of Special Angles",
+    "formula": "\\sin 30^{\\circ}=\\frac{1}{2},\\quad \\cos 30^{\\circ}=\\frac{\\sqrt{3}}{2},\\quad \\tan 45^{\\circ}=1,\\quad \\sin 45^{\\circ}=\\frac{\\sqrt{2}}{2}",
+    "summary": "30도, 45도, 60도는 정삼각형과 직각이등변삼각형을 반으로 잘라 변의 비를 정확히 알 수 있습니다. 이 값들은 계산 없이 외워 두고 씁니다.",
+    "variables": [
+      {
+        "sym": "30^{\\circ},\\ 45^{\\circ},\\ 60^{\\circ}",
+        "mean": "자주 쓰는 세 각"
+      }
+    ],
+    "example": "$\\\\sin 60^{\\\\circ} = \\\\frac{\\\\sqrt{3}}{2} \\\\approx 0.866$, $\\\\cos 60^{\\\\circ} = \\\\frac{1}{2}$입니다. $\\\\tan 60^{\\\\circ} = \\\\sqrt{3} \\\\approx 1.732$입니다.",
+    "whenToUse": "각도로 길이를 구할 때 정확한 값을 쓸 때, 삼각함수 그래프의 기준값을 확인할 때 씁니다.",
+    "relatedIds": [
+      "mi-trig-ratio",
+      "hi-radian"
+    ],
+    "keywords": [
+      "특수각",
+      "30도",
+      "45도",
+      "60도",
+      "삼각비"
+    ]
+  },
+  {
+    "id": "mi-counting",
+    "stage": "middle",
+    "topic": "stats",
+    "title": "경우의 수: 합의 법칙과 곱의 법칙",
+    "titleEn": "Counting: Sum and Product Rules",
+    "formula": "\\text{합의 법칙: } m+n, \\qquad \\text{곱의 법칙: } m \\times n",
+    "summary": "두 사건이 동시에 일어날 수 없으면 경우의 수를 더하고, 한 일이 연달아 일어날 때는 각 단계의 경우의 수를 곱합니다.",
+    "variables": [
+      {
+        "sym": "m,\\ n",
+        "mean": "각 경우의 수"
+      }
+    ],
+    "example": "주사위에서 2 또는 5가 나오는 경우는 $1+1=2$가지입니다. 상의 3가지와 하의 4가지를 짝지으면 $3 \\\\times 4 = 12$가지입니다.",
+    "whenToUse": "경우의 수를 셀 때, 확률의 분모를 구할 때 씁니다.",
+    "relatedIds": [
+      "mi-probability",
+      "hi-permutation",
+      "hi-combination"
+    ],
+    "keywords": [
+      "경우의 수",
+      "합의 법칙",
+      "곱의 법칙",
+      "counting"
+    ]
+  },
+  {
+    "id": "mi-probability",
+    "stage": "middle",
+    "topic": "stats",
+    "title": "확률과 여사건",
+    "titleEn": "Probability and Complement",
+    "formula": "P(A) = \\frac{n(A)}{n(S)}, \\qquad P(A^{c}) = 1 - P(A)",
+    "summary": "모든 경우가 같은 정도로 일어날 때 확률은 사건의 경우의 수를 전체 경우의 수로 나눈 값입니다. 일어나지 않을 확률은 1에서 빼서 구합니다.",
+    "variables": [
+      {
+        "sym": "S",
+        "mean": "전체 사건(표본공간)"
+      },
+      {
+        "sym": "A",
+        "mean": "관심 있는 사건"
+      },
+      {
+        "sym": "A^{c}",
+        "mean": "A가 일어나지 않는 사건"
+      }
+    ],
+    "example": "주사위를 두 번 던져 합이 12가 될 확률은 $\\\\frac{1}{36}$이므로, 12가 되지 않을 확률은 $1 - \\\\frac{1}{36} = \\\\frac{35}{36}$입니다.",
+    "whenToUse": "'적어도 하나'처럼 경우가 많은 사건의 확률을 구할 때 여사건을 씁니다.",
+    "relatedIds": [
+      "el-probability",
+      "mi-counting",
+      "hi-conditional-prob"
+    ],
+    "keywords": [
+      "확률",
+      "여사건",
+      "probability",
+      "표본공간"
+    ]
+  },
+  {
+    "id": "mi-median-mode",
+    "stage": "middle",
+    "topic": "stats",
+    "title": "중앙값과 최빈값",
+    "titleEn": "Median and Mode",
+    "formula": "\\text{중앙값} = \\left(\\frac{n+1}{2}\\right)\\text{번째 값}",
+    "summary": "자료를 크기순으로 늘어놓았을 때 가운데 값을 중앙값, 가장 자주 나오는 값을 최빈값이라 합니다. 중앙값은 극단적인 값에 흔들리지 않습니다.",
+    "variables": [
+      {
+        "sym": "n",
+        "mean": "자료의 개수"
+      }
+    ],
+    "example": "$2, 3, 7, 9, 100$의 중앙값은 3번째 값인 $7$입니다. 평균은 $24.2$이지만 중앙값은 극단값 $100$의 영향을 받지 않습니다.",
+    "whenToUse": "자료에 유난히 크거나 작은 값이 있을 때 대표값을 고를 때 씁니다.",
+    "relatedIds": [
+      "el-mean",
+      "mi-variance"
+    ],
+    "keywords": [
+      "중앙값",
+      "최빈값",
+      "median",
+      "mode",
+      "대푯값"
+    ]
+  },
+  {
+    "id": "mi-variance",
+    "stage": "middle",
+    "topic": "stats",
+    "title": "분산과 표준편차",
+    "titleEn": "Variance and Standard Deviation",
+    "formula": "\\sigma^{2} = \\frac{1}{n}\\sum_{i=1}^{n}(x_i - \\bar{x})^{2}, \\qquad \\sigma = \\sqrt{\\sigma^{2}}",
+    "summary": "분산은 각 자료가 평균에서 얼마나 떨어져 있는지를 제곱해 평균 낸 값입니다. 표준편차는 분산의 제곱근으로, 원래 자료와 같은 단위를 가집니다.",
+    "variables": [
+      {
+        "sym": "x_i",
+        "mean": "각 자료 값"
+      },
+      {
+        "sym": "\\bar{x}",
+        "mean": "평균"
+      },
+      {
+        "sym": "n",
+        "mean": "자료의 개수"
+      },
+      {
+        "sym": "\\sigma",
+        "mean": "표준편차"
+      }
+    ],
+    "example": "$2, 4, 6, 8$의 평균은 $5$이고 편차는 $-3,-1,1,3$입니다. 제곱의 평균은 $\\\\frac{9+1+1+9}{4} = 5$이므로 표준편차는 $\\\\sqrt{5} \\\\approx 2.24$입니다.",
+    "whenToUse": "자료가 평균 근처에 모여 있는지 흩어져 있는지 비교할 때 씁니다.",
+    "relatedIds": [
+      "el-mean",
+      "mi-median-mode",
+      "un-variance"
+    ],
+    "keywords": [
+      "분산",
+      "표준편차",
+      "산포도",
+      "variance",
+      "편차"
+    ]
+  },
+  {
+    "id": "mi-relative-freq",
+    "stage": "middle",
+    "topic": "stats",
+    "title": "상대도수",
+    "titleEn": "Relative Frequency",
+    "formula": "\\text{상대도수} = \\frac{\\text{그 계급의 도수}}{\\text{전체 도수}}",
+    "summary": "각 계급의 도수를 전체 도수로 나눈 값으로, 전체에 대한 비율을 뜻합니다. 모든 상대도수의 합은 1입니다.",
+    "variables": [
+      {
+        "sym": "\\text{도수}",
+        "mean": "그 구간에 속하는 자료의 개수"
+      },
+      {
+        "sym": "\\text{전체 도수}",
+        "mean": "자료의 총 개수"
+      }
+    ],
+    "example": "전체 50명 중 15명이 10분 이상 20분 미만이면 그 계급의 상대도수는 $\\\\frac{15}{50} = 0.3$, 즉 $30\\\\%$입니다.",
+    "whenToUse": "자료의 개수가 다른 두 집단을 비교할 때, 히스토그램의 모양을 비교할 때 씁니다.",
+    "relatedIds": [
+      "el-mean",
+      "mi-variance"
+    ],
+    "keywords": [
+      "상대도수",
+      "도수분포",
+      "비율",
+      "relative frequency"
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "title": "Sigma Desk",
+  "titleKo": "시그마 데스크",
+  "tagline": "초등부터 대학까지, 수학 공식을 한자리에",
+  "taglineEn": "From elementary school to university, every formula in one desk",
+  "version": "1.0.0",
+  "stages": [
+    {
+      "id": "elementary",
+      "label": "초등",
+      "labelFull": "초등 수학",
+      "labelEn": "Elementary",
+      "accent": "teal",
+      "blurb": "사칙연산의 법칙에서 도형의 넓이·부피, 비율과 평균까지"
+    },
+    {
+      "id": "middle",
+      "label": "중등",
+      "labelFull": "중등 수학",
+      "labelEn": "Middle School",
+      "accent": "blue",
+      "blurb": "소인수분해·방정식·함수·도형의 성질과 확률의 기초"
+    },
+    {
+      "id": "high",
+      "label": "고등",
+      "labelFull": "고등 수학",
+      "labelEn": "High School",
+      "accent": "violet",
+      "blurb": "다항식·삼각함수·수열·미적분·경우의 수와 확률"
+    },
+    {
+      "id": "university",
+      "label": "대학",
+      "labelFull": "대학 수학",
+      "labelEn": "University",
+      "accent": "amber",
+      "blurb": "해석학·선형대수·미분방정식·푸리에·확률론·이산수학"
+    }
+  ],
+  "topics": [
+    { "id": "operations", "stage": "elementary", "label": "사칙연산의 법칙" },
+    { "id": "divisibility", "stage": "elementary", "label": "약수와 배수" },
+    { "id": "fractions", "stage": "elementary", "label": "분수와 소수" },
+    { "id": "ratio", "stage": "elementary", "label": "비와 비율" },
+    { "id": "plane", "stage": "elementary", "label": "평면도형" },
+    { "id": "solid", "stage": "elementary", "label": "입체도형" },
+    { "id": "data", "stage": "elementary", "label": "자료와 가능성" },
+
+    { "id": "prime", "stage": "middle", "label": "소인수분해와 정수" },
+    { "id": "equation", "stage": "middle", "label": "방정식과 부등식" },
+    { "id": "function", "stage": "middle", "label": "일차·이차함수" },
+    { "id": "roots", "stage": "middle", "label": "제곱근과 지수" },
+    { "id": "geometry", "stage": "middle", "label": "도형의 성질" },
+    { "id": "trig", "stage": "middle", "label": "삼각비" },
+    { "id": "stats", "stage": "middle", "label": "확률과 통계" },
+
+    { "id": "polynomial", "stage": "high", "label": "다항식" },
+    { "id": "complex", "stage": "high", "label": "복소수와 이차방정식" },
+    { "id": "coords", "stage": "high", "label": "직선과 원의 방정식" },
+    { "id": "logic", "stage": "high", "label": "집합과 명제" },
+    { "id": "explog", "stage": "high", "label": "지수와 로그" },
+    { "id": "trigonometry", "stage": "high", "label": "삼각함수" },
+    { "id": "sequence", "stage": "high", "label": "수열" },
+    { "id": "calculus", "stage": "high", "label": "미분" },
+    { "id": "integral", "stage": "high", "label": "적분" },
+    { "id": "combinatorics", "stage": "high", "label": "순열과 조합" },
+    { "id": "probability", "stage": "high", "label": "확률과 통계" },
+    { "id": "vector", "stage": "high", "label": "벡터와 이차곡선" },
+
+    { "id": "analysis", "stage": "university", "label": "해석학과 급수" },
+    { "id": "multivariable", "stage": "university", "label": "다변수 미적분" },
+    { "id": "linear", "stage": "university", "label": "선형대수" },
+    { "id": "ode", "stage": "university", "label": "미분방정식" },
+    { "id": "fourier", "stage": "university", "label": "푸리에 해석" },
+    { "id": "probtheory", "stage": "university", "label": "확률론" },
+    { "id": "discrete", "stage": "university", "label": "이산수학" }
+  ]
+}

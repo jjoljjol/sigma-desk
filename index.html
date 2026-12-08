@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Sigma Desk · 초등부터 대학까지 수학 공식 사전</title>
+    <meta name="description"
+        content="초등 사칙연산부터 대학 미적분·선형대수까지, 150개의 수학 공식과 이론을 한 장의 카드로 정리한 무료 웹앱입니다. 과정·단원 필터, 실시간 검색, 공식 가리기 암기 모드, 즐겨찾기를 지원하고 설치 없이 브라우저에서 바로 씁니다." />
+    <meta name="theme-color" content="#12181d" />
+    <link rel="canonical" href="https://jjoljjol.github.io/sigma-desk/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sigma Desk · 초등부터 대학까지 수학 공식 사전" />
+    <meta property="og:description"
+        content="150개의 수학 공식과 이론을 초등·중등·고등·대학 4단계로 정리했습니다. 검색, 단원 필터, 암기 모드, 즐겨찾기까지 무료." />
+    <meta property="og:url" content="https://jjoljjol.github.io/sigma-desk/" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta name="twitter:card" content="summary" />
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9123074917105769"
+        crossorigin="anonymous"></script>
+
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312181d'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='34' fill='%23e8e3d6' text-anchor='middle'%3E%CE%A3%3C/text%3E%3C/svg%3E" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./vendor/katex/katex.min.css" />
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+    <header class="topbar" id="top">
+        <div class="topbar-inner">
+            <a class="brand" href="#top" aria-label="Sigma Desk 홈으로">
+                <span class="brand-mark" aria-hidden="true">Σ</span>
+                <span class="brand-text">
+                    <strong>Sigma Desk</strong>
+                    <em>수학 공식 데스크</em>
+                </span>
+            </a>
+
+            <div class="search-wrap">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <input id="searchInput" class="search-input" type="search" inputmode="search"
+                    placeholder="공식 이름·영문명·기호로 검색 (예: 피타고라스, log, 근의 공식)" aria-label="공식 검색"
+                    autocomplete="off" spellcheck="false" />
+                <button id="searchClear" class="search-clear" type="button" aria-label="검색어 지우기" hidden>×</button>
+            </div>
+
+            <nav class="top-actions" aria-label="보조 메뉴">
+                <button id="glossaryBtn" class="ghost-btn" type="button" aria-haspopup="dialog">
+                    <span aria-hidden="true">αβ</span><span class="ghost-btn-label">기호 사전</span>
+                </button>
+                <button id="guideBtn" class="ghost-btn" type="button" aria-haspopup="dialog">
+                    <span aria-hidden="true">◎</span><span class="ghost-btn-label">학습 가이드</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-inner">
+            <p class="hero-eyebrow">Elementary · Middle · High · University</p>
+            <h1 id="heroTitle">공식은 <span class="hero-accent">꺼내 쓰는 것</span>입니다.</h1>
+            <p class="hero-lede">
+                초등 사칙연산의 법칙에서 대학 선형대수까지 <strong id="statTotal">150</strong>개의 수식과 원리를
+                카드 한 장에 담았습니다. 과정과 단원으로 좁히고, 검색으로 찾고, 공식을 가린 채 스스로 떠올려
+                확인하세요. 회원가입도 설치도 필요 없습니다.
+            </p>
+            <ul class="hero-stats" aria-label="수록 현황">
+                <li><strong id="statEle">32</strong><span>초등</span></li>
+                <li><strong id="statMid">30</strong><span>중등</span></li>
+                <li><strong id="statHigh">51</strong><span>고등</span></li>
+                <li><strong id="statUni">37</strong><span>대학</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="control-dock" id="dock">
+        <div class="dock-inner">
+            <div class="stage-tabs" id="stageTabs" role="tablist" aria-label="과정 선택">
+                <button class="stage-tab is-active" role="tab" type="button" data-stage="all" aria-selected="true">전체<span
+                        class="tab-count" data-count="all">150</span></button>
+                <button class="stage-tab" role="tab" type="button" data-stage="elementary" aria-selected="false">초등<span
+                        class="tab-count" data-count="elementary">32</span></button>
+                <button class="stage-tab" role="tab" type="button" data-stage="middle" aria-selected="false">중등<span
+                        class="tab-count" data-count="middle">30</span></button>
+                <button class="stage-tab" role="tab" type="button" data-stage="high" aria-selected="false">고등<span
+                        class="tab-count" data-count="high">51</span></button>
+                <button class="stage-tab" role="tab" type="button" data-stage="university" aria-selected="false">대학<span
+                        class="tab-count" data-count="university">37</span></button>
+            </div>
+
+            <div class="study-toggles" aria-label="암기·복습 모드">
+                <button class="toggle" id="maskToggle" type="button" aria-pressed="false" title="공식을 가려 두고 스스로 떠올려 보기">
+                    <span class="toggle-dot" aria-hidden="true"></span>공식 가리기
+                </button>
+                <button class="toggle" id="explanToggle" type="button" aria-pressed="false" title="해설을 가려 두고 스스로 설명해 보기">
+                    <span class="toggle-dot" aria-hidden="true"></span>해설 가리기
+                </button>
+                <button class="toggle toggle-fav" id="favOnlyToggle" type="button" aria-pressed="false">
+                    <span aria-hidden="true">★</span>즐겨찾기만
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="wrap">
+        <div class="topic-row" id="topicRow" aria-label="단원 필터"></div>
+
+        <section class="recent-block" id="recentBlock" aria-labelledby="recentTitle" hidden>
+            <h2 class="mini-title" id="recentTitle">최근 본 공식</h2>
+            <div class="recent-list" id="recentList"></div>
+        </section>
+    </div>
+
+    <main class="wrap" id="main">
+        <div class="result-bar">
+            <p class="result-meta" id="resultMeta" role="status" aria-live="polite">150개 공식</p>
+            <button class="reset-btn" id="resetBtn" type="button" hidden>필터 초기화</button>
+        </div>
+
+        <div class="card-grid" id="grid"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+            <p class="empty-mark" aria-hidden="true">∅</p>
+            <h2>조건에 맞는 공식이 없습니다</h2>
+            <p>검색어를 줄이거나 과정·단원 필터를 풀어 보세요.</p>
+            <button class="btn-solid" id="emptyReset" type="button">모두 보기</button>
+        </div>
+    </main>
+
+    <footer class="site-foot">
+        <div class="wrap foot-inner">
+            <div>
+                <p class="foot-brand"><span aria-hidden="true">Σ</span> Sigma Desk</p>
+                <p class="foot-note">수학 공식과 원리를 한자리에 모은 무료 참고서입니다. 모든 수식은 KaTeX로 렌더링되며
+                    데이터는 기기에만 저장됩니다.</p>
+            </div>
+            <ul class="foot-links">
+                <li><a href="https://jjoljjol.github.io/">AIorSI 홈</a></li>
+                <li><a href="https://jjoljjol.github.io/C-H-N-O-Timer/">C·H·N·O Timer</a></li>
+                <li><a href="https://jjoljjol.github.io/vocab-10k/">Vocab 10K</a></li>
+                <li><a href="https://github.com/jjoljjol/sigma-desk" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- 상세 보기 -->
+    <dialog id="detailDialog" class="dialog detail-dialog" aria-labelledby="detailTitle">
+        <div class="detail-head">
+            <div class="detail-crumbs" id="detailCrumbs"></div>
+            <button class="icon-btn" id="detailClose" type="button" aria-label="닫기">✕</button>
+        </div>
+        <div class="detail-body" id="detailBody"></div>
+    </dialog>
+
+    <!-- 학습 가이드 -->
+    <dialog id="guideDialog" class="dialog info-dialog" aria-labelledby="guideTitle">
+        <div class="detail-head">
+            <div class="detail-crumbs"><span class="crumb">학습 가이드</span></div>
+            <button class="icon-btn" data-close-dialog type="button" aria-label="닫기">✕</button>
+        </div>
+        <div class="detail-body prose">
+            <h2 id="guideTitle">Sigma Desk를 공부에 쓰는 방법</h2>
+            <p>공식을 읽고 이해하는 것과 시험장에서 꺼내 쓰는 것은 다른 능력입니다. 이 앱은 그 사이를 오가도록
+                설계했습니다.</p>
+
+            <h3>1. 오늘의 단원을 좁힙니다</h3>
+            <p>위쪽 탭에서 과정(초등·중등·고등·대학)을 고르고, 그 아래 단원 칩으로 범위를 좁힙니다. 예를 들어
+                ‘고등 → 미분’을 고르면 미분 단원만 남습니다.</p>
+
+            <h3>2. 공식을 가리고 스스로 떠올립니다</h3>
+            <p><strong>공식 가리기</strong>를 켜면 카드의 수식이 가려집니다. 종이에 먼저 써 본 뒤
+                ‘탭해서 공식 보기’를 눌러 확인하세요. <strong>해설 가리기</strong>는 요약·기호 설명·예시를 가려
+                스스로 설명해 보게 합니다. 둘을 함께 켜면 가장 엄격한 자기 점검이 됩니다.</p>
+
+            <h3>3. 틀린 것은 즐겨찾기에 담습니다</h3>
+            <p>카드 오른쪽 위의 별을 누르면 즐겨찾기에 저장되고, <strong>즐겨찾기만</strong> 보기로 시험 전 점검
+                목록을 만들 수 있습니다. 즐겨찾기와 최근 본 공식은 이 기기의 브라우저(localStorage)에만
+                저장되며 서버로 보내지 않습니다.</p>
+
+            <h3>4. 기호가 낯설면 기호 사전으로</h3>
+            <p>수식 속 그리스 문자와 기호가 익숙하지 않다면 <strong>기호 사전</strong>에서 읽는 법과 뜻을 확인하세요.
+                ∑는 ‘시그마, 모두 더한다’, ∂는 ‘라운드 디, 편미분’처럼 읽습니다.</p>
+
+            <h3>단축키</h3>
+            <ul>
+                <li><kbd>/</kbd> 검색창으로 이동</li>
+                <li><kbd>Esc</kbd> 검색어 지우기 · 창 닫기</li>
+                <li><kbd>Tab</kbd> 카드로 이동 후 <kbd>Enter</kbd> 로 상세 보기</li>
+            </ul>
+
+            <h3>수록 범위</h3>
+            <p>초등 32개, 중등 30개, 고등 51개, 대학 37개로 모두 150개입니다. 각 카드에는 수식, 핵심 원리, 기호
+                설명, 구체적인 수치 예시, 언제 쓰는지가 함께 담겨 있습니다.</p>
+        </div>
+    </dialog>
+
+    <!-- 기호 사전 -->
+    <dialog id="glossaryDialog" class="dialog info-dialog" aria-labelledby="glossaryTitle">
+        <div class="detail-head">
+            <div class="detail-crumbs"><span class="crumb">용어 · 기호 사전</span></div>
+            <button class="icon-btn" data-close-dialog type="button" aria-label="닫기">✕</button>
+        </div>
+        <div class="detail-body prose">
+            <h2 id="glossaryTitle">수학 기호 읽기</h2>
+            <p>수식이 낯설게 느껴지는 이유는 대부분 기호 때문입니다. 읽는 법을 알면 식이 문장처럼 보입니다.</p>
+
+            <h3>그리스 문자</h3>
+            <div class="table-scroll">
+                <table class="symbol-table">
+                    <thead>
+                        <tr><th>기호</th><th>이름</th><th>읽기</th><th>자주 쓰는 곳</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>α</td><td>alpha</td><td>알파</td><td>각, 계수</td></tr>
+                        <tr><td>β</td><td>beta</td><td>베타</td><td>각, 계수</td></tr>
+                        <tr><td>γ</td><td>gamma</td><td>감마</td><td>각, 비율</td></tr>
+                        <tr><td>δ, Δ</td><td>delta</td><td>델타</td><td>작은 변화, 변화량</td></tr>
+                        <tr><td>ε</td><td>epsilon</td><td>엡실론</td><td>아주 작은 수</td></tr>
+                        <tr><td>θ</td><td>theta</td><td>세타</td><td>각도</td></tr>
+                        <tr><td>λ</td><td>lambda</td><td>람다</td><td>고윳값, 파장</td></tr>
+                        <tr><td>μ</td><td>mu</td><td>뮤</td><td>평균</td></tr>
+                        <tr><td>π</td><td>pi</td><td>파이</td><td>원주율, 곱의 기호</td></tr>
+                        <tr><td>ρ</td><td>rho</td><td>로</td><td>상관계수, 밀도</td></tr>
+                        <tr><td>σ, Σ</td><td>sigma</td><td>시그마</td><td>표준편차 / 합</td></tr>
+                        <tr><td>φ</td><td>phi</td><td>피</td><td>황금비, 각</td></tr>
+                        <tr><td>ω</td><td>omega</td><td>오메가</td><td>각진동수</td></tr>
+                        <tr><td>ξ</td><td>xi</td><td>크시</td><td>주파수 변수</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>연산과 관계</h3>
+            <div class="table-scroll">
+                <table class="symbol-table">
+                    <thead>
+                        <tr><th>기호</th><th>읽기</th><th>뜻</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>+ − × ÷</td><td>플러스, 마이너스, 곱하기, 나누기</td><td>사칙연산</td></tr>
+                        <tr><td>·</td><td>곱하기(도트)</td><td>곱, 내적</td></tr>
+                        <tr><td>±</td><td>플러스 마이너스</td><td>두 가지 부호를 함께</td></tr>
+                        <tr><td>=</td><td>같다</td><td>양변이 같음</td></tr>
+                        <tr><td>≠</td><td>같지 않다</td><td>서로 다름</td></tr>
+                        <tr><td>≈</td><td>거의 같다</td><td>근삿값</td></tr>
+                        <tr><td>&lt; &gt; ≤ ≥</td><td>작다, 크다, 이하, 이상</td><td>대소 관계</td></tr>
+                        <tr><td>∝</td><td>비례한다</td><td>비례 관계</td></tr>
+                        <tr><td>∞</td><td>무한</td><td>끝없이 커짐</td></tr>
+                        <tr><td>√</td><td>루트</td><td>제곱근</td></tr>
+                        <tr><td>!</td><td>팩토리얼</td><td>1부터 그 수까지의 곱</td></tr>
+                        <tr><td>|x|</td><td>절댓값</td><td>0에서의 거리</td></tr>
+                        <tr><td>%</td><td>퍼센트</td><td>100을 기준으로 한 비율</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>집합과 논리</h3>
+            <div class="table-scroll">
+                <table class="symbol-table">
+                    <thead>
+                        <tr><th>기호</th><th>읽기</th><th>뜻</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>∈, ∉</td><td>원소이다, 원소가 아니다</td><td>집합에 속함</td></tr>
+                        <tr><td>⊂</td><td>부분집합</td><td>포함 관계</td></tr>
+                        <tr><td>∪, ∩</td><td>합집합, 교집합</td><td>합치기, 겹치는 부분</td></tr>
+                        <tr><td>∅</td><td>공집합</td><td>원소가 없는 집합</td></tr>
+                        <tr><td>∀, ∃</td><td>모든, 어떤</td><td>전칭, 존재</td></tr>
+                        <tr><td>⇒, ⇔</td><td>이면, 필요충분</td><td>함의, 동치</td></tr>
+                        <tr><td>∴, ∵</td><td>그러므로, 왜냐하면</td><td>결론, 이유</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>미적분과 해석</h3>
+            <div class="table-scroll">
+                <table class="symbol-table">
+                    <thead>
+                        <tr><th>기호</th><th>읽기</th><th>뜻</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>∑</td><td>시그마</td><td>모두 더한다</td></tr>
+                        <tr><td>∏</td><td>파이(대문자)</td><td>모두 곱한다</td></tr>
+                        <tr><td>lim</td><td>리미트</td><td>극한</td></tr>
+                        <tr><td>d/dx, f′</td><td>디 디 엑스, 에프 프라임</td><td>미분(도함수)</td></tr>
+                        <tr><td>∂</td><td>라운드 디</td><td>편미분</td></tr>
+                        <tr><td>∇</td><td>나블라</td><td>그래디언트</td></tr>
+                        <tr><td>∫</td><td>인테그랄</td><td>적분</td></tr>
+                        <tr><td>∮, ∬, ∭</td><td>선적분, 이중적분, 삼중적분</td><td>경로·면·부피 적분</td></tr>
+                        <tr><td>→</td><td>간다</td><td>극한, 사상</td></tr>
+                        <tr><td>≡</td><td>합동, 항등</td><td>나머지가 같음</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>도형과 기하</h3>
+            <div class="table-scroll">
+                <table class="symbol-table">
+                    <thead>
+                        <tr><th>기호</th><th>읽기</th><th>뜻</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>∠</td><td>각</td><td>두 직선이 이루는 각</td></tr>
+                        <tr><td>⊥, ∥</td><td>수직, 평행</td><td>직각, 나란함</td></tr>
+                        <tr><td>△, □</td><td>삼각형, 사각형</td><td>도형</td></tr>
+                        <tr><td>∘</td><td>도(degree)</td><td>각도의 단위</td></tr>
+                        <tr><td>π</td><td>파이</td><td>원주율 3.14159…</td></tr>
+                        <tr><td>⌒</td><td>호</td><td>원 위의 곡선 부분</td></tr>
+                        <tr><td>∽</td><td>닮음</td><td>모양이 같음</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="prose-note">기호를 눌러 복사하거나 검색에 넣어도 됩니다. 예를 들어 ‘∫’을 검색하면 적분 공식만
+                모입니다.</p>
+        </div>
+    </dialog>
+
+    <script src="./assets/data.js"></script>
+    <script src="./vendor/katex/katex.min.js"></script>
+    <script src="./app.js"></script>
+</body>
+
+</html>

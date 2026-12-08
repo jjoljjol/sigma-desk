@@ -1,0 +1,1206 @@
+[
+  {
+    "id": "un-epsilon-delta",
+    "stage": "university",
+    "topic": "analysis",
+    "title": "극한의 ε-δ 정의",
+    "titleEn": "Epsilon-Delta Definition of a Limit",
+    "formula": "\\forall \\varepsilon > 0,\\ \\exists \\delta > 0 :\\ 0 < |x-a| < \\delta \\Rightarrow |f(x)-L| < \\varepsilon",
+    "summary": "극한값이 $L$이라는 것을 '오차 $\\varepsilon$을 아무리 작게 잡아도, 그보다 가까운 $x$를 찾을 수 있다'는 방식으로 정의합니다. 직관적인 '가까이 간다'를 수의 부등식으로 바꾼 것입니다.",
+    "variables": [
+      {
+        "sym": "\\varepsilon",
+        "mean": "허용하는 함수값의 오차"
+      },
+      {
+        "sym": "\\delta",
+        "mean": "x가 a에서 떨어져도 되는 거리"
+      },
+      {
+        "sym": "L",
+        "mean": "극한값"
+      }
+    ],
+    "example": "$f(x)=3x+1$에서 $x \\to 2$일 때 극한이 $7$임을 보이려면 $|3x+1-7| = 3|x-2| < \\varepsilon$이 되도록 $\\delta = \\frac{\\varepsilon}{3}$으로 잡으면 됩니다.",
+    "whenToUse": "해석학에서 극한·연속을 엄밀하게 증명할 때, 수렴을 정의로 확인할 때 씁니다.",
+    "relatedIds": [
+      "hi-limit-sinx",
+      "un-lhopital"
+    ],
+    "keywords": [
+      "엡실론-델타",
+      "epsilon delta",
+      "극한",
+      "해석학"
+    ]
+  },
+  {
+    "id": "un-lhopital",
+    "stage": "university",
+    "topic": "analysis",
+    "title": "로피탈 정리",
+    "titleEn": "L'Hôpital's Rule",
+    "formula": "\\lim_{x \\to a}\\frac{f(x)}{g(x)} = \\lim_{x \\to a}\\frac{f'(x)}{g'(x)}",
+    "summary": "$\\frac{0}{0}$이나 $\\frac{\\infty}{\\infty}$ 꼴의 부정형 극한에서 분자와 분모를 각각 미분해 다시 극한을 취할 수 있습니다. 미분한 뒤에도 부정형이면 반복합니다.",
+    "variables": [
+      {
+        "sym": "f,\\ g",
+        "mean": "미분 가능한 함수"
+      },
+      {
+        "sym": "a",
+        "mean": "극한을 취하는 점"
+      }
+    ],
+    "example": "$\\lim_{x\\to0}\\frac{\\sin x}{x}$는 $\\frac{0}{0}$ 꼴이므로 $\\lim\\frac{\\cos x}{1} = 1$입니다. $\\lim_{x\\to\\infty}\\frac{\\ln x}{x}$는 $\\lim\\frac{1/x}{1} = 0$입니다.",
+    "whenToUse": "부정형 극한을 빠르게 계산할 때 씁니다. 부정형이 아닌 경우에는 쓸 수 없습니다.",
+    "relatedIds": [
+      "un-epsilon-delta",
+      "hi-diff-rules"
+    ],
+    "keywords": [
+      "로피탈",
+      "lhopital",
+      "부정형",
+      "극한"
+    ]
+  },
+  {
+    "id": "un-taylor",
+    "stage": "university",
+    "topic": "analysis",
+    "title": "테일러 급수",
+    "titleEn": "Taylor Series",
+    "formula": "f(x) = \\sum_{n=0}^{\\infty}\\frac{f^{(n)}(a)}{n!}(x-a)^{n}",
+    "summary": "매끄러운 함수를 한 점 $a$에서의 미분계수들로 만든 다항식의 무한합으로 나타냅니다. $a=0$일 때를 매클로린 급수라 합니다.",
+    "variables": [
+      {
+        "sym": "f^{(n)}(a)",
+        "mean": "a에서의 n계 미분계수"
+      },
+      {
+        "sym": "a",
+        "mean": "전개 중심"
+      },
+      {
+        "sym": "n!",
+        "mean": "계승"
+      }
+    ],
+    "example": "$e^{x} = 1 + x + \\frac{x^{2}}{2!} + \\frac{x^{3}}{3!} + \\cdots$, $\\sin x = x - \\frac{x^{3}}{3!} + \\frac{x^{5}}{5!} - \\cdots$이고 $\\cos x = 1 - \\frac{x^{2}}{2!} + \\frac{x^{4}}{4!} - \\cdots$입니다.",
+    "whenToUse": "복잡한 함수를 다항식으로 근사할 때, 수치 계산과 물리 근사에 씁니다.",
+    "relatedIds": [
+      "un-series-expansion",
+      "hi-transcendental-deriv"
+    ],
+    "keywords": [
+      "테일러",
+      "매클로린",
+      "Taylor",
+      "급수",
+      "근사"
+    ]
+  },
+  {
+    "id": "un-series-expansion",
+    "stage": "university",
+    "topic": "analysis",
+    "title": "대표적인 급수 전개",
+    "titleEn": "Standard Power Series",
+    "formula": "e^{x}=\\sum_{n=0}^{\\infty}\\frac{x^{n}}{n!}, \\quad \\sin x=\\sum_{n=0}^{\\infty}\\frac{(-1)^{n}x^{2n+1}}{(2n+1)!}, \\quad \\frac{1}{1-x}=\\sum_{n=0}^{\\infty}x^{n}\\ (|x|<1)",
+    "summary": "자주 쓰는 함수의 매클로린 급수입니다. 수렴 반경 안에서만 등호가 성립하며, $\\frac{1}{1-x}$은 $|x|<1$일 때만 수렴합니다.",
+    "variables": [
+      {
+        "sym": "x",
+        "mean": "전개 변수"
+      },
+      {
+        "sym": "n",
+        "mean": "항의 번호"
+      }
+    ],
+    "example": "$e^{0.1} \\\\approx 1 + 0.1 + 0.005 + 0.000167 \\\\approx 1.10517$로 계산기 값과 거의 같습니다.",
+    "whenToUse": "수치 근사, 미분방정식의 급수해, 극한 계산에 씁니다.",
+    "relatedIds": [
+      "un-taylor",
+      "un-ratio-test"
+    ],
+    "keywords": [
+      "급수",
+      "매클로린",
+      "series",
+      "e^x",
+      "수렴반경"
+    ]
+  },
+  {
+    "id": "un-ratio-test",
+    "stage": "university",
+    "topic": "analysis",
+    "title": "비율 판정법",
+    "titleEn": "Ratio Test",
+    "formula": "L = \\lim_{n\\to\\infty}\\left|\\frac{a_{n+1}}{a_{n}}\\right| \\quad\\Rightarrow\\quad L<1:\\ \\text{수렴},\\ L>1:\\ \\text{발산}",
+    "summary": "이웃한 항의 비가 1보다 작아지면 급수가 수렴하고, 1보다 크면 발산합니다. $L=1$일 때는 이 판정법으로 결정할 수 없습니다.",
+    "variables": [
+      {
+        "sym": "a_n",
+        "mean": "급수의 n번째 항"
+      },
+      {
+        "sym": "L",
+        "mean": "비의 극한"
+      }
+    ],
+    "example": "$\\sum \\frac{1}{n!}$은 $\\frac{a_{n+1}}{a_{n}} = \\frac{1}{n+1} \\to 0$이므로 수렴합니다. $\\sum \\frac{1}{n}$은 비가 1로 가서 이 판정법으로는 판정할 수 없습니다.",
+    "whenToUse": "급수의 수렴·발산을 판정할 때, 수렴 반경을 구할 때 씁니다.",
+    "relatedIds": [
+      "un-series-expansion",
+      "un-taylor"
+    ],
+    "keywords": [
+      "비율판정",
+      "ratio test",
+      "수렴",
+      "급수"
+    ]
+  },
+  {
+    "id": "un-partial-derivative",
+    "stage": "university",
+    "topic": "multivariable",
+    "title": "편미분",
+    "titleEn": "Partial Derivative",
+    "formula": "\\frac{\\partial f}{\\partial x} = \\lim_{h \\to 0}\\frac{f(x+h,\\,y) - f(x,\\,y)}{h}",
+    "summary": "여러 변수 중 하나만 변수로 보고 나머지는 상수로 두고 미분한 것입니다. 각 방향으로의 변화율을 따로 봅니다.",
+    "variables": [
+      {
+        "sym": "f(x,y)",
+        "mean": "두 변수 함수"
+      },
+      {
+        "sym": "\\partial",
+        "mean": "편미분 기호"
+      }
+    ],
+    "example": "$f(x,y) = x^{2}y + 3y^{2}$이면 $f_x = 2xy$, $f_y = x^{2} + 6y$입니다.",
+    "whenToUse": "다변수 함수의 변화율, 최적화, 오차 전파를 다룰 때 씁니다.",
+    "relatedIds": [
+      "un-gradient",
+      "un-multivariable-chain"
+    ],
+    "keywords": [
+      "편미분",
+      "partial derivative",
+      "다변수"
+    ]
+  },
+  {
+    "id": "un-gradient",
+    "stage": "university",
+    "topic": "multivariable",
+    "title": "그래디언트",
+    "titleEn": "Gradient",
+    "formula": "\\nabla f = \\left(\\frac{\\partial f}{\\partial x},\\ \\frac{\\partial f}{\\partial y}\\right)",
+    "summary": "각 변수에 대한 편미분을 벡터로 모은 것입니다. 함수가 가장 빠르게 증가하는 방향을 가리키고, 그 크기가 그 방향의 변화율입니다.",
+    "variables": [
+      {
+        "sym": "\\nabla f",
+        "mean": "그래디언트 벡터"
+      },
+      {
+        "sym": "\\partial f/\\partial x",
+        "mean": "x방향 편미분"
+      }
+    ],
+    "example": "$f(x,y)=x^{2}+y^{2}$이면 $\\nabla f = (2x, 2y)$이고, 점 $(1,2)$에서 $(2,4)$입니다. 이 방향으로 움직일 때 함수가 가장 빨리 커집니다.",
+    "whenToUse": "경사하강법, 등위곡선의 법선, 라그랑주 승수법에 씁니다.",
+    "relatedIds": [
+      "un-partial-derivative",
+      "un-projection"
+    ],
+    "keywords": [
+      "그래디언트",
+      "gradient",
+      "나블라",
+      "경사"
+    ]
+  },
+  {
+    "id": "un-multivariable-chain",
+    "stage": "university",
+    "topic": "multivariable",
+    "title": "다변수 연쇄법칙",
+    "titleEn": "Multivariable Chain Rule",
+    "formula": "\\frac{dz}{dt} = \\frac{\\partial z}{\\partial x}\\frac{dx}{dt} + \\frac{\\partial z}{\\partial y}\\frac{dy}{dt}",
+    "summary": "경로를 따라 움직일 때 함수값의 변화율은 각 변수의 변화 기여를 모두 더한 값입니다. 편미분과 연쇄법칙을 합친 형태입니다.",
+    "variables": [
+      {
+        "sym": "z = f(x,y)",
+        "mean": "두 변수 함수"
+      },
+      {
+        "sym": "x(t),\\ y(t)",
+        "mean": "시간에 따라 변하는 변수"
+      }
+    ],
+    "example": "$z = x^{2}y$, $x = t$, $y = t^{2}$이면 $\\frac{dz}{dt} = 2xy\\cdot1 + x^{2}\\cdot2t = 2t^{3} + 2t^{3} = 4t^{3}$입니다.",
+    "whenToUse": "물리에서 시간에 따른 상태 변화, 신경망의 역전파를 계산할 때 씁니다.",
+    "relatedIds": [
+      "un-partial-derivative",
+      "hi-chain-rule"
+    ],
+    "keywords": [
+      "연쇄법칙",
+      "chain rule",
+      "다변수"
+    ]
+  },
+  {
+    "id": "un-double-integral",
+    "stage": "university",
+    "topic": "multivariable",
+    "title": "이중적분",
+    "titleEn": "Double Integral",
+    "formula": "\\iint_{D} f(x,y)\\,dA = \\int_{a}^{b}\\!\\!\\int_{c}^{d} f(x,y)\\,dy\\,dx",
+    "summary": "평면 영역 $D$ 위에서 함수값을 모두 더한 것입니다. 직사각형 영역에서는 안쪽부터 차례로 적분하는 반복적분으로 계산합니다(푸비니 정리).",
+    "variables": [
+      {
+        "sym": "D",
+        "mean": "적분 영역"
+      },
+      {
+        "sym": "dA",
+        "mean": "면적 요소 $dx\\,dy$"
+      }
+    ],
+    "example": "$\\int_0^1\\int_0^2 (x+y)\\,dy\\,dx = \\int_0^1 (2x+2)\\\\,dx = 1 + 2 = 3$입니다.",
+    "whenToUse": "넓이·부피·질량·평균을 다변수로 계산할 때 씁니다.",
+    "relatedIds": [
+      "un-polar",
+      "un-green"
+    ],
+    "keywords": [
+      "이중적분",
+      "double integral",
+      "푸비니",
+      "적분"
+    ]
+  },
+  {
+    "id": "un-polar",
+    "stage": "university",
+    "topic": "multivariable",
+    "title": "극좌표 변환",
+    "titleEn": "Polar Coordinates in Integrals",
+    "formula": "\\iint_{D} f\\,dA = \\int\\!\\!\\int f(r\\cos\\theta,\\ r\\sin\\theta)\\;r\\,dr\\,d\\theta",
+    "summary": "원 모양 영역에서는 $x = r\\cos\\theta$, $y = r\\sin\\theta$로 바꾸고 면적 요소가 $r\\,dr\\,d\\theta$가 됩니다. 야코비안 $r$을 빠뜨리지 않는 것이 핵심입니다.",
+    "variables": [
+      {
+        "sym": "r",
+        "mean": "원점에서의 거리"
+      },
+      {
+        "sym": "\\theta",
+        "mean": "각도"
+      },
+      {
+        "sym": "r\\,dr\\,d\\theta",
+        "mean": "극좌표의 면적 요소"
+      }
+    ],
+    "example": "단위원 위에서 $\\iint 1\\\\,dA = \\int_0^{2\\pi}\\int_0^1 r\\\\,dr\\\\,d\\theta = 2\\pi\\cdot\\frac{1}{2} = \\pi$로 넓이와 같습니다.",
+    "whenToUse": "원·부채꼴 영역의 적분, 가우스 적분 $\\int e^{-x^{2}}dx$를 계산할 때 씁니다.",
+    "relatedIds": [
+      "un-double-integral",
+      "hi-radian"
+    ],
+    "keywords": [
+      "극좌표",
+      "polar",
+      "야코비안",
+      "적분"
+    ]
+  },
+  {
+    "id": "un-green",
+    "stage": "university",
+    "topic": "multivariable",
+    "title": "그린 정리",
+    "titleEn": "Green's Theorem",
+    "formula": "\\oint_{C} (P\\,dx + Q\\,dy) = \\iint_{D}\\left(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\right)dA",
+    "summary": "평면에서 닫힌 곡선을 따라 도는 선적분을 그 내부 영역의 이중적분으로 바꿉니다. 회전(curl)의 2차원 형태입니다.",
+    "variables": [
+      {
+        "sym": "C",
+        "mean": "닫힌 곡선(반시계 방향)"
+      },
+      {
+        "sym": "D",
+        "mean": "C가 둘러싼 영역"
+      },
+      {
+        "sym": "P,\\ Q",
+        "mean": "벡터장의 성분"
+      }
+    ],
+    "example": "$P=-y$, $Q=x$이면 $\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y} = 2$이므로 원 둘레의 선적분은 $2 \\\\times$ 넓이가 됩니다.",
+    "whenToUse": "선적분을 면적분으로 바꿔 계산을 줄일 때, 순환( circulation)을 구할 때 씁니다.",
+    "relatedIds": [
+      "un-stokes",
+      "un-divergence"
+    ],
+    "keywords": [
+      "그린정리",
+      "Green",
+      "선적분",
+      "curl"
+    ]
+  },
+  {
+    "id": "un-stokes",
+    "stage": "university",
+    "topic": "multivariable",
+    "title": "스토크스 정리",
+    "titleEn": "Stokes' Theorem",
+    "formula": "\\oint_{\\partial S}\\vec{F}\\cdot d\\vec{r} = \\iint_{S}(\\nabla \\times \\vec{F})\\cdot d\\vec{S}",
+    "summary": "곡면의 경계를 따라 도는 선적분은 그 곡면 위 회전장의 면적분과 같습니다. 그린 정리를 3차원으로 확장한 것입니다.",
+    "variables": [
+      {
+        "sym": "S",
+        "mean": "곡면"
+      },
+      {
+        "sym": "\\partial S",
+        "mean": "곡면의 경계 곡선"
+      },
+      {
+        "sym": "\\nabla\\times\\vec{F}",
+        "mean": "회전장"
+      }
+    ],
+    "example": "원판 위에서 회전장이 일정하면, 경계 원을 따라 도는 값은 회전의 크기 × 넓이로 계산할 수 있습니다.",
+    "whenToUse": "전자기학의 패러데이 법칙, 유체의 순환을 계산할 때 씁니다.",
+    "relatedIds": [
+      "un-green",
+      "un-divergence"
+    ],
+    "keywords": [
+      "스토크스",
+      "Stokes",
+      "회전",
+      "선적분"
+    ]
+  },
+  {
+    "id": "un-divergence",
+    "stage": "university",
+    "topic": "multivariable",
+    "title": "발산 정리",
+    "titleEn": "Divergence Theorem",
+    "formula": "\\oiint_{\\partial V}\\vec{F}\\cdot d\\vec{S} = \\iiint_{V}(\\nabla\\cdot\\vec{F})\\,dV",
+    "summary": "닫힌 면을 통과하는 유량(플럭스)은 그 내부에서 발생·소멸하는 양(발산)의 부피적분과 같습니다.",
+    "variables": [
+      {
+        "sym": "V",
+        "mean": "입체 영역"
+      },
+      {
+        "sym": "\\partial V",
+        "mean": "그 경계면"
+      },
+      {
+        "sym": "\\nabla\\cdot\\vec{F}",
+        "mean": "발산"
+      }
+    ],
+    "example": "발산이 일정한 상자에서는 면을 통과하는 총 유량이 (발산) × (부피)가 됩니다.",
+    "whenToUse": "전기장의 가우스 법칙, 유체의 질량 보존을 계산할 때 씁니다.",
+    "relatedIds": [
+      "un-green",
+      "un-stokes"
+    ],
+    "keywords": [
+      "발산정리",
+      "divergence",
+      "플럭스",
+      "가우스"
+    ]
+  },
+  {
+    "id": "un-matrix-mul",
+    "stage": "university",
+    "topic": "linear",
+    "title": "행렬의 곱",
+    "titleEn": "Matrix Multiplication",
+    "formula": "(AB)_{ij} = \\sum_{k=1}^{n} a_{ik}b_{kj}",
+    "summary": "앞 행렬의 행과 뒤 행렬의 열을 성분끼리 곱해 더합니다. 그래서 $A$의 열 수와 $B$의 행 수가 같아야 곱이 정의됩니다.",
+    "variables": [
+      {
+        "sym": "a_{ik}",
+        "mean": "A의 i행 k열 성분"
+      },
+      {
+        "sym": "b_{kj}",
+        "mean": "B의 k행 j열 성분"
+      }
+    ],
+    "example": "$\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\\begin{pmatrix}5&6\\\\7&8\\end{pmatrix} = \\begin{pmatrix}19&22\\\\43&50\\end{pmatrix}$입니다. 행렬의 곱은 교환법칙이 성립하지 않습니다.",
+    "whenToUse": "선형변환의 합성, 연립방정식의 표현, 그래픽 변환에 씁니다.",
+    "relatedIds": [
+      "un-inverse",
+      "un-determinant"
+    ],
+    "keywords": [
+      "행렬",
+      "곱셈",
+      "matrix",
+      "선형변환"
+    ]
+  },
+  {
+    "id": "un-determinant",
+    "stage": "university",
+    "topic": "linear",
+    "title": "행렬식",
+    "titleEn": "Determinant",
+    "formula": "\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix} = ad-bc",
+    "summary": "정사각행렬에 대응하는 하나의 수입니다. 0이 아니면 역행렬이 존재하고, 0이면 열들이 서로 종속되어 공간이 납작해집니다.",
+    "variables": [
+      {
+        "sym": "a,b,c,d",
+        "mean": "2×2 행렬의 성분"
+      }
+    ],
+    "example": "$\\det\\begin{pmatrix}2&1\\\\3&4\\end{pmatrix} = 8-3 = 5$이므로 역행렬이 있습니다. $\\det\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix} = 0$이므로 역행렬이 없습니다.",
+    "whenToUse": "역행렬 존재 여부, 연립방정식의 해의 유일성, 넓이·부피의 배율을 판단할 때 씁니다.",
+    "relatedIds": [
+      "un-inverse",
+      "un-matrix-mul",
+      "un-eigen"
+    ],
+    "keywords": [
+      "행렬식",
+      "determinant",
+      "역행렬",
+      "det"
+    ]
+  },
+  {
+    "id": "un-inverse",
+    "stage": "university",
+    "topic": "linear",
+    "title": "역행렬",
+    "titleEn": "Matrix Inverse",
+    "formula": "A^{-1} = \\frac{1}{\\det A}\\,\\operatorname{adj}A",
+    "summary": "$AA^{-1} = I$가 되는 행렬입니다. 수반행렬(여인수 행렬의 전치)을 행렬식으로 나누어 구하며, $\\det A = 0$이면 존재하지 않습니다.",
+    "variables": [
+      {
+        "sym": "\\operatorname{adj}A",
+        "mean": "수반행렬"
+      },
+      {
+        "sym": "I",
+        "mean": "단위행렬"
+      }
+    ],
+    "example": "$A = \\begin{pmatrix}2&1\\\\3&4\\end{pmatrix}$이면 $\\det A = 5$, $A^{-1} = \\frac{1}{5}\\begin{pmatrix}4&-1\\\\-3&2\\end{pmatrix}$입니다.",
+    "whenToUse": "연립방정식 $A\\vec{x} = \\vec{b}$의 해 $\\vec{x} = A^{-1}\\vec{b}$, 좌표 변환의 역변환에 씁니다.",
+    "relatedIds": [
+      "un-determinant",
+      "un-matrix-mul"
+    ],
+    "keywords": [
+      "역행렬",
+      "inverse",
+      "수반행렬",
+      "여인수"
+    ]
+  },
+  {
+    "id": "un-eigen",
+    "stage": "university",
+    "topic": "linear",
+    "title": "고윳값과 고유벡터",
+    "titleEn": "Eigenvalues and Eigenvectors",
+    "formula": "\\det(A - \\lambda I) = 0, \\qquad A\\vec{v} = \\lambda\\vec{v}",
+    "summary": "행렬을 곱해도 방향이 바뀌지 않고 크기만 $\\lambda$배가 되는 벡터가 고유벡터, 그 배율이 고윳값입니다. 특성방정식의 근으로 구합니다.",
+    "variables": [
+      {
+        "sym": "\\lambda",
+        "mean": "고윳값"
+      },
+      {
+        "sym": "\\vec{v}",
+        "mean": "고유벡터"
+      },
+      {
+        "sym": "I",
+        "mean": "단위행렬"
+      }
+    ],
+    "example": "$A = \\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$이면 $\\det(A-\\\\lambda I) = (2-\\\\lambda)^{2}-1 = 0$에서 $\\lambda = 1, 3$입니다.",
+    "whenToUse": "진동 모드, 주성분 분석, 안정성 분석, 행렬의 거듭제곱을 계산할 때 씁니다.",
+    "relatedIds": [
+      "un-diagonalization",
+      "un-svd"
+    ],
+    "keywords": [
+      "고윳값",
+      "고유벡터",
+      "eigenvalue",
+      "특성방정식"
+    ]
+  },
+  {
+    "id": "un-diagonalization",
+    "stage": "university",
+    "topic": "linear",
+    "title": "대각화",
+    "titleEn": "Diagonalization",
+    "formula": "A = PDP^{-1}, \\qquad A^{k} = PD^{k}P^{-1}",
+    "summary": "고유벡터를 열로 모은 행렬 $P$와 고윳값을 대각선에 놓은 $D$로 분해합니다. 그러면 거듭제곱이 고윳값의 거듭제곱으로 아주 쉬워집니다.",
+    "variables": [
+      {
+        "sym": "P",
+        "mean": "고유벡터를 열로 모은 행렬"
+      },
+      {
+        "sym": "D",
+        "mean": "고윳값의 대각행렬"
+      }
+    ],
+    "example": "$A = \\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$는 $\\\\lambda=3$의 고유벡터 $(1,1)$, $\\\\lambda=1$의 고유벡터 $(1,-1)$로 대각화됩니다.",
+    "whenToUse": "마르코프 연쇄의 장기 상태, 선형 점화식, 행렬 거듭제곱을 구할 때 씁니다.",
+    "relatedIds": [
+      "un-eigen",
+      "un-recurrence"
+    ],
+    "keywords": [
+      "대각화",
+      "diagonalization",
+      "고윳값",
+      "PDP"
+    ]
+  },
+  {
+    "id": "un-projection",
+    "stage": "university",
+    "topic": "linear",
+    "title": "벡터의 정사영",
+    "titleEn": "Vector Projection",
+    "formula": "\\operatorname{proj}_{\\vec{u}}\\vec{v} = \\frac{\\vec{v}\\cdot\\vec{u}}{\\vec{u}\\cdot\\vec{u}}\\,\\vec{u}",
+    "summary": "벡터 $\\vec{v}$를 $\\vec{u}$ 방향으로 내린 그림자입니다. 내적을 이용해 $\\vec{u}$ 방향 성분만 남깁니다.",
+    "variables": [
+      {
+        "sym": "\\vec{u}",
+        "mean": "기준 방향 벡터"
+      },
+      {
+        "sym": "\\vec{v}",
+        "mean": "정사영할 벡터"
+      }
+    ],
+    "example": "$\\vec{v}=(3,4)$를 $\\vec{u}=(1,0)$에 정사영하면 $(3,0)$입니다. $\\\\vec{u}=(1,1)$이면 $\\frac{7}{2}(1,1) = (3.5,3.5)$입니다.",
+    "whenToUse": "최소제곱법, 직교 분해, 컴퓨터 그래픽의 그림자 계산에 씁니다.",
+    "relatedIds": [
+      "hi-dot-product",
+      "un-svd",
+      "un-gradient"
+    ],
+    "keywords": [
+      "정사영",
+      "projection",
+      "내적",
+      "직교"
+    ]
+  },
+  {
+    "id": "un-svd",
+    "stage": "university",
+    "topic": "linear",
+    "title": "특이값 분해",
+    "titleEn": "Singular Value Decomposition",
+    "formula": "A = U\\Sigma V^{T}",
+    "summary": "정사각이 아닌 행렬도 직교행렬과 대각행렬의 곱으로 분해합니다. $\\Sigma$의 대각 성분이 특이값이고, 차원을 줄이는 데 쓰입니다.",
+    "variables": [
+      {
+        "sym": "U",
+        "mean": "좌특이벡터 행렬"
+      },
+      {
+        "sym": "\\Sigma",
+        "mean": "특이값의 대각행렬"
+      },
+      {
+        "sym": "V^{T}",
+        "mean": "우특이벡터 행렬의 전치"
+      }
+    ],
+    "example": "$2\\\\times3$ 행렬도 $U$($2\\\\times2$), $\\\\Sigma$($2\\\\times3$), $V^{T}$($3\\\\times3$)로 분해되어, 큰 특이값 몇 개만 남기면 압축됩니다.",
+    "whenToUse": "이미지 압축, 추천 시스템, 주성분 분석(PCA)에 씁니다.",
+    "relatedIds": [
+      "un-eigen",
+      "un-projection"
+    ],
+    "keywords": [
+      "SVD",
+      "특이값",
+      "분해",
+      "압축",
+      "PCA"
+    ]
+  },
+  {
+    "id": "un-rank-nullity",
+    "stage": "university",
+    "topic": "linear",
+    "title": "계수와 영공간의 차원 정리",
+    "titleEn": "Rank-Nullity Theorem",
+    "formula": "\\operatorname{rank}A + \\dim\\ker A = n",
+    "summary": "$n$개의 열을 가진 행렬에서, 살아남는 독립적인 열의 수(계수)와 0으로 보내지는 벡터 공간의 차원을 더하면 열의 수가 됩니다.",
+    "variables": [
+      {
+        "sym": "\\operatorname{rank}A",
+        "mean": "계수(독립인 열의 수)"
+      },
+      {
+        "sym": "\\ker A",
+        "mean": "영공간(해가 0이 되는 벡터들)"
+      }
+    ],
+    "example": "$3\\\\times5$ 행렬의 계수가 3이면 영공간의 차원은 $5-3=2$입니다. 해가 무수히 많은 연립방정식의 자유변수 개수와 같습니다.",
+    "whenToUse": "연립방정식 해의 자유도, 선형변환의 정보 손실을 판단할 때 씁니다.",
+    "relatedIds": [
+      "un-matrix-mul",
+      "un-eigen"
+    ],
+    "keywords": [
+      "차원정리",
+      "rank",
+      "nullity",
+      "영공간"
+    ]
+  },
+  {
+    "id": "un-first-order-ode",
+    "stage": "university",
+    "topic": "ode",
+    "title": "1계 선형 미분방정식",
+    "titleEn": "First-Order Linear ODE",
+    "formula": "y' + P(x)y = Q(x) \\;\\Rightarrow\\; y = e^{-\\int P\\,dx}\\left(\\int Q\\,e^{\\int P\\,dx}dx + C\\right)",
+    "summary": "적분인자 $e^{\\int P dx}$를 양변에 곱하면 좌변이 한 덩어리의 미분으로 정리되어 적분만 하면 풀립니다.",
+    "variables": [
+      {
+        "sym": "P(x),\\ Q(x)",
+        "mean": "주어진 함수"
+      },
+      {
+        "sym": "C",
+        "mean": "적분상수"
+      }
+    ],
+    "example": "$y' + 2y = 4$에서 적분인자는 $e^{2x}$이고, 해는 $y = 2 + Ce^{-2x}$입니다.",
+    "whenToUse": "냉각·충전·인구 모형처럼 변화율이 현재 값에 비례하는 문제에 씁니다.",
+    "relatedIds": [
+      "un-second-order-ode",
+      "hi-antiderivative"
+    ],
+    "keywords": [
+      "1계",
+      "선형",
+      "미분방정식",
+      "적분인자",
+      "ODE"
+    ]
+  },
+  {
+    "id": "un-second-order-ode",
+    "stage": "university",
+    "topic": "ode",
+    "title": "2계 제차 미분방정식",
+    "titleEn": "Second-Order Homogeneous ODE",
+    "formula": "ay'' + by' + cy = 0 \\;\\Rightarrow\\; ar^{2} + br + c = 0",
+    "summary": "해를 $e^{rx}$로 가정하면 특성방정식이 나옵니다. 두 근이 실수·중근·복소수인지에 따라 해의 모양이 달라집니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b,\\ c",
+        "mean": "상수 계수"
+      },
+      {
+        "sym": "r",
+        "mean": "특성방정식의 근"
+      }
+    ],
+    "example": "$y'' - 3y' + 2y = 0$은 $r^{2}-3r+2=0$에서 $r=1,2$이므로 $y = C_1e^{x} + C_2e^{2x}$입니다. 판별식이 음수면 $e^{\\\\alpha x}(C_1\\\\cos\\\\beta x + C_2\\\\sin\\\\beta x)$ 꼴입니다.",
+    "whenToUse": "진동·회로·용수철 운동을 모델링할 때 씁니다.",
+    "relatedIds": [
+      "un-first-order-ode",
+      "un-laplace-transform"
+    ],
+    "keywords": [
+      "2계",
+      "특성방정식",
+      "진동",
+      "미분방정식"
+    ]
+  },
+  {
+    "id": "un-laplace-transform",
+    "stage": "university",
+    "topic": "ode",
+    "title": "라플라스 변환의 정의",
+    "titleEn": "Laplace Transform",
+    "formula": "\\mathcal{L}\\{f\\}(s) = \\int_{0}^{\\infty} e^{-st}f(t)\\,dt",
+    "summary": "시간 영역의 함수를 $s$ 영역의 함수로 바꾸는 적분변환입니다. 미분방정식을 대수방정식으로 바꿔 풀 수 있게 해 줍니다.",
+    "variables": [
+      {
+        "sym": "f(t)",
+        "mean": "시간 영역 함수"
+      },
+      {
+        "sym": "s",
+        "mean": "복소 변수"
+      },
+      {
+        "sym": "\\mathcal{L}",
+        "mean": "라플라스 변환 기호"
+      }
+    ],
+    "example": "$\\mathcal{L}\\{1\\} = \\frac{1}{s}$이고 $\\mathcal{L}\\{e^{at}\\} = \\frac{1}{s-a}$입니다($s>a$).",
+    "whenToUse": "초깃값 문제를 풀 때, 제어공학의 전달함수를 다룰 때 씁니다.",
+    "relatedIds": [
+      "un-laplace-properties",
+      "un-second-order-ode"
+    ],
+    "keywords": [
+      "라플라스",
+      "Laplace",
+      "변환",
+      "s영역"
+    ]
+  },
+  {
+    "id": "un-laplace-properties",
+    "stage": "university",
+    "topic": "ode",
+    "title": "라플라스 변환의 성질",
+    "titleEn": "Properties of the Laplace Transform",
+    "formula": "\\mathcal{L}\\{f'\\} = sF(s) - f(0), \\qquad \\mathcal{L}\\{e^{at}\\} = \\frac{1}{s-a}, \\qquad \\mathcal{L}\\{\\sin\\omega t\\} = \\frac{\\omega}{s^{2}+\\omega^{2}}",
+    "summary": "미분은 $s$를 곱하고 초깃값을 빼는 것으로 바뀝니다. 그래서 미분방정식이 $s$에 대한 대수방정식이 됩니다.",
+    "variables": [
+      {
+        "sym": "F(s)",
+        "mean": "f의 라플라스 변환"
+      },
+      {
+        "sym": "f(0)",
+        "mean": "초깃값"
+      },
+      {
+        "sym": "\\omega",
+        "mean": "각진동수"
+      }
+    ],
+    "example": "$y'=1$, $y(0)=0$이면 $sY = \\frac{1}{s}$에서 $Y = \\frac{1}{s^{2}}$, 즉 $y = t$입니다.",
+    "whenToUse": "초깃값 문제, 회로의 과도응답을 계산할 때 씁니다.",
+    "relatedIds": [
+      "un-laplace-transform",
+      "un-second-order-ode"
+    ],
+    "keywords": [
+      "라플라스",
+      "미분성질",
+      "초깃값",
+      "전달함수"
+    ]
+  },
+  {
+    "id": "un-fourier-series",
+    "stage": "university",
+    "topic": "fourier",
+    "title": "푸리에 급수",
+    "titleEn": "Fourier Series",
+    "formula": "f(x) = \\frac{a_0}{2} + \\sum_{n=1}^{\\infty}\\left(a_n\\cos nx + b_n\\sin nx\\right)",
+    "summary": "주기함수를 사인과 코사인의 합으로 분해합니다. 계수 $a_n$, $b_n$은 함수와 각 삼각함수의 내적(적분)으로 구합니다.",
+    "variables": [
+      {
+        "sym": "a_n,\\ b_n",
+        "mean": "푸리에 계수"
+      },
+      {
+        "sym": "n",
+        "mean": "조화 차수"
+      }
+    ],
+    "example": "구형파는 홀수 배 사인만 남아 $\\\\frac{4}{\\\\pi}(\\\\sin x + \\\\frac{\\\\sin 3x}{3} + \\\\frac{\\\\sin 5x}{5} + \\\\cdots)$로 나타납니다.",
+    "whenToUse": "신호의 주파수 성분 분석, 열전도·진동 문제의 해에 씁니다.",
+    "relatedIds": [
+      "un-fourier-transform",
+      "hi-trig-graph"
+    ],
+    "keywords": [
+      "푸리에",
+      "Fourier",
+      "급수",
+      "주기함수",
+      "조화"
+    ]
+  },
+  {
+    "id": "un-fourier-transform",
+    "stage": "university",
+    "topic": "fourier",
+    "title": "푸리에 변환",
+    "titleEn": "Fourier Transform",
+    "formula": "\\hat{f}(\\xi) = \\int_{-\\infty}^{\\infty} f(x)\\,e^{-2\\pi i x\\xi}\\,dx",
+    "summary": "주기가 없는 함수까지 다루도록 푸리에 급수를 확장한 것입니다. 시간 영역의 함수를 주파수 영역의 스펙트럼으로 바꿉니다.",
+    "variables": [
+      {
+        "sym": "\\hat{f}(\\xi)",
+        "mean": "주파수 영역의 함수"
+      },
+      {
+        "sym": "\\xi",
+        "mean": "주파수"
+      }
+    ],
+    "example": "가우스 함수 $e^{-\\\\pi x^{2}}$의 푸리에 변환은 자기 자신 $e^{-\\\\pi\\\\xi^{2}}$입니다. 사각 펄스는 $\\\\operatorname{sinc}$ 함수가 됩니다.",
+    "whenToUse": "음성·이미지 신호 처리, 양자역학, 편미분방정식 풀이에 씁니다.",
+    "relatedIds": [
+      "un-fourier-series",
+      "hi-trig-graph"
+    ],
+    "keywords": [
+      "푸리에 변환",
+      "FT",
+      "주파수",
+      "스펙트럼"
+    ]
+  },
+  {
+    "id": "un-expectation",
+    "stage": "university",
+    "topic": "probtheory",
+    "title": "기댓값",
+    "titleEn": "Expected Value",
+    "formula": "E[X] = \\int_{-\\infty}^{\\infty} x\\,f(x)\\,dx, \\qquad E[X] = \\sum_{i} x_i P(X = x_i)",
+    "summary": "확률변수가 평균적으로 어떤 값을 갖는지를 나타내는 가중평균입니다. 연속이면 적분, 이산이면 합으로 계산합니다.",
+    "variables": [
+      {
+        "sym": "f(x)",
+        "mean": "확률밀도함수"
+      },
+      {
+        "sym": "x_i",
+        "mean": "이산 확률변수의 값"
+      }
+    ],
+    "example": "주사위 한 번의 기댓값은 $\\\\sum_{k=1}^{6} k\\\\cdot\\\\frac{1}{6} = 3.5$입니다.",
+    "whenToUse": "도박·보험·투자의 평균적 결과, 알고리즘의 평균 비용을 계산할 때 씁니다.",
+    "relatedIds": [
+      "un-variance",
+      "un-clt"
+    ],
+    "keywords": [
+      "기댓값",
+      "expectation",
+      "평균",
+      "확률변수"
+    ]
+  },
+  {
+    "id": "un-variance",
+    "stage": "university",
+    "topic": "probtheory",
+    "title": "분산과 공분산",
+    "titleEn": "Variance",
+    "formula": "\\operatorname{Var}(X) = E[X^{2}] - \\left(E[X]\\right)^{2}",
+    "summary": "확률변수가 기댓값에서 얼마나 흩어지는지를 제곱해 평균 낸 값입니다. 계산할 때는 $E[X^{2}]$에서 기댓값의 제곱을 빼는 편이 빠릅니다.",
+    "variables": [
+      {
+        "sym": "E[X]",
+        "mean": "기댓값"
+      },
+      {
+        "sym": "E[X^{2}]",
+        "mean": "제곱의 기댓값"
+      }
+    ],
+    "example": "주사위의 $E[X] = 3.5$, $E[X^{2}] = \\\\frac{91}{6} \\\\approx 15.17$이므로 $\\\\operatorname{Var}(X) = 15.17 - 12.25 \\\\approx 2.92$입니다.",
+    "whenToUse": "위험도, 측정의 정밀도, 포트폴리오 분산을 계산할 때 씁니다.",
+    "relatedIds": [
+      "un-expectation",
+      "un-covariance",
+      "mi-variance"
+    ],
+    "keywords": [
+      "분산",
+      "variance",
+      "퍼짐",
+      "확률변수"
+    ]
+  },
+  {
+    "id": "un-covariance",
+    "stage": "university",
+    "topic": "probtheory",
+    "title": "공분산과 상관계수",
+    "titleEn": "Covariance and Correlation",
+    "formula": "\\operatorname{Cov}(X,Y) = E[XY] - E[X]E[Y], \\qquad \\rho = \\frac{\\operatorname{Cov}(X,Y)}{\\sigma_X \\sigma_Y}",
+    "summary": "두 확률변수가 함께 움직이는 정도를 나타냅니다. 공분산을 각 표준편차로 나눈 상관계수는 항상 $-1$과 $1$ 사이입니다.",
+    "variables": [
+      {
+        "sym": "\\sigma_X,\\ \\sigma_Y",
+        "mean": "각 변수의 표준편차"
+      },
+      {
+        "sym": "\\rho",
+        "mean": "상관계수"
+      }
+    ],
+    "example": "키와 몸무게는 양의 상관을 보이므로 $\\\\rho > 0$입니다. $\\\\rho = 1$이면 완전한 양의 선형관계입니다.",
+    "whenToUse": "두 변수의 관계 파악, 회귀분석, 위험 분산(포트폴리오)에 씁니다.",
+    "relatedIds": [
+      "un-variance",
+      "un-expectation"
+    ],
+    "keywords": [
+      "공분산",
+      "상관계수",
+      "covariance",
+      "correlation",
+      "rho"
+    ]
+  },
+  {
+    "id": "un-bayes",
+    "stage": "university",
+    "topic": "probtheory",
+    "title": "베이즈 정리",
+    "titleEn": "Bayes' Theorem",
+    "formula": "P(A \\mid B) = \\frac{P(B \\mid A)\\,P(A)}{P(B)}",
+    "summary": "새로운 증거 $B$를 본 뒤 사건 $A$의 확률을 갱신하는 공식입니다. 사전확률에 우도비를 곱해 사후확률을 얻습니다.",
+    "variables": [
+      {
+        "sym": "P(A)",
+        "mean": "사전확률"
+      },
+      {
+        "sym": "P(B\\mid A)",
+        "mean": "우도"
+      },
+      {
+        "sym": "P(A\\mid B)",
+        "mean": "사후확률"
+      }
+    ],
+    "example": "질병 유병률 1%, 검사 정확도 99%일 때 양성 판정을 받은 사람이 실제 환자일 확률은 $\\\\frac{0.99\\\\times0.01}{0.99\\\\times0.01 + 0.01\\\\times0.99} = 0.5$로 50%입니다.",
+    "whenToUse": "의학 검사 해석, 스팸 필터, 기계학습의 사후확률 갱신에 씁니다.",
+    "relatedIds": [
+      "hi-conditional-prob",
+      "un-expectation"
+    ],
+    "keywords": [
+      "베이즈",
+      "Bayes",
+      "사후확률",
+      "우도"
+    ]
+  },
+  {
+    "id": "un-clt",
+    "stage": "university",
+    "topic": "probtheory",
+    "title": "중심극한정리",
+    "titleEn": "Central Limit Theorem",
+    "formula": "\\frac{\\bar{X} - \\mu}{\\sigma/\\sqrt{n}} \\;\\xrightarrow{\\ d\\ }\\; N(0,1)",
+    "summary": "모집단이 어떤 분포든, 표본 크기 $n$이 충분히 크면 표본평균의 분포는 정규분포에 가까워집니다. 통계적 추론이 성립하는 근거입니다.",
+    "variables": [
+      {
+        "sym": "\\bar{X}",
+        "mean": "표본평균"
+      },
+      {
+        "sym": "\\mu",
+        "mean": "모평균"
+      },
+      {
+        "sym": "\\sigma",
+        "mean": "모표준편차"
+      },
+      {
+        "sym": "n",
+        "mean": "표본 크기"
+      }
+    ],
+    "example": "주사위를 100번 던진 평균은 모평균 3.5, 표준오차 $\\\\frac{1.71}{10} \\\\approx 0.17$인 정규분포를 따릅니다.",
+    "whenToUse": "표본조사, 신뢰구간, 가설검정의 근거로 씁니다.",
+    "relatedIds": [
+      "hi-normal-dist",
+      "un-variance"
+    ],
+    "keywords": [
+      "중심극한정리",
+      "CLT",
+      "표본평균",
+      "정규분포"
+    ]
+  },
+  {
+    "id": "un-recurrence",
+    "stage": "university",
+    "topic": "discrete",
+    "title": "선형 점화식",
+    "titleEn": "Linear Recurrence",
+    "formula": "a_n = c_1a_{n-1} + c_2a_{n-2} \\;\\Rightarrow\\; x^{2} = c_1x + c_2",
+    "summary": "앞의 항들로 다음 항을 정하는 식입니다. 등비수열 $r^{n}$ 꼴의 해를 가정하면 특성방정식이 나오고, 그 근으로 일반항을 구합니다.",
+    "variables": [
+      {
+        "sym": "c_1,\\ c_2",
+        "mean": "상수 계수"
+      },
+      {
+        "sym": "x",
+        "mean": "특성방정식의 근"
+      }
+    ],
+    "example": "피보나치 $a_n = a_{n-1}+a_{n-2}$는 $x^{2}=x+1$에서 $x = \\\\frac{1\\\\pm\\\\sqrt{5}}{2}$이고, $a_n = \\\\frac{\\\\varphi^{n}-\\\\psi^{n}}{\\\\sqrt{5}}$입니다.",
+    "whenToUse": "알고리즘의 시간 복잡도, 인구 모형, 이자 계산을 다룰 때 씁니다.",
+    "relatedIds": [
+      "un-diagonalization",
+      "hi-geometric"
+    ],
+    "keywords": [
+      "점화식",
+      "recurrence",
+      "피보나치",
+      "특성방정식"
+    ]
+  },
+  {
+    "id": "un-modular",
+    "stage": "university",
+    "topic": "discrete",
+    "title": "모듈러 연산",
+    "titleEn": "Modular Arithmetic",
+    "formula": "(a + b) \\bmod n = \\left[(a \\bmod n) + (b \\bmod n)\\right] \\bmod n",
+    "summary": "나머지만 남기는 계산입니다. 덧셈·뺄셈·곱셈은 각각 먼저 나머지를 구한 뒤 계산해도 결과가 같습니다.",
+    "variables": [
+      {
+        "sym": "n",
+        "mean": "법(나누는 수)"
+      },
+      {
+        "sym": "\\bmod",
+        "mean": "나머지를 취하는 연산"
+      }
+    ],
+    "example": "$17 \\\\bmod 5 = 2$, $8 \\\\bmod 5 = 3$이고 $(17+8) \\\\bmod 5 = 25 \\\\bmod 5 = 0$으로 $2+3=5 \\\\equiv 0$과 같습니다.",
+    "whenToUse": "암호(RSA), 해시, 순환하는 요일·시계 계산에 씁니다.",
+    "relatedIds": [
+      "un-fermat",
+      "el-division-remainder"
+    ],
+    "keywords": [
+      "모듈러",
+      "mod",
+      "나머지",
+      "합동"
+    ]
+  },
+  {
+    "id": "un-fermat",
+    "stage": "university",
+    "topic": "discrete",
+    "title": "페르마의 소정리",
+    "titleEn": "Fermat's Little Theorem",
+    "formula": "a^{p-1} \\equiv 1 \\pmod{p} \\quad (p:\\ \\text{소수},\\ p \\nmid a)",
+    "summary": "소수 $p$와 서로소인 $a$에 대해, $a$의 $(p-1)$제곱은 $p$로 나눈 나머지가 1입니다. 큰 거듭제곱의 나머지를 빠르게 구할 수 있습니다.",
+    "variables": [
+      {
+        "sym": "p",
+        "mean": "소수"
+      },
+      {
+        "sym": "a",
+        "mean": "p와 서로소인 정수"
+      }
+    ],
+    "example": "$2^{10} \\\\bmod 11$은 페르마 정리로 $1$입니다(11은 소수). $3^{100} \\\\bmod 7$은 $100 \\\\equiv 4 \\\\pmod 6$이므로 $3^{4} = 81 \\\\equiv 4$입니다.",
+    "whenToUse": "RSA 암호, 모듈러 거듭제곱, 소수 판정에 씁니다.",
+    "relatedIds": [
+      "un-modular"
+    ],
+    "keywords": [
+      "페르마",
+      "Fermat",
+      "소정리",
+      "암호"
+    ]
+  },
+  {
+    "id": "un-euler-formula",
+    "stage": "university",
+    "topic": "discrete",
+    "title": "오일러의 다면체 정리",
+    "titleEn": "Euler's Formula for Polyhedra",
+    "formula": "V - E + F = 2",
+    "summary": "볼록 다면체에서 꼭짓점 수에서 모서리 수를 빼고 면 수를 더하면 항상 2입니다. 평면 그래프에서는 $V - E + F = 1$이 됩니다.",
+    "variables": [
+      {
+        "sym": "V",
+        "mean": "꼭짓점의 수"
+      },
+      {
+        "sym": "E",
+        "mean": "모서리의 수"
+      },
+      {
+        "sym": "F",
+        "mean": "면의 수"
+      }
+    ],
+    "example": "정육면체는 $V=8$, $E=12$, $F=6$이므로 $8-12+6=2$입니다. 정사면체는 $4-6+4=2$입니다.",
+    "whenToUse": "다면체의 구조를 셀 때, 그래프의 평면성을 판단할 때 씁니다.",
+    "relatedIds": [
+      "un-handshake"
+    ],
+    "keywords": [
+      "오일러",
+      "다면체",
+      "V-E+F",
+      "위상"
+    ]
+  },
+  {
+    "id": "un-handshake",
+    "stage": "university",
+    "topic": "discrete",
+    "title": "악수 정리",
+    "titleEn": "Handshaking Lemma",
+    "formula": "\\sum_{v \\in V} \\deg(v) = 2|E|",
+    "summary": "그래프의 모든 꼭짓점의 차수를 더하면 모서리 수의 두 배가 됩니다. 모서리 하나가 꼭짓점 두 개의 차수를 각각 1씩 올리기 때문입니다.",
+    "variables": [
+      {
+        "sym": "\\deg(v)",
+        "mean": "꼭짓점 v에 연결된 모서리 수"
+      },
+      {
+        "sym": "|E|",
+        "mean": "모서리의 수"
+      }
+    ],
+    "example": "5명이 서로 악수하는 경우 모서리는 $\\\\binom{5}{2} = 10$개이므로 차수의 합은 20입니다.",
+    "whenToUse": "그래프의 모서리 수를 세거나, 차수 조건의 모순을 보일 때 씁니다.",
+    "relatedIds": [
+      "un-euler-formula",
+      "hi-combination"
+    ],
+    "keywords": [
+      "악수정리",
+      "handshake",
+      "그래프",
+      "차수"
+    ]
+  }
+]

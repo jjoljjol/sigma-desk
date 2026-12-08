@@ -1,0 +1,1629 @@
+[
+  {
+    "id": "hi-square-formula",
+    "stage": "high",
+    "topic": "polynomial",
+    "title": "완전제곱식의 전개",
+    "titleEn": "Perfect Square Expansion",
+    "formula": "(a \\pm b)^{2} = a^{2} \\pm 2ab + b^{2}, \\qquad (a+b)(a-b) = a^{2} - b^{2}",
+    "summary": "합이나 차의 제곱은 '제곱 + 2×두 수의 곱 + 제곱'으로 전개됩니다. 합과 차의 곱은 가운데 항이 지워져 제곱의 차만 남습니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "두 항"
+      }
+    ],
+    "example": "$(x+3)^{2} = x^{2}+6x+9$, $(2x-5)(2x+5) = 4x^{2}-25$입니다.",
+    "whenToUse": "식을 전개하거나 인수분해의 방향을 잡을 때, 암산으로 제곱을 구할 때($101^{2}=10000+200+1$) 씁니다.",
+    "relatedIds": [
+      "hi-cube-formula",
+      "mi-poly-mul",
+      "hi-quadratic-formula"
+    ],
+    "keywords": [
+      "곱셈공식",
+      "완전제곱식",
+      "인수분해",
+      "expansion"
+    ]
+  },
+  {
+    "id": "hi-cube-formula",
+    "stage": "high",
+    "topic": "polynomial",
+    "title": "세제곱 공식과 인수분해",
+    "titleEn": "Cube Formulas",
+    "formula": "(a\\pm b)^{3}=a^{3}\\pm 3a^{2}b+3ab^{2}\\pm b^{3}, \\qquad a^{3}\\pm b^{3}=(a\\pm b)(a^{2}\\mp ab+b^{2})",
+    "summary": "세제곱의 전개는 계수가 1, 3, 3, 1로 늘어납니다. 세제곱의 합과 차는 각각 일차식과 이차식의 곱으로 인수분해됩니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "두 항"
+      }
+    ],
+    "example": "$(x+2)^{3} = x^{3}+6x^{2}+12x+8$이고 $x^{3}-8 = (x-2)(x^{2}+2x+4)$입니다.",
+    "whenToUse": "삼차식의 인수분해, 부피 변화율처럼 세제곱이 나오는 계산에 씁니다.",
+    "relatedIds": [
+      "hi-square-formula",
+      "hi-factor-theorem"
+    ],
+    "keywords": [
+      "세제곱",
+      "인수분해",
+      "cube",
+      "곱셈공식"
+    ]
+  },
+  {
+    "id": "hi-division-poly",
+    "stage": "high",
+    "topic": "polynomial",
+    "title": "다항식의 나눗셈",
+    "titleEn": "Polynomial Division",
+    "formula": "f(x) = g(x)\\,Q(x) + R(x), \\qquad \\deg R < \\deg g",
+    "summary": "다항식 $f$를 $g$로 나누면 몫 $Q$와 나머지 $R$로 나뉘고, 나머지의 차수는 나누는 식의 차수보다 작습니다. 정수의 나눗셈과 같은 구조입니다.",
+    "variables": [
+      {
+        "sym": "f(x)",
+        "mean": "나뉘는 다항식"
+      },
+      {
+        "sym": "g(x)",
+        "mean": "나누는 다항식"
+      },
+      {
+        "sym": "Q(x)",
+        "mean": "몫"
+      },
+      {
+        "sym": "R(x)",
+        "mean": "나머지"
+      }
+    ],
+    "example": "$x^{3}+2x^{2}-5x+1$을 $x-1$로 나누면 몫 $x^{2}+3x-2$, 나머지 $-1$입니다. 즉 $f(x)=(x-1)(x^{2}+3x-2)-1$입니다.",
+    "whenToUse": "고차식을 낮은 차수로 정리할 때, 부분분수 분해의 준비 단계로 씁니다.",
+    "relatedIds": [
+      "hi-remainder-theorem",
+      "hi-factor-theorem"
+    ],
+    "keywords": [
+      "다항식",
+      "나눗셈",
+      "몫",
+      "나머지",
+      "polynomial division"
+    ]
+  },
+  {
+    "id": "hi-remainder-theorem",
+    "stage": "high",
+    "topic": "polynomial",
+    "title": "나머지정리",
+    "titleEn": "Remainder Theorem",
+    "formula": "f(x) = (x-a)Q(x) + f(a)",
+    "summary": "다항식 $f(x)$를 $x-a$로 나눈 나머지는 $f(a)$와 같습니다. 나눗셈을 하지 않고 값을 대입해 나머지를 구할 수 있습니다.",
+    "variables": [
+      {
+        "sym": "f(x)",
+        "mean": "다항식"
+      },
+      {
+        "sym": "a",
+        "mean": "나누는 식 $x-a$의 근"
+      }
+    ],
+    "example": "$f(x)=x^{3}-2x+5$를 $x-2$로 나눈 나머지는 $f(2)=8-4+5=9$입니다.",
+    "whenToUse": "나머지를 빨리 구할 때, 인수인지 판정할 때, 항등식의 계수를 정할 때 씁니다.",
+    "relatedIds": [
+      "hi-factor-theorem",
+      "hi-division-poly"
+    ],
+    "keywords": [
+      "나머지정리",
+      "remainder",
+      "항등식"
+    ]
+  },
+  {
+    "id": "hi-factor-theorem",
+    "stage": "high",
+    "topic": "polynomial",
+    "title": "인수정리",
+    "titleEn": "Factor Theorem",
+    "formula": "f(a) = 0 \\iff (x-a) \\mid f(x)",
+    "summary": "다항식에 $a$를 대입했을 때 0이 되면 $x-a$가 인수입니다. 삼차 이상의 식을 인수분해할 때 근을 하나 찾는 것이 출발점입니다.",
+    "variables": [
+      {
+        "sym": "f(x)",
+        "mean": "다항식"
+      },
+      {
+        "sym": "a",
+        "mean": "후보 근"
+      }
+    ],
+    "example": "$f(x)=x^{3}-6x^{2}+11x-6$에서 $f(1)=0$이므로 $x-1$이 인수이고, $f(x)=(x-1)(x-2)(x-3)$입니다.",
+    "whenToUse": "고차방정식을 인수분해할 때, 그래프의 $x$절편을 찾을 때 씁니다.",
+    "relatedIds": [
+      "hi-remainder-theorem",
+      "hi-cube-formula"
+    ],
+    "keywords": [
+      "인수정리",
+      "인수분해",
+      "근",
+      "factor theorem"
+    ]
+  },
+  {
+    "id": "hi-complex-def",
+    "stage": "high",
+    "topic": "complex",
+    "title": "복소수와 허수단위",
+    "titleEn": "Complex Numbers",
+    "formula": "i^{2} = -1, \\qquad z = a + bi",
+    "summary": "제곱해서 $-1$이 되는 수를 허수단위 $i$라 하고, 실수와 허수를 합쳐 복소수라 합니다. 실수부와 허수부를 따로 계산합니다.",
+    "variables": [
+      {
+        "sym": "i",
+        "mean": "허수단위"
+      },
+      {
+        "sym": "a",
+        "mean": "실수부"
+      },
+      {
+        "sym": "b",
+        "mean": "허수부"
+      }
+    ],
+    "example": "$(2+3i)+(1-5i) = 3-2i$이고 $(1+i)(1-i) = 1-i^{2} = 2$입니다. $i^{3}=-i$, $i^{4}=1$로 주기가 4입니다.",
+    "whenToUse": "실수 범위에서 해가 없던 방정식을 풀 때, 회전·교류를 수로 다룰 때 씁니다.",
+    "relatedIds": [
+      "hi-complex-conj",
+      "hi-quadratic-formula"
+    ],
+    "keywords": [
+      "복소수",
+      "허수",
+      "i",
+      "complex"
+    ]
+  },
+  {
+    "id": "hi-complex-conj",
+    "stage": "high",
+    "topic": "complex",
+    "title": "켤레복소수와 절댓값",
+    "titleEn": "Conjugate and Modulus",
+    "formula": "\\bar{z} = a - bi, \\qquad z\\bar{z} = a^{2} + b^{2} = |z|^{2}",
+    "summary": "켤레복소수는 허수부의 부호를 바꾼 것입니다. 복소수와 그 켤레를 곱하면 항상 실수가 되고, 그 값이 절댓값의 제곱입니다.",
+    "variables": [
+      {
+        "sym": "z",
+        "mean": "복소수 $a+bi$"
+      },
+      {
+        "sym": "\\bar{z}",
+        "mean": "켤레복소수"
+      },
+      {
+        "sym": "|z|",
+        "mean": "복소수의 크기"
+      }
+    ],
+    "example": "$z = 3+4i$이면 $\\\\bar{z} = 3-4i$이고 $z\\\\bar{z} = 9+16 = 25$이므로 $|z| = 5$입니다.",
+    "whenToUse": "복소수의 나눗셈에서 분모를 실수로 만들 때, 복소평면의 거리를 구할 때 씁니다.",
+    "relatedIds": [
+      "hi-complex-def",
+      "hi-quadratic-formula"
+    ],
+    "keywords": [
+      "켤레복소수",
+      "절댓값",
+      "conjugate",
+      "복소수"
+    ]
+  },
+  {
+    "id": "hi-quadratic-formula",
+    "stage": "high",
+    "topic": "complex",
+    "title": "이차방정식의 근의 공식",
+    "titleEn": "Quadratic Formula",
+    "formula": "x = \\frac{-b \\pm \\sqrt{b^{2} - 4ac}}{2a}",
+    "summary": "이차방정식 $ax^{2}+bx+c=0$의 해를 계수만으로 구하는 공식입니다. 판별식이 음수이면 근은 복소수가 됩니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "이차항의 계수 (0이 아님)"
+      },
+      {
+        "sym": "b",
+        "mean": "일차항의 계수"
+      },
+      {
+        "sym": "c",
+        "mean": "상수항"
+      }
+    ],
+    "example": "$2x^{2}-3x-2=0$에서 $x = \\\\frac{3 \\\\pm \\\\sqrt{9+16}}{4} = \\\\frac{3 \\\\pm 5}{4}$이므로 $x = 2$ 또는 $x = -\\\\frac{1}{2}$입니다.",
+    "whenToUse": "인수분해가 되지 않는 이차방정식을 풀 때 항상 쓸 수 있는 최종 수단입니다.",
+    "relatedIds": [
+      "hi-discriminant",
+      "hi-vieta",
+      "hi-square-formula"
+    ],
+    "keywords": [
+      "근의 공식",
+      "이차방정식",
+      "quadratic formula",
+      "복소수"
+    ]
+  },
+  {
+    "id": "hi-discriminant",
+    "stage": "high",
+    "topic": "complex",
+    "title": "판별식",
+    "titleEn": "Discriminant",
+    "formula": "D = b^{2} - 4ac",
+    "summary": "판별식의 부호로 이차방정식의 근의 종류를 나눌 수 있습니다. $D>0$이면 서로 다른 두 실근, $D=0$이면 중근, $D<0$이면 서로 다른 두 허근입니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b,\\ c",
+        "mean": "이차방정식의 계수"
+      }
+    ],
+    "example": "$x^{2}-4x+4=0$은 $D = 16-16 = 0$이므로 중근 $x=2$를 가집니다. $x^{2}+x+1=0$은 $D=-3<0$으로 실근이 없습니다.",
+    "whenToUse": "근의 개수를 판정할 때, 이차함수 그래프와 $x$축의 교점 개수를 셀 때 씁니다.",
+    "relatedIds": [
+      "hi-quadratic-formula",
+      "hi-circle-eq"
+    ],
+    "keywords": [
+      "판별식",
+      "중근",
+      "실근",
+      "discriminant"
+    ]
+  },
+  {
+    "id": "hi-vieta",
+    "stage": "high",
+    "topic": "complex",
+    "title": "이차방정식의 근과 계수의 관계",
+    "titleEn": "Vieta's Formulas",
+    "formula": "\\alpha + \\beta = -\\frac{b}{a}, \\qquad \\alpha\\beta = \\frac{c}{a}",
+    "summary": "두 근의 합은 $-\\frac{b}{a}$, 곱은 $\\frac{c}{a}$입니다. 근을 직접 구하지 않고도 두 근의 합과 곱을 알 수 있습니다.",
+    "variables": [
+      {
+        "sym": "\\alpha,\\ \\beta",
+        "mean": "이차방정식의 두 근"
+      },
+      {
+        "sym": "a,\\ b,\\ c",
+        "mean": "계수"
+      }
+    ],
+    "example": "$x^{2}-5x+6=0$의 두 근 $2, 3$에 대해 합은 $5 = -\\\\frac{-5}{1}$, 곱은 $6 = \\\\frac{6}{1}$입니다.",
+    "whenToUse": "두 근의 합·곱이 주어진 문제, 근을 이용해 다른 식의 값을 구할 때 씁니다.",
+    "relatedIds": [
+      "hi-quadratic-formula",
+      "hi-discriminant"
+    ],
+    "keywords": [
+      "근과 계수",
+      "비에타",
+      "Vieta",
+      "근의 합"
+    ]
+  },
+  {
+    "id": "hi-line-eq",
+    "stage": "high",
+    "topic": "coords",
+    "title": "직선의 방정식",
+    "titleEn": "Equation of a Line",
+    "formula": "y - y_1 = m(x - x_1), \\qquad ax + by + c = 0",
+    "summary": "한 점과 기울기가 주어지면 점-기울기 꼴로 직선을 씁니다. 일반형 $ax+by+c=0$에서는 기울기가 $-\\frac{a}{b}$, $y$절편이 $-\\frac{c}{b}$입니다.",
+    "variables": [
+      {
+        "sym": "m",
+        "mean": "기울기"
+      },
+      {
+        "sym": "(x_1,y_1)",
+        "mean": "지나는 한 점"
+      }
+    ],
+    "example": "점 $(2,3)$을 지나고 기울기가 $-2$인 직선은 $y-3 = -2(x-2)$, 즉 $y = -2x+7$입니다.",
+    "whenToUse": "두 점을 지나는 직선, 수직·평행인 직선의 식을 세울 때 씁니다.",
+    "relatedIds": [
+      "mi-linear-func",
+      "hi-point-line-dist",
+      "hi-circle-eq"
+    ],
+    "keywords": [
+      "직선의 방정식",
+      "기울기",
+      "일반형",
+      "line"
+    ]
+  },
+  {
+    "id": "hi-point-line-dist",
+    "stage": "high",
+    "topic": "coords",
+    "title": "점과 직선 사이의 거리",
+    "titleEn": "Distance from a Point to a Line",
+    "formula": "d = \\frac{|ax_0 + by_0 + c|}{\\sqrt{a^{2} + b^{2}}}",
+    "summary": "직선 $ax+by+c=0$과 점 $(x_0,y_0)$ 사이의 최단 거리입니다. 절댓값으로 부호를 없애고, 계수의 제곱합의 제곱근으로 나눕니다.",
+    "variables": [
+      {
+        "sym": "(x_0,y_0)",
+        "mean": "점의 좌표"
+      },
+      {
+        "sym": "a,\\ b,\\ c",
+        "mean": "직선의 계수"
+      }
+    ],
+    "example": "점 $(1,2)$와 직선 $3x-4y+5=0$의 거리는 $\\\\frac{|3-8+5|}{\\\\sqrt{9+16}} = \\\\frac{0}{5} = 0$으로, 점이 직선 위에 있습니다.",
+    "whenToUse": "원과 직선의 위치 관계, 삼각형의 높이, 최단 거리를 구할 때 씁니다.",
+    "relatedIds": [
+      "hi-line-eq",
+      "hi-circle-eq",
+      "mi-pythagoras"
+    ],
+    "keywords": [
+      "점과 직선",
+      "거리",
+      "distance",
+      "수선"
+    ]
+  },
+  {
+    "id": "hi-circle-eq",
+    "stage": "high",
+    "topic": "coords",
+    "title": "원의 방정식",
+    "titleEn": "Equation of a Circle",
+    "formula": "(x-a)^{2} + (y-b)^{2} = r^{2}, \\qquad x^{2}+y^{2}+Ax+By+C=0",
+    "summary": "중심이 $(a,b)$이고 반지름이 $r$인 원은 중심에서의 거리가 $r$이라는 조건을 식으로 쓴 것입니다. 일반형은 완전제곱으로 고쳐 중심과 반지름을 읽습니다.",
+    "variables": [
+      {
+        "sym": "(a,\\ b)",
+        "mean": "중심"
+      },
+      {
+        "sym": "r",
+        "mean": "반지름"
+      },
+      {
+        "sym": "A,\\ B,\\ C",
+        "mean": "일반형의 계수"
+      }
+    ],
+    "example": "$x^{2}+y^{2}-4x+6y-3=0$은 $(x-2)^{2}+(y+3)^{2}=16$이므로 중심 $(2,-3)$, 반지름 $4$인 원입니다.",
+    "whenToUse": "원의 중심·반지름을 찾을 때, 원과 직선의 교점을 다룰 때 씁니다.",
+    "relatedIds": [
+      "hi-point-line-dist",
+      "hi-discriminant",
+      "el-circle"
+    ],
+    "keywords": [
+      "원의 방정식",
+      "중심",
+      "반지름",
+      "circle"
+    ]
+  },
+  {
+    "id": "hi-set-ops",
+    "stage": "high",
+    "topic": "logic",
+    "title": "집합의 연산과 드모르간 법칙",
+    "titleEn": "Set Operations and De Morgan's Laws",
+    "formula": "(A \\cap B)^{c} = A^{c} \\cup B^{c}, \\qquad (A \\cup B)^{c} = A^{c} \\cap B^{c}",
+    "summary": "합집합·교집합의 여집합은 각각의 여집합을 바꾸어 계산합니다. 전체집합 $U$에 대해 $A \\cup A^{c} = U$, $A \\cap A^{c} = \\varnothing$입니다.",
+    "variables": [
+      {
+        "sym": "A,\\ B",
+        "mean": "집합"
+      },
+      {
+        "sym": "A^{c}",
+        "mean": "전체집합에 대한 여집합"
+      }
+    ],
+    "example": "$U=\\\\{1,2,\\\\dots,10\\\\}$, $A=\\\\{1,2,3\\\\}$, $B=\\\\{3,4,5\\\\}$이면 $A\\\\cap B=\\\\{3\\\\}$이고 $(A\\\\cap B)^{c}$은 $\\\\{3\\\\}$을 뺀 9개 원소의 집합입니다.",
+    "whenToUse": "여러 조건을 동시에 만족하는 대상을 셀 때, 벤다이어그램 문제를 풀 때 씁니다.",
+    "relatedIds": [
+      "hi-implication",
+      "el-probability"
+    ],
+    "keywords": [
+      "집합",
+      "드모르간",
+      "여집합",
+      "set"
+    ]
+  },
+  {
+    "id": "hi-implication",
+    "stage": "high",
+    "topic": "logic",
+    "title": "명제의 대우",
+    "titleEn": "Contrapositive",
+    "formula": "p \\to q \\;\\Longleftrightarrow\\; \\neg q \\to \\neg p",
+    "summary": "명제와 그 대우는 항상 참·거짓이 같습니다. 그래서 원래 명제를 증명하기 어려울 때 대우를 증명합니다. 역과는 다르므로 구별해야 합니다.",
+    "variables": [
+      {
+        "sym": "p,\\ q",
+        "mean": "명제"
+      },
+      {
+        "sym": "\\neg",
+        "mean": "부정"
+      }
+    ],
+    "example": "'비가 오면 땅이 젖는다'의 대우는 '땅이 젖지 않았으면 비가 오지 않았다'입니다. 역인 '땅이 젖으면 비가 온다'는 참이 아닐 수 있습니다.",
+    "whenToUse": "증명을 대우로 바꿀 때, 필요·충분 조건을 판단할 때 씁니다.",
+    "relatedIds": [
+      "hi-set-ops"
+    ],
+    "keywords": [
+      "대우",
+      "명제",
+      "contrapositive",
+      "역"
+    ]
+  },
+  {
+    "id": "hi-rational-exponent",
+    "stage": "high",
+    "topic": "explog",
+    "title": "지수의 확장",
+    "titleEn": "Rational and Negative Exponents",
+    "formula": "a^{\\frac{m}{n}} = \\sqrt[n]{a^{m}}, \\qquad a^{0} = 1, \\qquad a^{-n} = \\frac{1}{a^{n}}",
+    "summary": "지수를 유리수와 음수까지 넓혀도 지수법칙이 그대로 성립합니다. 분수 지수는 근호로, 음수 지수는 역수로 바꿔 씁니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "밑 ($a>0$, $a \\ne 1$)"
+      },
+      {
+        "sym": "m,\\ n",
+        "mean": "정수"
+      }
+    ],
+    "example": "$8^{\\\\frac{2}{3}} = \\\\sqrt[3]{64} = 4$이고 $2^{-3} = \\\\frac{1}{8}$입니다. $16^{\\\\frac{1}{4}} = 2$입니다.",
+    "whenToUse": "지수함수를 다룰 때, 근호를 지수 형태로 바꿔 계산할 때 씁니다.",
+    "relatedIds": [
+      "mi-exponent-law",
+      "hi-log-def",
+      "hi-diff-rules"
+    ],
+    "keywords": [
+      "지수",
+      "유리수 지수",
+      "음수 지수",
+      "근호"
+    ]
+  },
+  {
+    "id": "hi-log-def",
+    "stage": "high",
+    "topic": "explog",
+    "title": "로그의 정의",
+    "titleEn": "Definition of Logarithm",
+    "formula": "\\log_a b = c \\;\\Longleftrightarrow\\; a^{c} = b",
+    "summary": "로그는 '밑 $a$를 몇 제곱해야 $b$가 되는가'를 묻는 수입니다. 지수와 로그는 같은 관계를 반대 방향에서 쓴 것입니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "밑 ($a>0$, $a \\ne 1$)"
+      },
+      {
+        "sym": "b",
+        "mean": "진수 ($b>0$)"
+      },
+      {
+        "sym": "c",
+        "mean": "로그의 값"
+      }
+    ],
+    "example": "$\\\\log_2 8 = 3$은 $2^{3}=8$과 같은 말입니다. $\\\\log_3 \\\\frac{1}{9} = -2$입니다.",
+    "whenToUse": "지수방정식을 풀 때, 큰 수의 자릿수·시간을 계산할 때 씁니다.",
+    "relatedIds": [
+      "hi-log-law",
+      "hi-rational-exponent",
+      "hi-change-base"
+    ],
+    "keywords": [
+      "로그",
+      "log",
+      "지수",
+      "정의"
+    ]
+  },
+  {
+    "id": "hi-log-law",
+    "stage": "high",
+    "topic": "explog",
+    "title": "로그의 성질",
+    "titleEn": "Laws of Logarithms",
+    "formula": "\\log_a(xy) = \\log_a x + \\log_a y, \\quad \\log_a\\frac{x}{y} = \\log_a x - \\log_a y, \\quad \\log_a x^{n} = n\\log_a x",
+    "summary": "로그에서 곱은 합, 나눗셈은 차, 거듭제곱은 곱으로 바뀝니다. 큰 수의 곱셈을 덧셈으로 바꾸던 계산의 원리입니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "밑"
+      },
+      {
+        "sym": "x,\\ y",
+        "mean": "양수인 진수"
+      },
+      {
+        "sym": "n",
+        "mean": "실수"
+      }
+    ],
+    "example": "$\\\\log_2 40 = \\\\log_2 8 + \\\\log_2 5 = 3 + \\\\log_2 5$입니다. $\\\\log_3 27^{4} = 4 \\\\log_3 27 = 12$입니다.",
+    "whenToUse": "로그식 계산, 지수방정식·부등식 풀이, 곱셈을 덧셈으로 바꿀 때 씁니다.",
+    "relatedIds": [
+      "hi-log-def",
+      "hi-change-base",
+      "mi-exponent-law"
+    ],
+    "keywords": [
+      "로그",
+      "성질",
+      "log law",
+      "진수"
+    ]
+  },
+  {
+    "id": "hi-change-base",
+    "stage": "high",
+    "topic": "explog",
+    "title": "로그의 밑 변환",
+    "titleEn": "Change of Base",
+    "formula": "\\log_a b = \\frac{\\log_c b}{\\log_c a}",
+    "summary": "밑이 다른 로그끼리 비교하거나 계산하려면 공통 밑으로 바꿉니다. 특히 상용로그 $\\log_{10}$이나 자연로그 $\\ln$으로 바꿀 때 씁니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "원래 밑"
+      },
+      {
+        "sym": "c",
+        "mean": "바꿀 밑"
+      }
+    ],
+    "example": "$\\\\log_2 5 = \\\\frac{\\\\log 5}{\\\\log 2} \\\\approx \\\\frac{0.699}{0.301} \\\\approx 2.322$입니다.",
+    "whenToUse": "밑이 다른 로그의 크기를 비교할 때, 계산기로 로그값을 구할 때 씁니다.",
+    "relatedIds": [
+      "hi-log-law",
+      "hi-log-def"
+    ],
+    "keywords": [
+      "밑 변환",
+      "change of base",
+      "로그"
+    ]
+  },
+  {
+    "id": "hi-radian",
+    "stage": "high",
+    "topic": "trigonometry",
+    "title": "호도법과 라디안",
+    "titleEn": "Radian Measure",
+    "formula": "\\theta = \\frac{l}{r}, \\qquad \\pi \\ \\mathrm{rad} = 180^{\\circ}",
+    "summary": "반지름과 같은 길이의 호가 만드는 중심각을 1라디안이라 합니다. 180도가 $\\pi$라디안이므로 도와 라디안을 서로 바꿀 수 있습니다.",
+    "variables": [
+      {
+        "sym": "l",
+        "mean": "호의 길이"
+      },
+      {
+        "sym": "r",
+        "mean": "반지름"
+      },
+      {
+        "sym": "\\theta",
+        "mean": "중심각(라디안)"
+      }
+    ],
+    "example": "$180^{\\\\circ} = \\\\pi$, $90^{\\\\circ} = \\\\frac{\\\\pi}{2}$입니다. 반지름 3인 원에서 중심각이 2라디안이면 호의 길이는 $6$입니다.",
+    "whenToUse": "삼각함수의 미분과 그래프에서 각도를 다룰 때, 부채꼴 넓이 $\\frac{1}{2}r^{2}\\theta$를 구할 때 씁니다.",
+    "relatedIds": [
+      "mi-special-angle",
+      "hi-trig-graph"
+    ],
+    "keywords": [
+      "라디안",
+      "호도법",
+      "radian",
+      "파이"
+    ]
+  },
+  {
+    "id": "hi-sine-rule",
+    "stage": "high",
+    "topic": "trigonometry",
+    "title": "사인법칙",
+    "titleEn": "Law of Sines",
+    "formula": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R",
+    "summary": "삼각형에서 변의 길이와 마주 보는 각의 사인은 비례합니다. 그 비는 외접원의 지름 $2R$과 같습니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b,\\ c",
+        "mean": "각 A, B, C의 맞은편 변"
+      },
+      {
+        "sym": "R",
+        "mean": "외접원의 반지름"
+      }
+    ],
+    "example": "$A=30^{\\\\circ}$, $a=5$이고 $B=45^{\\\\circ}$이면 $\\\\frac{5}{\\\\sin 30^{\\\\circ}} = \\\\frac{b}{\\\\sin 45^{\\\\circ}}$에서 $b = 5\\\\sqrt{2} \\\\approx 7.07$입니다.",
+    "whenToUse": "각과 한 변으로 다른 변을 구할 때, 외접원의 반지름을 구할 때 씁니다.",
+    "relatedIds": [
+      "hi-cosine-rule",
+      "mi-trig-ratio"
+    ],
+    "keywords": [
+      "사인법칙",
+      "law of sines",
+      "외접원",
+      "삼각형"
+    ]
+  },
+  {
+    "id": "hi-cosine-rule",
+    "stage": "high",
+    "topic": "trigonometry",
+    "title": "코사인법칙",
+    "titleEn": "Law of Cosines",
+    "formula": "c^{2} = a^{2} + b^{2} - 2ab\\cos C",
+    "summary": "두 변과 그 사이 각을 알 때 나머지 변을 구합니다. 세 변을 알면 각을 구할 수도 있으며, $C=90^{\\circ}$이면 피타고라스 정리가 됩니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "두 변"
+      },
+      {
+        "sym": "C",
+        "mean": "두 변 사이의 각"
+      },
+      {
+        "sym": "c",
+        "mean": "맞은편 변"
+      }
+    ],
+    "example": "$a=3$, $b=5$, $C=60^{\\\\circ}$이면 $c^{2} = 9+25-2\\\\cdot15\\\\cdot\\\\frac{1}{2} = 19$에서 $c = \\\\sqrt{19} \\\\approx 4.36$입니다.",
+    "whenToUse": "끼인 각을 알 때 변을, 세 변을 알 때 각을 구할 때 씁니다.",
+    "relatedIds": [
+      "hi-sine-rule",
+      "mi-pythagoras",
+      "mi-trig-ratio"
+    ],
+    "keywords": [
+      "코사인법칙",
+      "law of cosines",
+      "삼각형"
+    ]
+  },
+  {
+    "id": "hi-addition-formula",
+    "stage": "high",
+    "topic": "trigonometry",
+    "title": "삼각함수의 덧셈정리",
+    "titleEn": "Angle Addition Formulas",
+    "formula": "\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta, \\qquad \\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta",
+    "summary": "두 각의 합에 대한 삼각함수 값을 각각의 값으로 계산하는 공식입니다. 빼기는 $\\beta$ 대신 $-\\beta$를 넣어 부호만 바뀝니다.",
+    "variables": [
+      {
+        "sym": "\\alpha,\\ \\beta",
+        "mean": "두 각"
+      }
+    ],
+    "example": "$\\\\sin 75^{\\\\circ} = \\\\sin(45^{\\\\circ}+30^{\\\\circ}) = \\\\frac{\\\\sqrt{2}}{2}\\\\cdot\\\\frac{\\\\sqrt{3}}{2} + \\\\frac{\\\\sqrt{2}}{2}\\\\cdot\\\\frac{1}{2} = \\\\frac{\\\\sqrt{6}+\\\\sqrt{2}}{4} \\\\approx 0.966$입니다.",
+    "whenToUse": "특수각이 아닌 각의 삼각함수 값을 구할 때, 삼각함수 식을 정리할 때 씁니다.",
+    "relatedIds": [
+      "hi-double-angle",
+      "mi-trig-identity"
+    ],
+    "keywords": [
+      "덧셈정리",
+      "addition formula",
+      "sin",
+      "cos"
+    ]
+  },
+  {
+    "id": "hi-double-angle",
+    "stage": "high",
+    "topic": "trigonometry",
+    "title": "배각공식",
+    "titleEn": "Double Angle Formulas",
+    "formula": "\\sin 2\\alpha = 2\\sin\\alpha\\cos\\alpha, \\qquad \\cos 2\\alpha = \\cos^{2}\\alpha - \\sin^{2}\\alpha = 1 - 2\\sin^{2}\\alpha",
+    "summary": "각을 두 배로 했을 때의 값을 한 각의 값으로 표현합니다. 코사인은 $\\sin^2+\\cos^2=1$을 써서 세 가지 모습으로 쓸 수 있습니다.",
+    "variables": [
+      {
+        "sym": "\\alpha",
+        "mean": "한 각"
+      }
+    ],
+    "example": "$\\\\sin\\\\alpha = \\\\frac{3}{5}$, $\\\\alpha$가 예각이면 $\\\\cos\\\\alpha = \\\\frac{4}{5}$이므로 $\\\\sin 2\\\\alpha = 2\\\\cdot\\\\frac{3}{5}\\\\cdot\\\\frac{4}{5} = \\\\frac{24}{25}$입니다.",
+    "whenToUse": "삼각함수 값을 배로 늘릴 때, 적분에서 차수를 낮출 때 씁니다.",
+    "relatedIds": [
+      "hi-addition-formula",
+      "hi-trig-graph"
+    ],
+    "keywords": [
+      "배각",
+      "double angle",
+      "2배각"
+    ]
+  },
+  {
+    "id": "hi-trig-graph",
+    "stage": "high",
+    "topic": "trigonometry",
+    "title": "삼각함수 그래프의 성질",
+    "titleEn": "Amplitude, Period and Phase",
+    "formula": "y = A\\sin(Bx + C) + D \\;\\Rightarrow\\; \\text{진폭 } |A|,\\ \\text{주기 } \\frac{2\\pi}{|B|}",
+    "summary": "사인·코사인 그래프는 일정한 주기로 반복됩니다. $A$는 진폭(최댓값과 최솟값의 절반), $B$는 주기를 줄이고, $D$는 그래프를 위아래로 옮깁니다.",
+    "variables": [
+      {
+        "sym": "A",
+        "mean": "진폭"
+      },
+      {
+        "sym": "B",
+        "mean": "주기를 결정하는 계수"
+      },
+      {
+        "sym": "D",
+        "mean": "평균값(수직 이동)"
+      }
+    ],
+    "example": "$y = 3\\\\sin\\\\left(2x\\\\right) + 1$은 진폭 $3$, 주기 $\\\\pi$, 최댓값 $4$, 최솟값 $-2$입니다.",
+    "whenToUse": "주기적인 현상(소리·진동·계절)을 함수로 나타내거나 그래프를 그릴 때 씁니다.",
+    "relatedIds": [
+      "hi-radian",
+      "un-fourier-series"
+    ],
+    "keywords": [
+      "삼각함수",
+      "주기",
+      "진폭",
+      "period",
+      "amplitude"
+    ]
+  },
+  {
+    "id": "hi-arithmetic",
+    "stage": "high",
+    "topic": "sequence",
+    "title": "등차수열의 일반항과 합",
+    "titleEn": "Arithmetic Sequence",
+    "formula": "a_n = a_1 + (n-1)d, \\qquad S_n = \\frac{n(a_1 + a_n)}{2}",
+    "summary": "이웃한 항의 차가 일정한 수열입니다. 일반항은 첫 항에 공차를 $(n-1)$번 더한 값이고, 합은 (첫 항 + 끝 항) × 항의 수 ÷ 2입니다.",
+    "variables": [
+      {
+        "sym": "a_1",
+        "mean": "첫째 항"
+      },
+      {
+        "sym": "d",
+        "mean": "공차"
+      },
+      {
+        "sym": "n",
+        "mean": "항의 번호"
+      }
+    ],
+    "example": "첫 항 $2$, 공차 $3$이면 $a_{10} = 2 + 9\\\\times 3 = 29$이고 $S_{10} = \\\\frac{10(2+29)}{2} = 155$입니다.",
+    "whenToUse": "일정하게 늘어나는 양(저금, 좌석 수)의 합을 구할 때 씁니다.",
+    "relatedIds": [
+      "hi-geometric",
+      "hi-sigma"
+    ],
+    "keywords": [
+      "등차수열",
+      "공차",
+      "일반항",
+      "arithmetic"
+    ]
+  },
+  {
+    "id": "hi-geometric",
+    "stage": "high",
+    "topic": "sequence",
+    "title": "등비수열의 일반항과 합",
+    "titleEn": "Geometric Sequence",
+    "formula": "a_n = a_1 r^{\\,n-1}, \\qquad S_n = \\frac{a_1(r^{n}-1)}{r-1}\\ (r \\ne 1)",
+    "summary": "이웃한 항의 비가 일정한 수열입니다. 일반항은 첫 항에 공비를 $(n-1)$번 곱한 값이고, 합은 공비가 1이 아닐 때 위 공식으로 구합니다.",
+    "variables": [
+      {
+        "sym": "a_1",
+        "mean": "첫째 항"
+      },
+      {
+        "sym": "r",
+        "mean": "공비"
+      },
+      {
+        "sym": "n",
+        "mean": "항의 수"
+      }
+    ],
+    "example": "첫 항 $3$, 공비 $2$이면 $a_6 = 3\\\\cdot 2^{5} = 96$이고 $S_6 = \\\\frac{3(2^{6}-1)}{2-1} = 189$입니다.",
+    "whenToUse": "매번 일정 비율로 늘거나 줄어드는 양(이자, 세포 분열)의 합을 구할 때 씁니다.",
+    "relatedIds": [
+      "hi-arithmetic",
+      "hi-sigma"
+    ],
+    "keywords": [
+      "등비수열",
+      "공비",
+      "geometric",
+      "일반항"
+    ]
+  },
+  {
+    "id": "hi-sigma",
+    "stage": "high",
+    "topic": "sequence",
+    "title": "시그마의 기본 공식",
+    "titleEn": "Summation Formulas",
+    "formula": "\\sum_{k=1}^{n} k = \\frac{n(n+1)}{2}, \\quad \\sum_{k=1}^{n} k^{2} = \\frac{n(n+1)(2n+1)}{6}, \\quad \\sum_{k=1}^{n} k^{3} = \\left(\\frac{n(n+1)}{2}\\right)^{2}",
+    "summary": "$1$부터 $n$까지의 합, 제곱의 합, 세제곱의 합을 바로 구하는 공식입니다. 시그마는 '더한다'는 뜻의 기호이고, 상수배와 합은 나누어 계산할 수 있습니다.",
+    "variables": [
+      {
+        "sym": "n",
+        "mean": "마지막 항의 번호"
+      },
+      {
+        "sym": "k",
+        "mean": "더하는 변수"
+      }
+    ],
+    "example": "$1+2+\\\\cdots+100 = \\\\frac{100\\\\cdot101}{2} = 5050$입니다. $1^{2}+\\\\cdots+10^{2} = \\\\frac{10\\\\cdot11\\\\cdot21}{6} = 385$입니다.",
+    "whenToUse": "수열의 합을 계산할 때, 식을 시그마로 정리해 값을 구할 때 씁니다.",
+    "relatedIds": [
+      "hi-arithmetic",
+      "hi-geometric",
+      "hi-definite-integral"
+    ],
+    "keywords": [
+      "시그마",
+      "sum",
+      "합",
+      "제곱합"
+    ]
+  },
+  {
+    "id": "hi-limit-sinx",
+    "stage": "high",
+    "topic": "calculus",
+    "title": "삼각함수의 기본 극한",
+    "titleEn": "Basic Trigonometric Limit",
+    "formula": "\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1",
+    "summary": "$x$가 0에 가까워질 때 $\\sin x$는 $x$와 거의 같아집니다(라디안일 때). 이 극한이 삼각함수 미분의 출발점입니다.",
+    "variables": [
+      {
+        "sym": "x",
+        "mean": "0에 가까워지는 각(라디안)"
+      }
+    ],
+    "example": "$\\\\lim_{x\\\\to0}\\\\frac{\\\\sin 3x}{x} = 3$입니다. $\\\\frac{\\\\sin 0.1}{0.1} \\\\approx 0.9983$으로 1에 가까워집니다.",
+    "whenToUse": "삼각함수의 극한·미분을 계산할 때 씁니다.",
+    "relatedIds": [
+      "hi-derivative-def",
+      "hi-diff-rules"
+    ],
+    "keywords": [
+      "극한",
+      "limit",
+      "sinx/x",
+      "삼각함수"
+    ]
+  },
+  {
+    "id": "hi-derivative-def",
+    "stage": "high",
+    "topic": "calculus",
+    "title": "미분계수의 정의",
+    "titleEn": "Definition of the Derivative",
+    "formula": "f'(x) = \\lim_{h \\to 0}\\frac{f(x+h) - f(x)}{h}",
+    "summary": "한 점에서의 순간변화율을 미분계수라 하고, 이 값이 그래프의 접선 기울기입니다. 평균변화율에서 간격을 0으로 보낸 극한입니다.",
+    "variables": [
+      {
+        "sym": "f'(x)",
+        "mean": "도함수(각 점의 미분계수)"
+      },
+      {
+        "sym": "h",
+        "mean": "x의 증가량"
+      }
+    ],
+    "example": "$f(x)=x^{2}$이면 $f'(x) = \\\\lim_{h\\\\to0}\\\\frac{(x+h)^{2}-x^{2}}{h} = \\\\lim_{h\\\\to0}(2x+h) = 2x$입니다.",
+    "whenToUse": "순간 속도·변화율을 구할 때, 미분 공식이 왜 성립하는지 확인할 때 씁니다.",
+    "relatedIds": [
+      "hi-diff-rules",
+      "hi-tangent-line"
+    ],
+    "keywords": [
+      "미분",
+      "도함수",
+      "derivative",
+      "극한"
+    ]
+  },
+  {
+    "id": "hi-diff-rules",
+    "stage": "high",
+    "topic": "calculus",
+    "title": "다항함수의 미분법",
+    "titleEn": "Derivative Rules",
+    "formula": "(x^{n})' = nx^{n-1}, \\quad (f+g)' = f'+g', \\quad (fg)' = f'g + fg', \\quad \\left(\\frac{f}{g}\\right)' = \\frac{f'g - fg'}{g^{2}}",
+    "summary": "거듭제곱은 지수를 앞으로 내리고 지수를 하나 줄입니다. 합은 각각 미분해 더하고, 곱과 나눗셈은 정해진 규칙을 따릅니다.",
+    "variables": [
+      {
+        "sym": "n",
+        "mean": "실수 지수"
+      },
+      {
+        "sym": "f,\\ g",
+        "mean": "미분 가능한 함수"
+      }
+    ],
+    "example": "$f(x)=3x^{4}-2x+7$이면 $f'(x)=12x^{3}-2$입니다. $x^{2}\\\\sin x$의 미분은 $2x\\\\sin x + x^{2}\\\\cos x$입니다.",
+    "whenToUse": "함수의 증가·감소, 접선, 최대·최소를 구할 때 씁니다.",
+    "relatedIds": [
+      "hi-chain-rule",
+      "hi-transcendental-deriv",
+      "hi-derivative-def"
+    ],
+    "keywords": [
+      "미분법",
+      "도함수",
+      "곱의 미분",
+      "몫의 미분"
+    ]
+  },
+  {
+    "id": "hi-transcendental-deriv",
+    "stage": "high",
+    "topic": "calculus",
+    "title": "초월함수의 미분",
+    "titleEn": "Derivatives of Transcendental Functions",
+    "formula": "(e^{x})' = e^{x}, \\quad (a^{x})' = a^{x}\\ln a, \\quad (\\ln x)' = \\frac{1}{x}, \\quad (\\sin x)' = \\cos x",
+    "summary": "지수함수 $e^{x}$는 미분해도 자기 자신입니다. 로그함수의 미분은 $\\frac{1}{x}$이고, 사인의 미분은 코사인입니다.",
+    "variables": [
+      {
+        "sym": "e",
+        "mean": "자연로그의 밑(약 2.718)"
+      },
+      {
+        "sym": "a",
+        "mean": "양수인 밑"
+      }
+    ],
+    "example": "$y = e^{2x}$는 합성함수이므로 $y' = 2e^{2x}$입니다. $y = \\\\ln(x^{2}+1)$이면 $y' = \\\\frac{2x}{x^{2}+1}$입니다.",
+    "whenToUse": "성장·감쇠 모형, 최적화 문제에서 지수·로그가 섞인 식을 미분할 때 씁니다.",
+    "relatedIds": [
+      "hi-diff-rules",
+      "hi-chain-rule",
+      "un-taylor"
+    ],
+    "keywords": [
+      "지수함수",
+      "로그함수",
+      "미분",
+      "e"
+    ]
+  },
+  {
+    "id": "hi-chain-rule",
+    "stage": "high",
+    "topic": "calculus",
+    "title": "합성함수의 미분(연쇄법칙)",
+    "titleEn": "Chain Rule",
+    "formula": "\\{f(g(x))\\}' = f'(g(x))\\,g'(x)",
+    "summary": "겉함수를 먼저 미분하고 속함수의 미분을 곱합니다. '겉미분 × 속미분'으로 기억하면 편합니다.",
+    "variables": [
+      {
+        "sym": "f",
+        "mean": "겉함수"
+      },
+      {
+        "sym": "g",
+        "mean": "속함수"
+      }
+    ],
+    "example": "$y = (3x+1)^{5}$이면 $y' = 5(3x+1)^{4}\\\\cdot 3 = 15(3x+1)^{4}$입니다.",
+    "whenToUse": "합성된 함수(제곱 안에 식이 있는 경우 등)를 미분할 때 씁니다.",
+    "relatedIds": [
+      "hi-diff-rules",
+      "hi-transcendental-deriv",
+      "un-multivariable-chain"
+    ],
+    "keywords": [
+      "연쇄법칙",
+      "합성함수",
+      "chain rule"
+    ]
+  },
+  {
+    "id": "hi-tangent-line",
+    "stage": "high",
+    "topic": "calculus",
+    "title": "접선의 방정식",
+    "titleEn": "Tangent Line",
+    "formula": "y - f(a) = f'(a)(x - a)",
+    "summary": "곡선 위의 한 점에서의 접선은 그 점을 지나고 기울기가 미분계수인 직선입니다. 미분계수가 접선의 기울기라는 점이 핵심입니다.",
+    "variables": [
+      {
+        "sym": "a",
+        "mean": "접점의 x좌표"
+      },
+      {
+        "sym": "f'(a)",
+        "mean": "그 점에서의 미분계수"
+      }
+    ],
+    "example": "$y = x^{2}$ 위의 점 $(2,4)$에서 접선은 기울기 $4$이므로 $y - 4 = 4(x-2)$, 즉 $y = 4x-4$입니다.",
+    "whenToUse": "접선의 기울기·방정식을 구할 때, 근삿값을 구할 때 씁니다.",
+    "relatedIds": [
+      "hi-derivative-def",
+      "hi-line-eq"
+    ],
+    "keywords": [
+      "접선",
+      "tangent",
+      "기울기",
+      "미분계수"
+    ]
+  },
+  {
+    "id": "hi-mvt",
+    "stage": "high",
+    "topic": "calculus",
+    "title": "평균값 정리",
+    "titleEn": "Mean Value Theorem",
+    "formula": "f'(c) = \\frac{f(b) - f(a)}{b - a}",
+    "summary": "$f$가 $[a,b]$에서 연속이고 $(a,b)$에서 미분 가능하면, 평균변화율과 같은 순간변화율을 갖는 점 $c$가 적어도 하나 존재합니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "구간의 끝"
+      },
+      {
+        "sym": "c",
+        "mean": "평균변화율과 같은 미분계수를 갖는 점"
+      }
+    ],
+    "example": "$f(x)=x^{2}$이 $[0,2]$에서 평균변화율은 $\\\\frac{4-0}{2} = 2$이고, $f'(c)=2c=2$인 $c=1$이 구간 안에 있습니다.",
+    "whenToUse": "함수의 성질을 증명할 때, 증가·감소를 판정할 때 씁니다.",
+    "relatedIds": [
+      "hi-monotonic",
+      "un-epsilon-delta"
+    ],
+    "keywords": [
+      "평균값 정리",
+      "MVT",
+      "미분",
+      "증명"
+    ]
+  },
+  {
+    "id": "hi-monotonic",
+    "stage": "high",
+    "topic": "calculus",
+    "title": "증가·감소와 극값",
+    "titleEn": "Monotonicity and Extrema",
+    "formula": "f'(x) > 0 \\Rightarrow \\nearrow, \\qquad f'(x) < 0 \\Rightarrow \\searrow, \\qquad f'(x)=0 \\text{에서 부호가 바뀌면 극값}",
+    "summary": "도함수의 부호로 함수가 늘어나는지 줄어드는지 알 수 있습니다. $f'(x)=0$이 되는 점에서 부호가 바뀌면 극대 또는 극소가 됩니다.",
+    "variables": [
+      {
+        "sym": "f'(x)",
+        "mean": "도함수"
+      },
+      {
+        "sym": "\\nearrow",
+        "mean": "증가"
+      }
+    ],
+    "example": "$f(x)=x^{3}-3x$에서 $f'(x)=3x^{2}-3=0$인 $x=\\\\pm1$입니다. $x=-1$에서 극대 $2$, $x=1$에서 극소 $-2$입니다.",
+    "whenToUse": "최댓값·최솟값 문제, 그래프 개형을 그릴 때 씁니다.",
+    "relatedIds": [
+      "hi-mvt",
+      "hi-diff-rules"
+    ],
+    "keywords": [
+      "증가",
+      "감소",
+      "극값",
+      "최대최소"
+    ]
+  },
+  {
+    "id": "hi-antiderivative",
+    "stage": "high",
+    "topic": "integral",
+    "title": "부정적분",
+    "titleEn": "Indefinite Integral",
+    "formula": "\\int x^{n}\\,dx = \\frac{x^{n+1}}{n+1} + C \\quad (n \\ne -1), \\qquad \\int \\frac{1}{x}\\,dx = \\ln|x| + C",
+    "summary": "미분해서 $f(x)$가 되는 함수를 모두 모은 것이 부정적분입니다. 상수를 미분하면 0이 되므로 적분상수 $C$를 붙입니다.",
+    "variables": [
+      {
+        "sym": "C",
+        "mean": "적분상수"
+      },
+      {
+        "sym": "n",
+        "mean": "지수"
+      }
+    ],
+    "example": "$\\\\int 3x^{2}\\\\,dx = x^{3}+C$입니다. $\\\\int \\\\left(4x+1\\\\right)dx = 2x^{2}+x+C$입니다.",
+    "whenToUse": "미분의 역과정이 필요할 때, 정적분을 계산하기 전 단계로 씁니다.",
+    "relatedIds": [
+      "hi-definite-integral",
+      "hi-diff-rules"
+    ],
+    "keywords": [
+      "부정적분",
+      "적분상수",
+      "antiderivative"
+    ]
+  },
+  {
+    "id": "hi-definite-integral",
+    "stage": "high",
+    "topic": "integral",
+    "title": "정적분과 미적분의 기본정리",
+    "titleEn": "Fundamental Theorem of Calculus",
+    "formula": "\\int_{a}^{b} f(x)\\,dx = F(b) - F(a) \\quad (F' = f)",
+    "summary": "구간에서의 정적분은 원시함수의 끝값에서 처음값을 뺀 것입니다. 미분과 적분이 서로 역과정임을 보여 주는 정리입니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "적분 구간"
+      },
+      {
+        "sym": "F",
+        "mean": "f의 원시함수"
+      }
+    ],
+    "example": "$\\\\int_{0}^{2} 3x^{2}\\\\,dx = \\\\left[x^{3}\\\\right]_{0}^{2} = 8 - 0 = 8$입니다.",
+    "whenToUse": "넓이·부피·변화량의 총합을 구할 때 씁니다.",
+    "relatedIds": [
+      "hi-antiderivative",
+      "hi-area-between",
+      "hi-sigma"
+    ],
+    "keywords": [
+      "정적분",
+      "미적분의 기본정리",
+      "FTC",
+      "넓이"
+    ]
+  },
+  {
+    "id": "hi-substitution",
+    "stage": "high",
+    "topic": "integral",
+    "title": "치환적분",
+    "titleEn": "Integration by Substitution",
+    "formula": "\\int f(g(x))\\,g'(x)\\,dx = \\int f(u)\\,du \\quad (u = g(x))",
+    "summary": "합성함수의 미분을 거꾸로 한 것입니다. 속함수를 $u$로 놓고 $du = g'(x)dx$로 바꾸면 적분이 간단해집니다.",
+    "variables": [
+      {
+        "sym": "u = g(x)",
+        "mean": "치환하는 변수"
+      },
+      {
+        "sym": "du",
+        "mean": "미분 $g'(x)dx$"
+      }
+    ],
+    "example": "$\\\\int 2x\\\\cos(x^{2})\\\\,dx$에서 $u=x^{2}$이면 $du=2x\\\\,dx$이므로 $\\\\sin(x^{2})+C$입니다.",
+    "whenToUse": "합성된 함수를 적분할 때 가장 먼저 시도하는 방법입니다.",
+    "relatedIds": [
+      "hi-partial-integration",
+      "hi-chain-rule"
+    ],
+    "keywords": [
+      "치환적분",
+      "substitution",
+      "u치환"
+    ]
+  },
+  {
+    "id": "hi-partial-integration",
+    "stage": "high",
+    "topic": "integral",
+    "title": "부분적분",
+    "titleEn": "Integration by Parts",
+    "formula": "\\int f(x)g'(x)\\,dx = f(x)g(x) - \\int f'(x)g(x)\\,dx",
+    "summary": "곱의 미분법을 적분 형태로 바꾼 것입니다. 다항식 × 지수·삼각·로그처럼 종류가 다른 함수의 곱을 적분할 때 씁니다.",
+    "variables": [
+      {
+        "sym": "f",
+        "mean": "미분해서 간단해지는 함수"
+      },
+      {
+        "sym": "g'",
+        "mean": "적분하기 쉬운 함수"
+      }
+    ],
+    "example": "$\\\\int x e^{x}\\\\,dx = xe^{x} - \\\\int e^{x}\\\\,dx = xe^{x} - e^{x} + C$입니다.",
+    "whenToUse": "로그·역삼각함수가 섞인 적분, 곱으로 된 함수의 적분에 씁니다.",
+    "relatedIds": [
+      "hi-substitution",
+      "hi-antiderivative"
+    ],
+    "keywords": [
+      "부분적분",
+      "integration by parts",
+      "곱의 적분"
+    ]
+  },
+  {
+    "id": "hi-area-between",
+    "stage": "high",
+    "topic": "integral",
+    "title": "두 곡선 사이의 넓이",
+    "titleEn": "Area Between Curves",
+    "formula": "S = \\int_{a}^{b} \\{f(x) - g(x)\\}\\,dx \\quad (f \\ge g)",
+    "summary": "위쪽 곡선에서 아래쪽 곡선을 뺀 값을 구간 전체에 걸쳐 더하면 두 곡선 사이의 넓이가 됩니다. 두 곡선이 만나는 점이 적분 구간의 끝입니다.",
+    "variables": [
+      {
+        "sym": "f(x)",
+        "mean": "위쪽 곡선"
+      },
+      {
+        "sym": "g(x)",
+        "mean": "아래쪽 곡선"
+      },
+      {
+        "sym": "a,\\ b",
+        "mean": "교점의 x좌표"
+      }
+    ],
+    "example": "$y=x$와 $y=x^{2}$은 $x=0,1$에서 만나고, 그 사이 넓이는 $\\\\int_{0}^{1}(x-x^{2})dx = \\\\frac{1}{2}-\\\\frac{1}{3} = \\\\frac{1}{6}$입니다.",
+    "whenToUse": "도형의 넓이를 적분으로 구할 때, 두 함수의 차이를 누적할 때 씁니다.",
+    "relatedIds": [
+      "hi-definite-integral",
+      "hi-volume-revolution"
+    ],
+    "keywords": [
+      "넓이",
+      "곡선",
+      "area",
+      "적분"
+    ]
+  },
+  {
+    "id": "hi-volume-revolution",
+    "stage": "high",
+    "topic": "integral",
+    "title": "회전체의 부피",
+    "titleEn": "Volume of a Solid of Revolution",
+    "formula": "V = \\pi \\int_{a}^{b} \\{f(x)\\}^{2}\\,dx",
+    "summary": "곡선을 $x$축 둘레로 회전시켜 만든 입체의 부피입니다. 단면이 반지름 $f(x)$인 원이므로 단면적 $\\pi f(x)^{2}$을 쌓아 올립니다.",
+    "variables": [
+      {
+        "sym": "f(x)",
+        "mean": "회전시키는 곡선"
+      },
+      {
+        "sym": "a,\\ b",
+        "mean": "구간"
+      }
+    ],
+    "example": "$y=\\\\sqrt{x}$를 $0 \\\\le x \\\\le 4$에서 회전시키면 $V = \\\\pi\\\\int_{0}^{4} x\\\\,dx = \\\\pi\\\\cdot 8 = 8\\\\pi \\\\approx 25.1$입니다.",
+    "whenToUse": "그릇·병·구처럼 회전체의 부피를 구할 때 씁니다.",
+    "relatedIds": [
+      "hi-area-between",
+      "el-cone-sphere"
+    ],
+    "keywords": [
+      "회전체",
+      "부피",
+      "volume",
+      "적분"
+    ]
+  },
+  {
+    "id": "hi-permutation",
+    "stage": "high",
+    "topic": "combinatorics",
+    "title": "순열",
+    "titleEn": "Permutation",
+    "formula": "{}_nP_r = \\frac{n!}{(n-r)!} = n(n-1)\\cdots(n-r+1)",
+    "summary": "서로 다른 $n$개에서 $r$개를 골라 순서대로 나열하는 경우의 수입니다. 자리를 하나씩 채워 간다고 생각하면 곱으로 계산됩니다.",
+    "variables": [
+      {
+        "sym": "n",
+        "mean": "전체 개수"
+      },
+      {
+        "sym": "r",
+        "mean": "뽑아 나열할 개수"
+      },
+      {
+        "sym": "!",
+        "mean": "계승(1부터 그 수까지의 곱)"
+      }
+    ],
+    "example": "5명 중 회장·부회장을 뽑는 경우는 ${}_5P_2 = 5 \\\\times 4 = 20$가지입니다.",
+    "whenToUse": "순서가 중요한 배열(자리 배치, 비밀번호)의 경우의 수를 셀 때 씁니다.",
+    "relatedIds": [
+      "hi-combination",
+      "mi-counting"
+    ],
+    "keywords": [
+      "순열",
+      "permutation",
+      "nPr",
+      "계승"
+    ]
+  },
+  {
+    "id": "hi-combination",
+    "stage": "high",
+    "topic": "combinatorics",
+    "title": "조합",
+    "titleEn": "Combination",
+    "formula": "\\binom{n}{r} = {}_nC_r = \\frac{n!}{r!(n-r)!}",
+    "summary": "서로 다른 $n$개에서 순서를 생각하지 않고 $r$개를 고르는 경우의 수입니다. 순열을 $r!$로 나누어 순서를 지운 값입니다.",
+    "variables": [
+      {
+        "sym": "n",
+        "mean": "전체 개수"
+      },
+      {
+        "sym": "r",
+        "mean": "고를 개수"
+      }
+    ],
+    "example": "5명 중 2명을 뽑는 경우는 $\\\\binom{5}{2} = \\\\frac{5\\\\cdot4}{2\\\\cdot1} = 10$가지입니다. $\\\\binom{n}{r} = \\\\binom{n}{n-r}$도 성립합니다.",
+    "whenToUse": "팀 구성, 악수 횟수, 도형의 대각선 개수처럼 순서가 상관없는 선택을 셀 때 씁니다.",
+    "relatedIds": [
+      "hi-permutation",
+      "hi-binomial",
+      "mi-counting"
+    ],
+    "keywords": [
+      "조합",
+      "combination",
+      "nCr",
+      "이항계수"
+    ]
+  },
+  {
+    "id": "hi-binomial",
+    "stage": "high",
+    "topic": "combinatorics",
+    "title": "이항정리",
+    "titleEn": "Binomial Theorem",
+    "formula": "(a+b)^{n} = \\sum_{k=0}^{n} \\binom{n}{k} a^{n-k}b^{k}",
+    "summary": "이항식의 거듭제곱을 전개한 식입니다. 계수는 이항계수 $\\binom{n}{k}$이고, 파스칼의 삼각형과 같은 값입니다.",
+    "variables": [
+      {
+        "sym": "n",
+        "mean": "거듭제곱의 차수"
+      },
+      {
+        "sym": "\\binom{n}{k}",
+        "mean": "이항계수"
+      }
+    ],
+    "example": "$(x+2)^{3} = x^{3} + 3x^{2}\\\\cdot2 + 3x\\\\cdot4 + 8 = x^{3}+6x^{2}+12x+8$입니다.",
+    "whenToUse": "전개식의 특정 항의 계수를 구할 때, 근사 계산의 기초로 씁니다.",
+    "relatedIds": [
+      "hi-combination",
+      "hi-cube-formula"
+    ],
+    "keywords": [
+      "이항정리",
+      "이항계수",
+      "binomial",
+      "파스칼"
+    ]
+  },
+  {
+    "id": "hi-conditional-prob",
+    "stage": "high",
+    "topic": "probability",
+    "title": "조건부확률",
+    "titleEn": "Conditional Probability",
+    "formula": "P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} \\quad (P(B) > 0)",
+    "summary": "B가 일어났다는 조건 아래에서 A가 일어날 확률입니다. 전체 표본공간을 B로 좁혀 다시 확률을 계산하는 것과 같습니다.",
+    "variables": [
+      {
+        "sym": "P(A\\mid B)",
+        "mean": "B가 일어났을 때 A의 확률"
+      },
+      {
+        "sym": "P(A\\cap B)",
+        "mean": "A와 B가 함께 일어날 확률"
+      }
+    ],
+    "example": "주사위를 던져 나온 수가 짝수(사건 B)일 때 6(사건 A)일 확률은 $\\\\frac{1/6}{1/2} = \\\\frac{1}{3}$입니다.",
+    "whenToUse": "정보가 추가된 뒤 확률을 다시 계산할 때, 베이즈 정리의 기초로 씁니다.",
+    "relatedIds": [
+      "hi-independence",
+      "un-bayes",
+      "mi-probability"
+    ],
+    "keywords": [
+      "조건부확률",
+      "conditional probability",
+      "확률"
+    ]
+  },
+  {
+    "id": "hi-independence",
+    "stage": "high",
+    "topic": "probability",
+    "title": "독립사건",
+    "titleEn": "Independent Events",
+    "formula": "P(A \\cap B) = P(A)P(B) \\iff A, B \\text{는 독립}",
+    "summary": "한 사건이 일어나도 다른 사건의 확률이 변하지 않으면 두 사건은 독립입니다. 독립일 때 곱셈으로 함께 일어날 확률을 구합니다.",
+    "variables": [
+      {
+        "sym": "A,\\ B",
+        "mean": "두 사건"
+      }
+    ],
+    "example": "주사위와 동전을 동시에 던질 때 6이 나오고 앞면이 나올 확률은 $\\\\frac{1}{6}\\\\cdot\\\\frac{1}{2} = \\\\frac{1}{12}$입니다.",
+    "whenToUse": "독립 시행의 확률, 반복 시행을 계산할 때 씁니다.",
+    "relatedIds": [
+      "hi-conditional-prob",
+      "mi-counting"
+    ],
+    "keywords": [
+      "독립",
+      "independent",
+      "확률",
+      "곱"
+    ]
+  },
+  {
+    "id": "hi-normal-dist",
+    "stage": "high",
+    "topic": "probability",
+    "title": "정규분포의 표준화",
+    "titleEn": "Standardizing a Normal Distribution",
+    "formula": "Z = \\frac{X - \\mu}{\\sigma} \\sim N(0,1)",
+    "summary": "정규분포를 따르는 값 $X$에서 평균을 빼고 표준편차로 나누면 표준정규분포를 따르는 $Z$가 됩니다. 그래야 표준정규분포표로 확률을 구할 수 있습니다.",
+    "variables": [
+      {
+        "sym": "\\mu",
+        "mean": "평균"
+      },
+      {
+        "sym": "\\sigma",
+        "mean": "표준편차"
+      },
+      {
+        "sym": "Z",
+        "mean": "표준화된 값"
+      }
+    ],
+    "example": "$\\\\mu=70$, $\\\\sigma=10$인 시험에서 85점의 표준화 값은 $Z = \\\\frac{85-70}{10} = 1.5$입니다.",
+    "whenToUse": "시험이나 측정값이 평균에서 얼마나 떨어져 있는지 확률로 바꿀 때 씁니다.",
+    "relatedIds": [
+      "un-clt",
+      "un-variance"
+    ],
+    "keywords": [
+      "정규분포",
+      "표준화",
+      "Z점수",
+      "normal distribution"
+    ]
+  },
+  {
+    "id": "hi-dot-product",
+    "stage": "high",
+    "topic": "vector",
+    "title": "벡터의 내적",
+    "titleEn": "Dot Product",
+    "formula": "\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\theta = a_1b_1 + a_2b_2",
+    "summary": "두 벡터의 내적은 크기와 사잇각의 코사인을 곱한 값이고, 성분끼리 곱해 더한 값과 같습니다. 내적이 0이면 두 벡터는 수직입니다.",
+    "variables": [
+      {
+        "sym": "\\theta",
+        "mean": "두 벡터의 사잇각"
+      },
+      {
+        "sym": "a_1,\\ a_2",
+        "mean": "벡터의 성분"
+      }
+    ],
+    "example": "$\\\\vec{a}=(3,4)$, $\\\\vec{b}=(1,2)$이면 $\\\\vec{a}\\\\cdot\\\\vec{b} = 3+8 = 11$이고 $|\\\\vec{a}|=5$, $|\\\\vec{b}|=\\\\sqrt{5}$입니다.",
+    "whenToUse": "두 방향이 이루는 각, 일의 양, 수직 판정에 씁니다.",
+    "relatedIds": [
+      "hi-conic",
+      "un-projection"
+    ],
+    "keywords": [
+      "내적",
+      "dot product",
+      "벡터",
+      "수직"
+    ]
+  },
+  {
+    "id": "hi-conic",
+    "stage": "high",
+    "topic": "vector",
+    "title": "이차곡선: 포물선과 타원",
+    "titleEn": "Parabola and Ellipse",
+    "formula": "y^{2} = 4px, \\qquad \\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1",
+    "summary": "포물선은 한 점(초점)과 한 직선(준선)까지의 거리가 같은 점들의 자취입니다. 타원은 두 초점까지의 거리의 합이 일정한 점들의 자취입니다.",
+    "variables": [
+      {
+        "sym": "p",
+        "mean": "초점까지의 거리 매개변수"
+      },
+      {
+        "sym": "a,\\ b",
+        "mean": "타원의 장반경·단반경"
+      }
+    ],
+    "example": "$y^{2}=8x$는 $4p=8$이므로 $p=2$, 초점이 $(2,0)$인 포물선입니다. $\\\\frac{x^{2}}{25}+\\\\frac{y^{2}}{9}=1$은 초점이 $(\\\\pm4,0)$인 타원입니다.",
+    "whenToUse": "행성 궤도, 위성 안테나, 반사경의 형태를 식으로 다룰 때 씁니다.",
+    "relatedIds": [
+      "hi-hyperbola",
+      "hi-circle-eq"
+    ],
+    "keywords": [
+      "포물선",
+      "타원",
+      "이차곡선",
+      "conic",
+      "parabola",
+      "ellipse"
+    ]
+  },
+  {
+    "id": "hi-hyperbola",
+    "stage": "high",
+    "topic": "vector",
+    "title": "쌍곡선",
+    "titleEn": "Hyperbola",
+    "formula": "\\frac{x^{2}}{a^{2}} - \\frac{y^{2}}{b^{2}} = 1",
+    "summary": "두 초점까지의 거리의 차가 일정한 점들의 자취입니다. 점근선 $y = \\pm\\frac{b}{a}x$를 가지며 두 갈래로 나뉩니다.",
+    "variables": [
+      {
+        "sym": "a,\\ b",
+        "mean": "쌍곡선의 매개변수"
+      },
+      {
+        "sym": "\\frac{b}{a}",
+        "mean": "점근선의 기울기"
+      }
+    ],
+    "example": "$\\\\frac{x^{2}}{9}-\\\\frac{y^{2}}{16}=1$은 $a=3$, $b=4$이므로 초점이 $(\\\\pm5,0)$이고 점근선은 $y = \\\\pm\\\\frac{4}{3}x$입니다.",
+    "whenToUse": "쌍곡선 항법, 충격파·궤도 문제를 다룰 때 씁니다.",
+    "relatedIds": [
+      "hi-conic",
+      "hi-dot-product"
+    ],
+    "keywords": [
+      "쌍곡선",
+      "hyperbola",
+      "점근선",
+      "이차곡선"
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+# robots.txt — Sigma Desk
+User-agent: *
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://jjoljjol.github.io/sigma-desk/sitemap.xml
