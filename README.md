@@ -53,6 +53,7 @@ tools/build_data.py      데이터 병합 → data/formulas.json + assets/data.j
 tools/validate_data.py   데이터 검증
 tests/unit_test.py       데이터·자산 단위 테스트 (unittest)
 tests/e2e.py             Playwright E2E 테스트
+tests/render_check.py    수식 전수 렌더 검사
 sw.js                    서비스 워커
 ```
 
@@ -96,6 +97,7 @@ python3 tests/unit_test.py
 # E2E (로컬 서버를 띄운 뒤)
 python3 -m http.server 8765 &
 python3 tests/e2e.py            # BASE_URL 환경변수로 주소 변경 가능
+python3 tests/render_check.py   # 150개 항목의 모든 수식(801개 표현) 전수 렌더 검사
 ```
 
 E2E는 1280×800·390×844 두 뷰포트에서 KaTeX 실제 DOM 렌더링, `.katex-error` 0건,
