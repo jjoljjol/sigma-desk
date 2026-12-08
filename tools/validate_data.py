@@ -19,6 +19,9 @@ STAGES = ["elementary", "middle", "high", "university"]
 REQUIRED_TEXT = ["id", "stage", "topic", "title", "titleEn", "formula",
                  "summary", "example", "whenToUse"]
 
+# 백슬래시 2개 이상 + 명령 이름(글자 2개 이상)·기호 = 이중 이스케이프된 LaTeX
+DOUBLE_ESCAPE = re.compile(r"\\{2,}(?=[A-Za-z]{2}|[,;:!%$&{}_^#])")
+
 
 def load(path):
     with open(path, encoding="utf-8") as fh:
@@ -80,6 +83,20 @@ def check(payload):
                 break
         if depth != 0:
             errors.append("%s: unbalanced braces in formula" % iid)
+
+        # 이중 이스케이프된 LaTeX(예: \\frac) — KaTeX가 명령으로 읽지 못해
+        # 화면에 "frac", "mathrm" 같은 글자가 그대로 찍힌다.
+        for field in ("formula", "summary", "example", "whenToUse", "title"):
+            text = it.get(field, "")
+            if DOUBLE_ESCAPE.search(text):
+                errors.append("%s: double-escaped LaTeX in %s (%r)" %
+                              (iid, field, DOUBLE_ESCAPE.search(text).group(0)))
+        for var in it.get("variables") or []:
+            for key in ("sym", "mean"):
+                value = var.get(key, "")
+                if DOUBLE_ESCAPE.search(value):
+                    errors.append("%s: double-escaped LaTeX in variable %s (%r)" %
+                                  (iid, key, DOUBLE_ESCAPE.search(value).group(0)))
 
     # 제어문자(이스케이프 사고) 점검
     def walk(value, path):

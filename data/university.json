@@ -119,7 +119,7 @@
         "mean": "항의 번호"
       }
     ],
-    "example": "$e^{0.1} \\\\approx 1 + 0.1 + 0.005 + 0.000167 \\\\approx 1.10517$로 계산기 값과 거의 같습니다.",
+    "example": "$e^{0.1} \\approx 1 + 0.1 + 0.005 + 0.000167 \\approx 1.10517$로 계산기 값과 거의 같습니다.",
     "whenToUse": "수치 근사, 미분방정식의 급수해, 극한 계산에 씁니다.",
     "relatedIds": [
       "un-taylor",
@@ -273,7 +273,7 @@
         "mean": "면적 요소 $dx\\,dy$"
       }
     ],
-    "example": "$\\int_0^1\\int_0^2 (x+y)\\,dy\\,dx = \\int_0^1 (2x+2)\\\\,dx = 1 + 2 = 3$입니다.",
+    "example": "$\\int_0^1\\int_0^2 (x+y)\\,dy\\,dx = \\int_0^1 (2x+2)\\,dx = 1 + 2 = 3$입니다.",
     "whenToUse": "넓이·부피·질량·평균을 다변수로 계산할 때 씁니다.",
     "relatedIds": [
       "un-polar",
@@ -308,7 +308,7 @@
         "mean": "극좌표의 면적 요소"
       }
     ],
-    "example": "단위원 위에서 $\\iint 1\\\\,dA = \\int_0^{2\\pi}\\int_0^1 r\\\\,dr\\\\,d\\theta = 2\\pi\\cdot\\frac{1}{2} = \\pi$로 넓이와 같습니다.",
+    "example": "단위원 위에서 $\\iint 1\\,dA = \\int_0^{2\\pi}\\int_0^1 r\\,dr\\,d\\theta = 2\\pi\\cdot\\frac{1}{2} = \\pi$로 넓이와 같습니다.",
     "whenToUse": "원·부채꼴 영역의 적분, 가우스 적분 $\\int e^{-x^{2}}dx$를 계산할 때 씁니다.",
     "relatedIds": [
       "un-double-integral",
@@ -343,7 +343,7 @@
         "mean": "벡터장의 성분"
       }
     ],
-    "example": "$P=-y$, $Q=x$이면 $\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y} = 2$이므로 원 둘레의 선적분은 $2 \\\\times$ 넓이가 됩니다.",
+    "example": "$P=-y$, $Q=x$이면 $\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y} = 2$이므로 원 둘레의 선적분은 $2 \\times$ 넓이가 됩니다.",
     "whenToUse": "선적분을 면적분으로 바꿔 계산을 줄일 때, 순환( circulation)을 구할 때 씁니다.",
     "relatedIds": [
       "un-stokes",
@@ -538,7 +538,7 @@
         "mean": "단위행렬"
       }
     ],
-    "example": "$A = \\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$이면 $\\det(A-\\\\lambda I) = (2-\\\\lambda)^{2}-1 = 0$에서 $\\lambda = 1, 3$입니다.",
+    "example": "$A = \\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$이면 $\\det(A-\\lambda I) = (2-\\lambda)^{2}-1 = 0$에서 $\\lambda = 1, 3$입니다.",
     "whenToUse": "진동 모드, 주성분 분석, 안정성 분석, 행렬의 거듭제곱을 계산할 때 씁니다.",
     "relatedIds": [
       "un-diagonalization",
@@ -569,7 +569,7 @@
         "mean": "고윳값의 대각행렬"
       }
     ],
-    "example": "$A = \\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$는 $\\\\lambda=3$의 고유벡터 $(1,1)$, $\\\\lambda=1$의 고유벡터 $(1,-1)$로 대각화됩니다.",
+    "example": "$A = \\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$는 $\\lambda=3$의 고유벡터 $(1,1)$, $\\lambda=1$의 고유벡터 $(1,-1)$로 대각화됩니다.",
     "whenToUse": "마르코프 연쇄의 장기 상태, 선형 점화식, 행렬 거듭제곱을 구할 때 씁니다.",
     "relatedIds": [
       "un-eigen",
@@ -600,7 +600,7 @@
         "mean": "정사영할 벡터"
       }
     ],
-    "example": "$\\vec{v}=(3,4)$를 $\\vec{u}=(1,0)$에 정사영하면 $(3,0)$입니다. $\\\\vec{u}=(1,1)$이면 $\\frac{7}{2}(1,1) = (3.5,3.5)$입니다.",
+    "example": "$\\vec{v}=(3,4)$를 $\\vec{u}=(1,0)$에 정사영하면 $(3,0)$입니다. $\\vec{u}=(1,1)$이면 $\\frac{7}{2}(1,1) = (3.5,3.5)$입니다.",
     "whenToUse": "최소제곱법, 직교 분해, 컴퓨터 그래픽의 그림자 계산에 씁니다.",
     "relatedIds": [
       "hi-dot-product",
@@ -636,7 +636,7 @@
         "mean": "우특이벡터 행렬의 전치"
       }
     ],
-    "example": "$2\\\\times3$ 행렬도 $U$($2\\\\times2$), $\\\\Sigma$($2\\\\times3$), $V^{T}$($3\\\\times3$)로 분해되어, 큰 특이값 몇 개만 남기면 압축됩니다.",
+    "example": "$2\\times3$ 행렬도 $U$($2\\times2$), $\\Sigma$($2\\times3$), $V^{T}$($3\\times3$)로 분해되어, 큰 특이값 몇 개만 남기면 압축됩니다.",
     "whenToUse": "이미지 압축, 추천 시스템, 주성분 분석(PCA)에 씁니다.",
     "relatedIds": [
       "un-eigen",
@@ -668,7 +668,7 @@
         "mean": "영공간(해가 0이 되는 벡터들)"
       }
     ],
-    "example": "$3\\\\times5$ 행렬의 계수가 3이면 영공간의 차원은 $5-3=2$입니다. 해가 무수히 많은 연립방정식의 자유변수 개수와 같습니다.",
+    "example": "$3\\times5$ 행렬의 계수가 3이면 영공간의 차원은 $5-3=2$입니다. 해가 무수히 많은 연립방정식의 자유변수 개수와 같습니다.",
     "whenToUse": "연립방정식 해의 자유도, 선형변환의 정보 손실을 판단할 때 씁니다.",
     "relatedIds": [
       "un-matrix-mul",
@@ -731,7 +731,7 @@
         "mean": "특성방정식의 근"
       }
     ],
-    "example": "$y'' - 3y' + 2y = 0$은 $r^{2}-3r+2=0$에서 $r=1,2$이므로 $y = C_1e^{x} + C_2e^{2x}$입니다. 판별식이 음수면 $e^{\\\\alpha x}(C_1\\\\cos\\\\beta x + C_2\\\\sin\\\\beta x)$ 꼴입니다.",
+    "example": "$y'' - 3y' + 2y = 0$은 $r^{2}-3r+2=0$에서 $r=1,2$이므로 $y = C_1e^{x} + C_2e^{2x}$입니다. 판별식이 음수면 $e^{\\alpha x}(C_1\\cos\\beta x + C_2\\sin\\beta x)$ 꼴입니다.",
     "whenToUse": "진동·회로·용수철 운동을 모델링할 때 씁니다.",
     "relatedIds": [
       "un-first-order-ode",
@@ -832,7 +832,7 @@
         "mean": "조화 차수"
       }
     ],
-    "example": "구형파는 홀수 배 사인만 남아 $\\\\frac{4}{\\\\pi}(\\\\sin x + \\\\frac{\\\\sin 3x}{3} + \\\\frac{\\\\sin 5x}{5} + \\\\cdots)$로 나타납니다.",
+    "example": "구형파는 홀수 배 사인만 남아 $\\frac{4}{\\pi}(\\sin x + \\frac{\\sin 3x}{3} + \\frac{\\sin 5x}{5} + \\cdots)$로 나타납니다.",
     "whenToUse": "신호의 주파수 성분 분석, 열전도·진동 문제의 해에 씁니다.",
     "relatedIds": [
       "un-fourier-transform",
@@ -864,7 +864,7 @@
         "mean": "주파수"
       }
     ],
-    "example": "가우스 함수 $e^{-\\\\pi x^{2}}$의 푸리에 변환은 자기 자신 $e^{-\\\\pi\\\\xi^{2}}$입니다. 사각 펄스는 $\\\\operatorname{sinc}$ 함수가 됩니다.",
+    "example": "가우스 함수 $e^{-\\pi x^{2}}$의 푸리에 변환은 자기 자신 $e^{-\\pi\\xi^{2}}$입니다. 사각 펄스는 $\\operatorname{sinc}$ 함수가 됩니다.",
     "whenToUse": "음성·이미지 신호 처리, 양자역학, 편미분방정식 풀이에 씁니다.",
     "relatedIds": [
       "un-fourier-series",
@@ -895,7 +895,7 @@
         "mean": "이산 확률변수의 값"
       }
     ],
-    "example": "주사위 한 번의 기댓값은 $\\\\sum_{k=1}^{6} k\\\\cdot\\\\frac{1}{6} = 3.5$입니다.",
+    "example": "주사위 한 번의 기댓값은 $\\sum_{k=1}^{6} k\\cdot\\frac{1}{6} = 3.5$입니다.",
     "whenToUse": "도박·보험·투자의 평균적 결과, 알고리즘의 평균 비용을 계산할 때 씁니다.",
     "relatedIds": [
       "un-variance",
@@ -926,7 +926,7 @@
         "mean": "제곱의 기댓값"
       }
     ],
-    "example": "주사위의 $E[X] = 3.5$, $E[X^{2}] = \\\\frac{91}{6} \\\\approx 15.17$이므로 $\\\\operatorname{Var}(X) = 15.17 - 12.25 \\\\approx 2.92$입니다.",
+    "example": "주사위의 $E[X] = 3.5$, $E[X^{2}] = \\frac{91}{6} \\approx 15.17$이므로 $\\operatorname{Var}(X) = 15.17 - 12.25 \\approx 2.92$입니다.",
     "whenToUse": "위험도, 측정의 정밀도, 포트폴리오 분산을 계산할 때 씁니다.",
     "relatedIds": [
       "un-expectation",
@@ -958,7 +958,7 @@
         "mean": "상관계수"
       }
     ],
-    "example": "키와 몸무게는 양의 상관을 보이므로 $\\\\rho > 0$입니다. $\\\\rho = 1$이면 완전한 양의 선형관계입니다.",
+    "example": "키와 몸무게는 양의 상관을 보이므로 $\\rho > 0$입니다. $\\rho = 1$이면 완전한 양의 선형관계입니다.",
     "whenToUse": "두 변수의 관계 파악, 회귀분석, 위험 분산(포트폴리오)에 씁니다.",
     "relatedIds": [
       "un-variance",
@@ -994,7 +994,7 @@
         "mean": "사후확률"
       }
     ],
-    "example": "질병 유병률 1%, 검사 정확도 99%일 때 양성 판정을 받은 사람이 실제 환자일 확률은 $\\\\frac{0.99\\\\times0.01}{0.99\\\\times0.01 + 0.01\\\\times0.99} = 0.5$로 50%입니다.",
+    "example": "질병 유병률 1%, 검사 정확도 99%일 때 양성 판정을 받은 사람이 실제 환자일 확률은 $\\frac{0.99\\times0.01}{0.99\\times0.01 + 0.01\\times0.99} = 0.5$로 50%입니다.",
     "whenToUse": "의학 검사 해석, 스팸 필터, 기계학습의 사후확률 갱신에 씁니다.",
     "relatedIds": [
       "hi-conditional-prob",
@@ -1033,7 +1033,7 @@
         "mean": "표본 크기"
       }
     ],
-    "example": "주사위를 100번 던진 평균은 모평균 3.5, 표준오차 $\\\\frac{1.71}{10} \\\\approx 0.17$인 정규분포를 따릅니다.",
+    "example": "주사위를 100번 던진 평균은 모평균 3.5, 표준오차 $\\frac{1.71}{10} \\approx 0.17$인 정규분포를 따릅니다.",
     "whenToUse": "표본조사, 신뢰구간, 가설검정의 근거로 씁니다.",
     "relatedIds": [
       "hi-normal-dist",
@@ -1064,7 +1064,7 @@
         "mean": "특성방정식의 근"
       }
     ],
-    "example": "피보나치 $a_n = a_{n-1}+a_{n-2}$는 $x^{2}=x+1$에서 $x = \\\\frac{1\\\\pm\\\\sqrt{5}}{2}$이고, $a_n = \\\\frac{\\\\varphi^{n}-\\\\psi^{n}}{\\\\sqrt{5}}$입니다.",
+    "example": "피보나치 $a_n = a_{n-1}+a_{n-2}$는 $x^{2}=x+1$에서 $x = \\frac{1\\pm\\sqrt{5}}{2}$이고, $a_n = \\frac{\\varphi^{n}-\\psi^{n}}{\\sqrt{5}}$입니다.",
     "whenToUse": "알고리즘의 시간 복잡도, 인구 모형, 이자 계산을 다룰 때 씁니다.",
     "relatedIds": [
       "un-diagonalization",
@@ -1095,7 +1095,7 @@
         "mean": "나머지를 취하는 연산"
       }
     ],
-    "example": "$17 \\\\bmod 5 = 2$, $8 \\\\bmod 5 = 3$이고 $(17+8) \\\\bmod 5 = 25 \\\\bmod 5 = 0$으로 $2+3=5 \\\\equiv 0$과 같습니다.",
+    "example": "$17 \\bmod 5 = 2$, $8 \\bmod 5 = 3$이고 $(17+8) \\bmod 5 = 25 \\bmod 5 = 0$으로 $2+3=5 \\equiv 0$과 같습니다.",
     "whenToUse": "암호(RSA), 해시, 순환하는 요일·시계 계산에 씁니다.",
     "relatedIds": [
       "un-fermat",
@@ -1126,7 +1126,7 @@
         "mean": "p와 서로소인 정수"
       }
     ],
-    "example": "$2^{10} \\\\bmod 11$은 페르마 정리로 $1$입니다(11은 소수). $3^{100} \\\\bmod 7$은 $100 \\\\equiv 4 \\\\pmod 6$이므로 $3^{4} = 81 \\\\equiv 4$입니다.",
+    "example": "$2^{10} \\bmod 11$은 페르마 정리로 $1$입니다(11은 소수). $3^{100} \\bmod 7$은 $100 \\equiv 4 \\pmod 6$이므로 $3^{4} = 81 \\equiv 4$입니다.",
     "whenToUse": "RSA 암호, 모듈러 거듭제곱, 소수 판정에 씁니다.",
     "relatedIds": [
       "un-modular"
@@ -1190,7 +1190,7 @@
         "mean": "모서리의 수"
       }
     ],
-    "example": "5명이 서로 악수하는 경우 모서리는 $\\\\binom{5}{2} = 10$개이므로 차수의 합은 20입니다.",
+    "example": "5명이 서로 악수하는 경우 모서리는 $\\binom{5}{2} = 10$개이므로 차수의 합은 20입니다.",
     "whenToUse": "그래프의 모서리 수를 세거나, 차수 조건의 모순을 보일 때 씁니다.",
     "relatedIds": [
       "un-euler-formula",

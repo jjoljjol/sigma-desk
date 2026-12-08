@@ -1,6 +1,6 @@
 /* Sigma Desk — service worker
    앱 셸과 KaTeX를 미리 캐시해 오프라인에서도 수식이 그대로 보이게 한다. */
-const CACHE = 'sigma-desk-v1';
+const CACHE = 'sigma-desk-v2';
 const PRECACHE = [
     './',
     './index.html',
@@ -17,7 +17,11 @@ const PRECACHE = [
 self.addEventListener('install', (event) => {
     event.waitUntil(
         caches.open(CACHE)
-            .then((cache) => cache.addAll(PRECACHE))
+            // 한 파일이라도 404/네트워크 실패면 addAll 은 통째로 실패해
+            // 서비스워커가 영영 설치되지 않는다. 파일별로 실패를 견딘다.
+            .then((cache) => Promise.all(
+                PRECACHE.map((url) => cache.add(url).catch(() => null))
+            ))
             .then(() => self.skipWaiting())
     );
 });
