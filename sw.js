@@ -1,6 +1,6 @@
 /* Sigma Desk — service worker
    앱 셸과 KaTeX를 미리 캐시해 오프라인에서도 수식이 그대로 보이게 한다. */
-const CACHE = 'sigma-desk-v2';
+const CACHE = 'sigma-desk-v3';
 const PRECACHE = [
     './',
     './index.html',
